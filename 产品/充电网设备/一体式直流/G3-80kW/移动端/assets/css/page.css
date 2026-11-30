@@ -26,7 +26,7 @@
 .g3-cards p span { white-space:nowrap }
 .g3-spec .g3-wrap { max-width:1090px }
 .spec-intro { display:flex;align-items:center;justify-content:center;gap:clamp(42px,7vw,118px);margin-block:52px }
-.spec-machine { width:min(37%,365px);height:auto;object-fit:contain }
+.spec-machine { width:min(29.6%,292px);height:auto;object-fit:contain }
 .model-label { color:var(--muted);font-size:16px;margin-bottom:8px }
 .spec-model strong { font-size:clamp(24px,2.6vw,38px);font-weight:600;letter-spacing:-.04em;line-height:1.2 }
 .spec-actions { --action-blue:#007AFF;margin-top:25px;display:flex;flex-wrap:wrap;gap:12px;align-items:center }
@@ -87,7 +87,7 @@
  .g3-cards h3 { font-size:19px;margin-bottom:10px }
  .g3-cards p { font-size:14px;line-height:1.65 }
  .spec-intro { flex-direction:column;gap:22px;margin:26px 0 34px;text-align:center }
- .spec-machine { width:min(72%,280px) }
+ .spec-machine { width:min(57.6%,224px) }
  .spec-actions { justify-content:center;margin-top:17px }
  .spec-model strong { font-size:28px }
  .spec-group { grid-template-columns:1fr;padding:24px 0;gap:18px }
