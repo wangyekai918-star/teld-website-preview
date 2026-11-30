@@ -31,7 +31,7 @@ function mountImageViewer(main) {
     button.addEventListener('click', () => {
       trigger = button;
       const thumbnail = button.querySelector('img');
-      image.src = thumbnail.currentSrc || thumbnail.src;
+      image.src = button.dataset.fullImage;
       image.alt = thumbnail.alt;
       dialog.querySelector('#viewer-title').textContent = button.dataset.imagePreview;
       dialog.showModal();

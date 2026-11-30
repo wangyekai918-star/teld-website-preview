@@ -10,8 +10,8 @@ function mountNavigation(host, signal, mountDrawer) {
   const catalog = window.teldCatalog;
   const mouse = matchMedia('(hover: hover) and (pointer: fine)');
   const names = { products: '产品', solutions: '解决方案', partners: '合作', network: '充电网络', app: '手机专区', about: '关于特来电' };
-  const entry = (label, description = '', artwork = '') =>
-    '<a class="tn-entry" aria-disabled="true">' + artwork + '<span>' + label + '</span>' +
+  const entry = (label, description = '', artwork = '', href = '') =>
+    '<a class="tn-entry" ' + (href ? 'href="' + href + '"' : 'aria-disabled="true"') + '>' + artwork + '<span>' + label + '</span>' +
     (description ? '<small>' + description + '</small>' : '') + '</a>';
   const icon = shape => '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + shape + '</svg>';
   const avatar = '<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#e6e9ed"/><circle cx="16" cy="12.5" r="5.4" fill="#7c8793"/><path d="M4 27a12.8 12.8 0 0 1 24 0 16 16 0 0 1-24 0Z" fill="#7c8793"/></svg>';
@@ -45,6 +45,19 @@ function mountNavigation(host, signal, mountDrawer) {
   const toggle = host.querySelector('.tn-toggle');
   const mobileView = mountDrawer?.(host, signal);
   const familyOffsets = [0, 0];
+  const selectedFamilies = new Map([['products', 0], ['solutions', 0]]);
+  function restoreFamilies() {
+    try {
+      for (const key of selectedFamilies.keys()) {
+        const saved = sessionStorage.getItem('teld.nav.family.' + key);
+        if (saved !== null) selectedFamilies.set(key, saved === 'software' ? 1 : 0);
+      }
+    } catch {}
+  }
+  restoreFamilies();
+  window.addEventListener('pageshow', e => {
+    if (e.persisted) restoreFamilies();
+  }, {signal});
   let active = '', family = 0, opener = null, timer, drawerOpen = false;
 
   const accountWrap = host.querySelector('.tn-account-wrap');
@@ -139,15 +152,17 @@ function mountNavigation(host, signal, mountDrawer) {
   const groupNames = catalog.groups.map(([title]) => title);
   const productPages = new Map([
     ["products/g3-80", "../../../充电网设备/一体式直流/G3-80kW/index.html"],
-    ["products/solar-storage", "../index.html"],
-    ["products/vpp", "../../虚拟电厂平台/index.html"]
+    ["products/solar-storage-perspective", "../index.html"],
+    ["products/vpp-trading-room", "../../虚拟电厂平台/index.html"],
+    ["products/charging-safety-sensing-bay", "../../充电安全平台/index.html"],
+    ["products/ai-station", "../../AI运营一体化平台/index.html"]
   ]);
   function modelCard(name) {
     const file = cardArt.get(name);
-    const badge = name === '充电运营平台' ? '<small class="tn-demo">演示产品</small>' : '';
     const productUrl = productPages.get(file);
+    const imageVersion = file === 'products/solar-storage-perspective' ? '?v=af751e2d' : '';
     const link = productUrl ? 'href="' + productUrl + '"' : 'aria-disabled="true"';
-    return '<a class="tn-model" '+link+'><div class="tn-picture"><img src="'+base+'assets/nav-photos/'+file+'.webp" alt="">'+sourceDot(file)+badge+'</div>'+
+    return '<a class="tn-model" '+link+'><div class="tn-picture"><img src="'+base+'assets/nav-photos/'+file+'.webp'+imageVersion+'" alt="">'+sourceDot(file)+'</div>'+
       '<span class="tn-caption"><strong>'+name+'</strong></span></a>';
   }
   function productContent() {
@@ -161,14 +176,19 @@ function mountNavigation(host, signal, mountDrawer) {
       '</section>'
     ).join('')+'</div>';
   }
-  function directoryCard(name, desc, iconName) {
+  function directoryCard(name, desc, iconName, href = '') {
     const artwork = '<svg class="tn-solution-icon" aria-hidden="true" focusable="false"><use href="#'+iconName+'"></use></svg>';
-    return entry(name, desc, artwork);
+    return entry(name, desc, artwork, href);
   }
+  const solutionPages = {
+    'energy-dispatch': '../../../../解决方案/平台软件/源网荷储一体化/index.html',
+    'battery-storage': '../../../../解决方案/平台软件/光储充放检一体化/index.html',
+    'parking-barrier': '../../../../解决方案/平台软件/双车停充管一体化/index.html'
+  };
   function solutionContent() {
     return '<div class="tn-directory">' + catalog.solutions.map(([name, desc, iconName], i) => {
       if ((i < 6) === Boolean(family)) return '';
-      return directoryCard(name, desc, iconName);
+      return directoryCard(name, desc, iconName, solutionPages[iconName]);
     }).join('') + '</div>';
   }
   function content() {
@@ -191,7 +211,7 @@ function mountNavigation(host, signal, mountDrawer) {
     panel.setAttribute('aria-label',title);
     const grouped = active === 'products' || active === 'solutions';
     if (grouped) {
-      const hasDirectory = !mobileView && active === 'products' && family === 0;
+      const hasDirectory = !mobileView && active === 'products';
       const directory = hasDirectory ? '<nav class="tn-index" aria-label="设备目录">'+groupNames.map((name,i) =>
         '<button type="button" data-index="'+i+'" aria-controls="tn-group-'+i+'" aria-current="'+(i===0?'location':'false')+'">'+name+'</button>'
       ).join('')+'</nav>' : '';
@@ -203,7 +223,11 @@ function mountNavigation(host, signal, mountDrawer) {
       ).join('')+'</select></label>' : '';
       panel.innerHTML='<div class="tn-mega"><div class="tn-rail"><div class="tn-families" aria-label="'+title+'分类">'+tabs+'</div>'+picker+'</div>'+
         '<div id="tn-catalog" class="tn-main" tabindex="0" aria-label="'+categories[family]+'目录">'+content()+'</div>'+directory+'</div>';
-      if (hasDirectory) refreshDirectory = bindDirectory();
+      if (hasDirectory) {
+        panel.querySelector('.tn-index').hidden = family !== 0;
+        panel.querySelector('.tn-group-select').hidden = family !== 0;
+        refreshDirectory = bindDirectory();
+      }
     } else {
       panel.innerHTML='<div class="tn-flat">'+content()+'</div>';
     }
@@ -235,7 +259,15 @@ function mountNavigation(host, signal, mountDrawer) {
         224,undefined,56 + Math.min(i,7)*14);
     });
   }
+  const breadcrumbButtons = document.querySelectorAll('.platform-breadcrumb [data-nav-menu]');
+  function syncBreadcrumbs() {
+    breadcrumbButtons.forEach(button => {
+      const matchesFamily = !button.hasAttribute('data-nav-family') || Number(button.dataset.navFamily) === family;
+      button.setAttribute('aria-expanded', String(button.dataset.navMenu === active && matchesFamily));
+    });
+  }
   function sync(previousHeight = panel.getBoundingClientRect().height) {
+    syncBreadcrumbs();
     const wasOpen = !panel.hidden && !panel.inert;
     host.querySelectorAll('[data-menu]').forEach(b=>b.setAttribute('aria-expanded',String(b.dataset.menu===active)));
     if (mobileView) {
@@ -257,13 +289,14 @@ function mountNavigation(host, signal, mountDrawer) {
     sync();
     if (restore) (drawer && previous?.closest('.tn-drawer') ? toggle : previous)?.focus();
   }
-  function openMenu(key, button) {
+  function openMenu(key, button, initialFamily) {
     clearTimeout(timer);
     showAccount(false);
     if (active === key) return;
     if (mobileView) { drawerOpen = true; familyOffsets.fill(0); }
     const previousHeight = panel.getBoundingClientRect().height;
-    active=key; family=0; opener=button;
+    active=key; opener=button;
+    family = initialFamily ?? selectedFamilies.get(key) ?? 0;
     drawPanel(); sync(previousHeight);
     panel.scrollTop=0;
     if (mobileView) return;
@@ -271,13 +304,18 @@ function mountNavigation(host, signal, mountDrawer) {
     revealItems(panel.querySelectorAll('.tn-families button,.tn-main h2,.tn-model,.tn-entry'));
 
   }
-  function selectFamily(button, focus) {
+  function selectFamily(button) {
     const next=Number(button.dataset.family);
+    selectedFamilies.set(active, next);
+    try {
+      sessionStorage.setItem('teld.nav.family.' + active, next === 1 ? 'software' : 'equipment');
+    } catch {}
     if (next === family) return;
     const previousHeight = panel.getBoundingClientRect().height;
     const gallery = panel.querySelector('.tn-main');
     if (mobileView) familyOffsets[family] = gallery.scrollTop;
     family=next;
+    syncBreadcrumbs();
     panel.querySelectorAll('[data-family]').forEach(tab => {
       tab.setAttribute('aria-pressed', String(tab === button));
     });
@@ -291,7 +329,7 @@ function mountNavigation(host, signal, mountDrawer) {
     }
     if (mobileView) gallery.scrollTop = familyOffsets[next];
     else revealSurface(panel, previousHeight, true);
-    if (focus) button.focus({preventScroll:true});
+    button.focus({preventScroll:true});
   }
   function bindDirectory() {
     const gallery = panel.querySelector('.tn-main');
@@ -327,6 +365,15 @@ function mountNavigation(host, signal, mountDrawer) {
       mark(0);
     };
   }
+  breadcrumbButtons.forEach(button => {
+    button.addEventListener('click', () => {
+      const requested = button.dataset.navFamily;
+      openMenu(button.dataset.navMenu, button, requested === undefined ? undefined : Number(requested));
+      opener = button;
+      if (requested !== undefined) selectFamily(panel.querySelector('[data-family="' + requested + '"]'));
+      panel.querySelector('[data-family][aria-pressed="true"]').focus({preventScroll:true});
+    }, {signal});
+  });
   const bar = host.querySelector('.tn-bar');
   bar.addEventListener('pointerenter', e => {
     if (e.pointerType === 'mouse') bar.classList.add('tn-mouse-inside');
@@ -342,7 +389,10 @@ function mountNavigation(host, signal, mountDrawer) {
   host.addEventListener('pointerout', e => {
     if (drawer || !mouse.matches || !active) return;
     if (!host.contains(e.relatedTarget) || e.relatedTarget === scrim) {
-      clearTimeout(timer); timer=setTimeout(()=>{if(!panel.contains(document.activeElement))closeAll();},140);
+      clearTimeout(timer);
+      timer = setTimeout(() => {
+        if (!panel.querySelector(':focus-visible')) closeAll();
+      }, 140);
     }
   });
   host.addEventListener('click', e => {
@@ -373,7 +423,7 @@ function mountNavigation(host, signal, mountDrawer) {
       if(drawer && active===b.dataset.menu) {active='';sync();}
       else openMenu(b.dataset.menu,b);
     }
-    else if (b.hasAttribute('data-family')) selectFamily(b,true);
+    else if (b.hasAttribute('data-family')) selectFamily(b);
     else if (b.matches('a[href]')) closeAll();
   });
   document.addEventListener('keydown',e => {
@@ -390,11 +440,11 @@ function mountNavigation(host, signal, mountDrawer) {
       const count = categories.length;
       const step = ['ArrowDown','ArrowRight'].includes(e.key) ? 1 : -1;
       const next = e.key === 'Home' ? 0 : e.key === 'End' ? count - 1 : (family + step + count) % count;
-      selectFamily(panel.querySelector('[data-family="'+next+'"]'),true);
+      selectFamily(panel.querySelector('[data-family="'+next+'"]'));
     }
     else if (e.key === 'ArrowDown' && host.contains(e.target) && e.target.dataset.menu) {
       e.preventDefault();openMenu(e.target.dataset.menu,e.target);
-      panel.querySelector('[data-family],.tn-entry')?.focus();
+      (panel.querySelector('[data-family][aria-pressed="true"]') || panel.querySelector('.tn-entry'))?.focus();
     }
   },{signal});
   host.addEventListener('focusout',e=>{if(e.relatedTarget && !host.contains(e.relatedTarget))closeAll();});
@@ -408,7 +458,9 @@ function mountNavigation(host, signal, mountDrawer) {
       sync();
       menu.querySelector('[data-about-toggle]').click();
     } else {
-      openMenu(preview,menu.querySelector('[data-menu="'+preview+'"]'));
+      const requestedFamily = new URLSearchParams(location.search).get('family');
+      const initialFamily = requestedFamily === 'software' ? 1 : requestedFamily === 'equipment' ? 0 : undefined;
+      openMenu(preview,menu.querySelector('[data-menu="'+preview+'"]'),initialFamily);
     }
   }
   signal.addEventListener('abort', () => clearTimeout(timer), {once:true});

@@ -22,26 +22,60 @@ function mountFooterGroups(signal) {
 
 function mountImageViewer(main) {
   const dialog = main.querySelector('.image-viewer');
-  const image = dialog.querySelector('img');
   const stage = dialog.querySelector('.viewer-stage');
-  let trigger;
+  const image = stage.querySelector('img');
+  const nav = dialog.querySelector('.viewer-navigation');
+  let group = [];
+  let index = 0;
+  let touchStart;
 
+  function show(next) {
+    index = (next + group.length) % group.length;
+    const trigger = group[index];
+    const thumbnail = trigger.querySelector('img');
+    image.src = thumbnail.currentSrc || thumbnail.src;
+    image.alt = thumbnail.alt;
+    dialog.querySelector('#viewer-title').textContent = trigger.dataset.imagePreview;
+    nav.hidden = group.length < 2;
+    nav.querySelector('span').textContent = (index + 1) + ' / ' + group.length;
+  }
 
   main.querySelectorAll('[data-image-preview]').forEach(button => {
     button.addEventListener('click', () => {
-      trigger = button;
-      const thumbnail = button.querySelector('img');
-      image.src = thumbnail.currentSrc || thumbnail.src;
-      image.alt = thumbnail.alt;
-      dialog.querySelector('#viewer-title').textContent = button.dataset.imagePreview;
+      const container = button.closest('[data-preview-group]');
+      group = container ? [...container.querySelectorAll('[data-image-preview]')] : [button];
       dialog.showModal();
+      show(group.indexOf(button));
     });
   });
+  nav.querySelector('.viewer-prev').addEventListener('click', () => show(index - 1));
+  nav.querySelector('.viewer-next').addEventListener('click', () => show(index + 1));
+  dialog.addEventListener('keydown', event => {
+    if (group.length < 2 || !['ArrowLeft', 'ArrowRight'].includes(event.key)) return;
+    event.preventDefault();
+    show(index + (event.key === 'ArrowRight' ? 1 : -1));
+  });
+  stage.addEventListener('touchstart', event => {
+    touchStart = event.touches.length === 1 ? event.touches[0] : null;
+  }, { passive: true });
+  stage.addEventListener('touchcancel', () => { touchStart = null; });
+  stage.addEventListener('touchend', event => {
+    if (!touchStart || group.length < 2) return;
+    const dx = event.changedTouches[0].clientX - touchStart.clientX;
+    const dy = event.changedTouches[0].clientY - touchStart.clientY;
+    touchStart = null;
+    if (Math.abs(dx) > 44 && Math.abs(dx) > 1.25 * Math.abs(dy)) {
+      if (event.cancelable) event.preventDefault();
+      show(index + (dx < 0 ? 1 : -1));
+    }
+  }, { passive: false });
   dialog.querySelector('.viewer-close').addEventListener('click', () => dialog.close());
   dialog.addEventListener('click', event => {
     if (event.target === dialog || event.target === stage) dialog.close();
   });
-  dialog.addEventListener('close', () => trigger?.focus({preventScroll:true}));
+  dialog.addEventListener('close', () => {
+    touchStart = null;
+  });
 }
 
 function mountConsultDialog(main) {

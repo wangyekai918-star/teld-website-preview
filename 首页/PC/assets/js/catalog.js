@@ -72,8 +72,7 @@ window.teldCatalog = {
     "光储充放一体化平台",
     "虚拟电厂平台",
     "充电安全平台",
-    "AI运营一体化平台",
-    "充电运营平台"
+    "AI运营一体化平台"
   ],
   "solutions": [
     [
@@ -107,27 +106,27 @@ window.teldCatalog = {
       "autonomous-delivery"
     ],
     [
-      "源网荷储一体化解决方案",
+      "源网荷储一体化",
       "面向综合能源管理，协同源、网、荷、储各类资源",
       "energy-dispatch"
     ],
     [
-      "光储充放检一体化解决方案",
+      "光储充放检一体化",
       "协同光伏、储能、充电、放电与检测，服务一体化能源应用",
       "battery-storage"
     ],
     [
-      "双车停充管一体化解决方案",
+      "双车停充管一体化",
       "面向区域停车与充电业务，统筹停车、充电和运营管理",
       "parking-barrier"
     ],
     [
-      "场站AI全托管一体化解决方案",
+      "场站AI全托管一体化",
       "面向场站运营管理，提供 AI 全托管服务方案",
       "ai-assistant"
     ],
     [
-      "虚拟电厂解决方案",
+      "虚拟电厂",
       "聚合分布式能源资源，参与电力调节与市场交易",
       "cooling-tower"
     ]
@@ -139,8 +138,7 @@ window.teldNavigationArt = {
     "products/module-50",
     "products/module-60",
     "products/module-acdc",
-    "products/module-dcdc",
-    "products/vpp"
+    "products/module-dcdc"
   ],
   "hw": [
     [
@@ -255,23 +253,19 @@ window.teldNavigationArt = {
   "sw": [
     [
       "光储充放一体化平台",
-      "products/solar-storage"
+      "products/solar-storage-perspective"
     ],
     [
       "虚拟电厂平台",
-      "products/vpp"
+      "products/vpp-trading-room"
     ],
     [
       "充电安全平台",
-      "products/safe"
+      "products/charging-safety-sensing-bay"
     ],
     [
       "AI运营一体化平台",
-      "products/ai"
-    ],
-    [
-      "充电运营平台",
-      "products/operate"
+      "products/ai-station"
     ]
   ],
   "coop": [
