@@ -1,5 +1,17 @@
 // 在页面中引入本脚本，再按需放置 <teld-header> 和 <teld-footer>。
 (() => {
+  // 在线分享的链接可能直接指向 PC 目录，首次打开时也要校准设备版本。
+  const mobileScreen = matchMedia('(max-width: 767px)').matches;
+  const mobileAgent = /mobile|android|iphone|ipod|phone|ipad/i.test(navigator.userAgent);
+  if (document.documentElement.dataset.device === 'PC' && /^https?:$/.test(location.protocol) &&
+      (mobileScreen || mobileAgent)) {
+    const target = new URL('../移动端/index.html', location.href);
+    target.search = location.search;
+    target.searchParams.set('adaptive', '1');
+    target.hash = location.hash;
+    location.replace(target);
+    return;
+  }
   if (customElements.get('teld-header')) return;
   const entry = new URL(document.currentScript.src);
   const assets = new URL('./', entry);

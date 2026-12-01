@@ -103,6 +103,16 @@ ul[data-home-13], ol[data-home-13], li[data-home-13] { list-style: none; margin:
 .left-img-wrap[data-home-13] { position: absolute; display: none; left: -125px; top: -50%; width: 140px; height: 110px; }
 .left-img[data-home-13] { width: 110px; height: 110px; }
 .bg-item:hover .left-img-wrap[data-home-13] { display: block; }
+.renewal-entry { position: relative; }
+.renewal-trigger { border: 0; padding: 0; }
+.renewal-trigger:focus-visible { outline: 2px solid #00a6ca; outline-offset: 2px; }
+.renewal-popover { display: none; position: absolute; right: 100%; top: 0; padding-right: 15px; }
+.renewal-entry:hover .renewal-popover, .renewal-entry:focus-within .renewal-popover { display: block; }
+.renewal-card { box-sizing: border-box; width: 154px; padding: 8px 8px 10px; background: white; border-radius: 10px; box-shadow: 0 4px 20px rgba(16,41,57,.14); text-align: center; }
+.renewal-qr { display: block; width: 122px; height: 122px; margin: 0 auto 4px; image-rendering: pixelated; }
+.renewal-card strong, .renewal-card small { display: block; }
+.renewal-card strong { font-size: 14px; font-weight: 600; line-height: 20px; color: #333; }
+.renewal-card small { margin-top: 2px; font-size: 12px; line-height: 16px; color: #626970; }
 
 .home-preview :is(.info-block-left .h2, .video-title, .floor-title-2, .swiper-slide-last .h2, .left-title) {font-family:var(--site-heading-font, inherit);letter-spacing:normal}
 
