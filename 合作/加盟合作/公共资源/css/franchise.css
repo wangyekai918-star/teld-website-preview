@@ -183,7 +183,7 @@
 .fr-process h3 {margin:16px 0 6px;font-size:22px;line-height:1.35;font-weight:650}
 .fr-process p {font-size:16px;line-height:1.6;color:var(--muted);text-wrap:balance}
 @media(max-width:700px) {
-  .platform-section .fr-intro {font-size:16px}
+  .platform-section .fr-intro {font-size:16px;text-wrap:wrap}
   .fr-process {--node:46px;grid-template-columns:1fr;margin-top:24px;padding:24px 20px;border-radius:20px}
   .fr-process li {display:grid;grid-template-columns:var(--node) 1fr;gap:4px 14px;align-items:start;text-align:start;padding:0}
   .fr-process li:not(:last-child) {padding-bottom:24px}
@@ -193,7 +193,7 @@
   .fr-process li::after {display:none}
   .fr-process .fr-step-number {grid-row:span 2;border-radius:13px;font-size:24px}
   .fr-process h3 {margin:0;font-size:19px}
-  .fr-process p {grid-column:2;font-size:15px;text-wrap:pretty}
+  .fr-process p {grid-column:2;font-size:15px;text-wrap:wrap}
 }
 .fr-faq .solution-folds p+p {margin-top:10px}
 @media(max-width:767px) {
@@ -213,7 +213,7 @@
   .fr-hero h1 span {display:inline-block;margin-inline-end:.24em}
   .fr-hero .intro {
     margin:12px 0 0;max-width:29em;font-size:16px;line-height:1.65;
-    color:#fff;text-wrap:pretty;
+    color:#fff;text-wrap:wrap;
   }
   .fr-hero-actions {margin-top:auto;padding-top:clamp(95px,23vw,148px);justify-content:center;gap:12px}
   .fr-hero-actions .platform-primary {min-width:116px}

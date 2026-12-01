@@ -16,7 +16,7 @@
 .hero-grid > .platform-visual { width:min(100%,460px);margin-inline:auto }
 .platform-intro { max-width:680px;width:100%;margin-inline:auto }
 .hero-grid h1 { text-align:center;margin:0;font-size:clamp(30px,calc(4.3vw - 14px),58px);line-height:1.08;font-family:var(--site-heading-font, inherit);letter-spacing:normal;font-weight:660 }
-.platform-intro .platform-summary { color:var(--muted);font-size:17px;line-height:1.75;text-wrap:pretty }
+.platform-intro .platform-summary { color:var(--muted);font-size:17px;line-height:1.75;text-wrap:wrap }
 .platform-visual img { display:block;width:100%;height:auto }
 .hero-links { margin-top:20px;display:flex;justify-content:center;align-items:center;gap:24px }
 .platform-detail .platform-primary { appearance:none;border:0;font-family:inherit;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 22px;background:var(--blue);color:white;border-radius:999px;font-size:16px;font-weight:500;text-decoration:none }
@@ -109,7 +109,7 @@ html:has(.image-viewer[open],.consult-dialog[open]) { overflow:hidden }
 .metric { font:450 clamp(60px,6.25vw,92px)/1.08 TCloudNumber,sans-serif;letter-spacing:-.045em;white-space:nowrap }
 .metric-grid .metric { margin:10px 0 16px;color:var(--blue) }
 .metric small { margin-inline-start:3px;font-size:.46em;letter-spacing:-.015em }
-.metric-grid article p,.metric-foundation article p { margin:0;color:#53535b;text-wrap:pretty }
+.metric-grid article p,.metric-foundation article p { margin:0;color:#53535b;text-wrap:wrap }
 .metric-foundation {
   margin-top:16px;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;
 }

@@ -16,7 +16,7 @@
 .hero-grid > .platform-visual { width:min(100%,460px);margin-inline:auto }
 .platform-intro { max-width:680px;width:100%;margin-inline:auto }
 .hero-grid h1 { text-align:center;margin:0;font-size:clamp(30px,calc(4.3vw - 14px),58px);line-height:1.08;font-family:var(--site-heading-font, inherit);letter-spacing:normal;font-weight:660 }
-.platform-intro .platform-summary { color:var(--muted);font-size:17px;line-height:1.75;text-wrap:pretty }
+.platform-intro .platform-summary { color:var(--muted);font-size:17px;line-height:1.75;text-wrap:wrap }
 @media(min-width:651px) {
 }
 .platform-visual img { display:block;width:100%;height:auto }
@@ -83,7 +83,7 @@
 html:has(.consult-dialog[open]) { overflow:hidden }
 
 .consult-visual {mix-blend-mode:multiply}
-.platform-detail .solution-lead {max-width:52em;margin:18px auto 0;text-align:center;font-size:17px;line-height:1.75;color:var(--muted);text-wrap:pretty}
+.platform-detail .solution-lead {max-width:52em;margin:18px auto 0;text-align:center;font-size:17px;line-height:1.75;color:var(--muted);text-wrap:wrap}
 html:has(.image-viewer[open],.consult-dialog[open]) { overflow:hidden }
 .image-viewer {
   position:fixed;inset:0;margin:auto;box-sizing:border-box;width:100%;height:100%;height:100dvh;
