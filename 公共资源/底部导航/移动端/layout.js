@@ -16,9 +16,8 @@ window.siteFooter = `<footer id="site-footer" aria-label="网站页尾">
           <div class="foot-fold" inert>
             <ul id="foot-group-0">
               <li><a href="https://www.teld.cn/www/about" target="_blank" rel="noopener" >企业简介</a></li>
-              <li><a href="https://www.teld.cn/www/ecological" target="_blank" rel="noopener" >生态党建</a></li>
-              <li><a href="https://www.teld.cn/www/enCulture" target="_blank" rel="noopener">企业文化</a></li>
               <li><a href="https://www.teld.cn/www/dynamicNew" target="_blank" rel="noopener" >企业资讯</a></li>
+              <li><a href="https://www.teld.cn/www/ecological" target="_blank" rel="noopener" >生态党建</a></li>
             </ul>
           </div>
         </section>

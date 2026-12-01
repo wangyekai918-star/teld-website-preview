@@ -120,7 +120,7 @@ html:has(.image-viewer[open],.consult-dialog[open]) { overflow:hidden }
 .solution-folds summary::-webkit-details-marker {display:none}
 .solution-folds summary::after {content:"+";font-size:22px;color:#72767d}
 .solution-folds [open]>summary::after {content:"−"}
-.solution-folds details>div {padding:0 0 20px}
+.solution-folds details>div {display:flow-root;padding:0 0 20px}
 .solution-folds dl {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto 1fr;grid-auto-flow:column;column-gap:24px}
 .solution-folds dt {font-weight:600;color:#233b55}
 .solution-folds details::details-content {overflow:clip}

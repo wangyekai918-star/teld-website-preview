@@ -1,53 +1,58 @@
 window.teldCatalog = {
   "groups": [
     [
-      "箱变",
+      "充电箱变",
       [
-        "高压箱变",
-        "低压箱变",
-        "欧式箱变"
+        "高压直挂一体式充电箱变",
+        "箱式变电站"
       ]
     ],
     [
       "分体式直流",
       [
-        "V4-480/960kW",
-        "D1-1920/2880kW",
-        "720kW液冷",
-        "快充终端",
-        "大功率超充终端",
-        "特爱家"
+        "V4-240/480kW分体式直流充电机",
+        "V4-720/960kW分体式直流充电机",
+        "V4-600/1200kW Pro分体式直流充电机",
+        "V4-720kW液冷分体式直流充电机",
+        "D1-480kW分体式直流充电机",
+        "D1-720/960kW分体式直流充电机",
+        "D1-1920/2400/2880kW分体式直流充电机",
+        "D1-3120/3840kW分体式直流充电机",
+        "直流快充终端\n（单枪250/500A,双枪2*300A）",
+        "大功率超充终端\n（单枪800/1000/1200A，双枪2*400/2*800A）",
+        "S1液冷闪充终端\n(单枪最大1600A,双枪同充3200A)"
       ]
     ],
     [
       "一体式直流",
       [
-        "G3-40kW",
-        "G3-80kW",
-        "G3-120/160kW",
-        "G3-240/360/500kW"
+        "G3-40kW一体式直流充电机",
+        "G3-80kW一体式直流充电机",
+        "G3-120/160kW一体式直流充电机",
+        "G3-240/360/500kW一体式直流充电机"
       ]
     ],
     [
       "交流",
       [
-        "领航",
-        "征程"
+        "征程7kW交流充电桩",
+        "领航7/21kW交流充电桩",
+        "启航14kW双枪交流充电桩"
       ]
     ],
     [
       "自动充电",
       [
-        "充电弓",
-        "机器人",
-        "底部充电"
+        "智动柔性充电弓",
+        "智动柔性充电机器人",
+        "乘用车自动充电机器手"
       ]
     ],
     [
-      "储能微网",
+      "V2G微网",
       [
-        "240kW V2G分体式直流",
-        "20kW V2G一体式直流",
+        "240kW V2G分体式直流充电机",
+        "20kW V2G一体式直流充电机",
         "261储能电池",
         "微网控制器"
       ]
@@ -57,14 +62,15 @@ window.teldCatalog = {
       [
         "50kW充电模块",
         "60kW充电模块",
-        "20kW双向AC/DC模块",
-        "15kW双向DC/DC模块"
+        "20kW 双向AC/DC模块",
+        "15kW双向DC/DC模块",
+        "125kW重卡专用充电模块"
       ]
     ],
     [
       "安全管理",
       [
-        "特慧看"
+        "特慧看AI安全预警"
       ]
     ]
   ],
@@ -77,11 +83,6 @@ window.teldCatalog = {
   "solutions": {
     "equipment": [
       [
-        "城市公共充电网",
-        "面向城市公共补能，提供充电基础设施建设与运营方案",
-        "city"
-      ],
-      [
         "重卡充电网",
         "面向物流、港口、矿山等场景，满足重型车辆补能需求",
         "truck-moving"
@@ -90,6 +91,11 @@ window.teldCatalog = {
         "居民小区充电网",
         "面向社区居民充电，提供统建统服建设与服务方案",
         "house-chimney"
+      ],
+      [
+        "城市公共充电网",
+        "面向城市公共补能，提供充电基础设施建设与运营方案",
+        "city"
       ],
       [
         "县乡充电网",
@@ -132,92 +138,105 @@ window.teldCatalog = {
   }
 };
 window.teldNavigationArt = {
-  "huaweiPlaceholders": [
-    "products/controller",
-    "products/module-50",
-    "products/module-60",
-    "products/module-acdc",
-    "products/module-dcdc"
-  ],
   "hw": [
     [
-      "高压箱变",
+      "高压直挂一体式充电箱变",
       "products/hv-box"
     ],
     [
-      "低压箱变",
-      "products/lv-box"
-    ],
-    [
-      "欧式箱变",
+      "箱式变电站",
       "products/eu-box"
     ],
     [
-      "V4-480/960kW",
+      "V4-240/480kW分体式直流充电机",
       "products/v4"
     ],
     [
-      "D1-1920/2880kW",
-      "products/d1"
+      "V4-720/960kW分体式直流充电机",
+      "products/v4"
     ],
     [
-      "720kW液冷",
+      "V4-600/1200kW Pro分体式直流充电机",
+      "products/v4"
+    ],
+    [
+      "V4-720kW液冷分体式直流充电机",
       "products/liquid-720"
     ],
     [
-      "快充终端",
+      "D1-480kW分体式直流充电机",
+      "products/d1"
+    ],
+    [
+      "D1-720/960kW分体式直流充电机",
+      "products/d1"
+    ],
+    [
+      "D1-1920/2400/2880kW分体式直流充电机",
+      "products/d1"
+    ],
+    [
+      "D1-3120/3840kW分体式直流充电机",
+      "products/d1"
+    ],
+    [
+      "直流快充终端\n（单枪250/500A,双枪2*300A）",
       "products/fast-terminal"
     ],
     [
-      "大功率超充终端",
+      "大功率超充终端\n（单枪800/1000/1200A，双枪2*400/2*800A）",
       "products/super-terminal"
     ],
     [
-      "特爱家",
-      "products/home-dc"
+      "S1液冷闪充终端\n(单枪最大1600A,双枪同充3200A)",
+      "products/super-terminal"
     ],
     [
-      "G3-40kW",
+      "G3-40kW一体式直流充电机",
       "products/g3-40"
     ],
     [
-      "G3-80kW",
+      "G3-80kW一体式直流充电机",
       "products/g3-80"
     ],
     [
-      "G3-120/160kW",
+      "G3-120/160kW一体式直流充电机",
       "products/g3-120-160"
     ],
     [
-      "G3-240/360/500kW",
+      "G3-240/360/500kW一体式直流充电机",
       "products/g3-240"
     ],
     [
-      "领航",
-      "products/ac-pilot"
-    ],
-    [
-      "征程",
+      "征程7kW交流充电桩",
       "products/ac-journey"
     ],
     [
-      "充电弓",
+      "领航7/21kW交流充电桩",
+      "products/ac-pilot"
+    ],
+    [
+      "启航14kW双枪交流充电桩",
+      "products/ac-pilot"
+    ],
+    [
+      "智动柔性充电弓",
       "products/bow"
     ],
     [
-      "机器人",
+      "智动柔性充电机器人",
       "products/robot"
     ],
     [
-      "底部充电",
-      "products/underbody"
+      "乘用车自动充电机器手",
+      "products/robot"
     ],
     [
-      "240kW V2G分体式直流",
+      "240kW V2G分体式直流充电机",
       "products/v2g-240"
     ],
     [
-      "20kW V2G一体式直流",
+      "20kW V2G一体式直流充电机",
       "products/v2g-20"
     ],
     [
@@ -237,7 +256,7 @@ window.teldNavigationArt = {
       "products/module-60"
     ],
     [
-      "20kW双向AC/DC模块",
+      "20kW 双向AC/DC模块",
       "products/module-acdc"
     ],
     [
@@ -245,7 +264,11 @@ window.teldNavigationArt = {
       "products/module-dcdc"
     ],
     [
-      "特慧看",
+      "125kW重卡专用充电模块",
+      "products/module-60"
+    ],
+    [
+      "特慧看AI安全预警",
       "products/safety-device"
     ]
   ],
@@ -274,7 +297,8 @@ window.teldNavigationArt = {
         [
           "加盟合作",
           "加盟特来电运营平台，共享成熟充电站一体化运营能力",
-          "handshake-simple"
+          "handshake-simple",
+          "index.html?product=franchise"
         ],
         [
           "渠道合作",
@@ -283,8 +307,10 @@ window.teldNavigationArt = {
         ],
         [
           "流量合作",
-          "接入特来电全国充电网络",
-          "users"
+          "共享遍布全国的充电网络，优享精致贴心的充电服务",
+          "users",
+          "流量合作/index.html",
+          true
         ]
       ]
     },

@@ -11,8 +11,8 @@ function mountNavigation(host, signal, mountDrawer) {
   const catalog = window.teldCatalog;
   const mouse = matchMedia('(hover: hover) and (pointer: fine)');
   const names = { products: '产品', solutions: '解决方案', partners: '合作', network: '充电网络', app: '手机专区', about: '关于特来电' };
-  const entry = (label, description = '', artwork = '', href = '') =>
-    '<a class="tn-entry" ' + (href ? 'href="' + href + '"' : 'aria-disabled="true"') + '>' + artwork + '<span>' + label + '</span>' +
+  const entry = (label, description = '', artwork = '', href = '', newTab = false) =>
+    '<a class="tn-entry" ' + (href ? 'href="' + href + '"' : 'aria-disabled="true"') + (newTab ? ' target="_blank" rel="noopener"' : '') + '>' + artwork + '<span>' + label + '</span>' +
     (description ? '<small>' + description + '</small>' : '') + '</a>';
   const navIcons = {
     "bag-shopping": `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-73.940 -26.095 595.880 595.880" color="#007aff" fill="#007aff" class="nav-icon tn-solution-icon" aria-hidden="true" focusable="false">
@@ -58,7 +58,7 @@ function mountNavigation(host, signal, mountDrawer) {
     products: ['充电网设备', '平台软件'],
     solutions: ['场景解决方案', '平台解决方案']
   };
-  const aboutLinks = ['企业简介','生态党建','企业文化','加入我们','企业资讯'].map(label => entry(label)).join('');
+  const aboutLinks = ['企业简介','企业资讯','生态党建','人才招聘'].map(label => entry(label)).join('');
   function trigger([key, name]) {
     const label = '<span class="tn-tab-label">' + name + '</span>';
     const arrow = '<i aria-hidden="true"></i>';
@@ -164,9 +164,6 @@ function mountNavigation(host, signal, mountDrawer) {
   }
 
   const art = window.teldNavigationArt;
-  const huaweiPlaceholders = new Set(art.huaweiPlaceholders);
-  const sourceDot = file => huaweiPlaceholders.has(file)
-    ? '<span class="tn-source-dot" role="img" aria-label="华为占位图" title="华为占位图"></span>' : '';
   const cardArt = new Map([...art.hw,...art.sw]);
   const reduce = matchMedia('(prefers-reduced-motion: reduce)');
   const motion = new WeakMap();
@@ -201,8 +198,10 @@ function mountNavigation(host, signal, mountDrawer) {
     const file = cardArt.get(name);
     const productUrl = productPages.get(file);
     const link = productUrl ? 'href="' + productUrl + '"' : 'aria-disabled="true"';
-    return '<a class="tn-model" '+link+'><div class="tn-picture"><img src="'+commonAssets+'nav-photos/'+file+'.webp'+productPhotoVersion+'" alt="">'+sourceDot(file)+'</div>'+
-      '<span class="tn-caption"><strong>'+name+'</strong></span></a>';
+    const [title, specification] = name.split('\n');
+    const picture = '<div class="tn-picture"><img src="'+commonAssets+'nav-photos/'+file+'.webp'+productPhotoVersion+'" alt=""></div>';
+    return '<a class="tn-model" '+link+'>'+picture+
+      '<span class="tn-caption"><strong>'+title+'</strong>'+(specification ? '<small>'+specification+'</small>' : '')+'</span></a>';
   }
   function productContent() {
     if (family === 1) {
@@ -215,10 +214,7 @@ function mountNavigation(host, signal, mountDrawer) {
       '</section>'
     ).join('')+'</div>';
   }
-  function directoryCard(name, desc, iconName, href = '') {
-    const artwork = navIcons[iconName];
-    return entry(name, desc, artwork, href);
-  }
+
   const solutionPages = {
     'energy-dispatch': siteRoot + 'index.html?product=source-grid-solution',
     'battery-storage': siteRoot + 'index.html?product=solar-storage-solution',
@@ -237,8 +233,8 @@ function mountNavigation(host, signal, mountDrawer) {
     if (active === 'solutions') return solutionContent();
     if (active === 'partners') {
       return art.coop.map(({name, items}) => {
-        const cards = items.map(([label, desc, iconName]) =>
-          directoryCard(label, desc, iconName, iconName === 'handshake-simple' ? siteRoot + 'index.html?product=franchise' : ''));
+        const cards = items.map(([label, desc, iconName, path, newTab]) =>
+          entry(label, desc, navIcons[iconName], path ? new URL(path, siteRoot).href : '', newTab));
         return '<section class="tn-partner-group"><h3>'+name+'</h3><div class="tn-partner-cards">'+cards.join('')+'</div></section>';
       }).join('');
     }
