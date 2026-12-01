@@ -4,6 +4,9 @@
   const adjacent = new URL('../../公共资源/site.js', document.baseURI);
   const original = new URL(document.getElementById('site-layout').src);
   function showPreview() {
+    if (/^Win/i.test(navigator.userAgentData?.platform || navigator.platform)) {
+      document.documentElement.dataset.previewOs = 'windows';
+    }
     const script = document.createElement('script');
     script.src = local;
     document.head.append(script);

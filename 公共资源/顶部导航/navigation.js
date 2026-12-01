@@ -54,7 +54,10 @@ function mountNavigation(host, signal, mountDrawer) {
   const accountItemsHtml = accountItems.map((label, i) =>
     '<button type="button" ' + (mountDrawer ? 'class="tn-entry" ' : '') + (i === 2 ? 'data-sign-out' : 'disabled') + '>' + (mountDrawer ? '' : navIcons[label]) + label + '</button>'
   ).join('');
-  const categories = ['充电网设备', '平台软件'];
+  const categories = {
+    products: ['充电网设备', '平台软件'],
+    solutions: ['场景解决方案', '平台解决方案']
+  };
   const aboutLinks = ['企业简介','生态党建','企业文化','加入我们','企业资讯'].map(label => entry(label)).join('');
   function trigger([key, name]) {
     const label = '<span class="tn-tab-label">' + name + '</span>';
@@ -228,10 +231,10 @@ function mountNavigation(host, signal, mountDrawer) {
     'cooling-tower': siteRoot + 'index.html?product=vpp-solution'
   };
   function solutionContent() {
-    return '<div class="tn-directory">' + catalog.solutions.map(([name, desc, key], i) => {
-      if ((i < 6) === Boolean(family)) return '';
-      return entry(name, desc, '', solutionPages[key]);
-    }).join('') + '</div>';
+    const items = family === 1 ? catalog.solutions.software : catalog.solutions.equipment;
+    return '<div class="tn-directory">' + items.map(([name, desc, key]) =>
+      entry(name, desc, '', solutionPages[key])
+    ).join('') + '</div>';
   }
   function content() {
     if (active === 'products') return productContent();
@@ -253,12 +256,12 @@ function mountNavigation(host, signal, mountDrawer) {
     const grouped = active === 'products' || active === 'solutions';
     if (grouped) {
       const showGroups = !mobileView && active === 'products' && family === 0;
-      const tabs = categories.map((name,i) =>
+      const tabs = categories[active].map((name,i) =>
         '<button type="button" data-family="'+i+'" aria-pressed="'+(i===family)+'"><span class="tn-tab-label">'+name+'</span></button>'
       ).join('');
       panel.innerHTML='<div class="tn-mega"><div class="tn-rail"><div class="tn-families" aria-label="'+title+'分类">'+tabs+'</div></div>'+
         (showGroups ? equipmentIndex() : '')+
-        '<div id="tn-catalog" class="tn-main" tabindex="0" aria-label="'+categories[family]+'目录">'+content()+'</div></div>';
+        '<div id="tn-catalog" class="tn-main" tabindex="0" aria-label="'+categories[active][family]+'目录">'+content()+'</div></div>';
     } else {
       panel.innerHTML='<div class="tn-flat">'+content()+'</div>';
     }
@@ -351,7 +354,7 @@ function mountNavigation(host, signal, mountDrawer) {
       tab.setAttribute('aria-pressed', String(tab === button));
     });
     gallery.innerHTML = content();
-    gallery.setAttribute('aria-label', categories[next]+'目录');
+    gallery.setAttribute('aria-label', categories[active][next]+'目录');
     gallery.scrollTop = 0;
     if (!mobileView && active === 'products') {
       if (next === 0) {
@@ -483,7 +486,7 @@ function mountNavigation(host, signal, mountDrawer) {
     }
     else if (panel.contains(e.target) && e.target.hasAttribute('data-family') && ['ArrowUp','ArrowDown','ArrowLeft','ArrowRight','Home','End'].includes(e.key)) {
       e.preventDefault();
-      const count = categories.length;
+      const count = categories[active].length;
       const step = ['ArrowDown','ArrowRight'].includes(e.key) ? 1 : -1;
       const next = e.key === 'Home' ? 0 : e.key === 'End' ? count - 1 : (family + step + count) % count;
       selectFamily(panel.querySelector('[data-family="'+next+'"]'));

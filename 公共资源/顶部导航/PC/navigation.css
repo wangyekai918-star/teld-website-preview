@@ -113,7 +113,7 @@
 #site-nav .tn-panel:has(.tn-mega) .tn-families button:hover {color:var(--menu-selected)}
 #site-nav .tn-panel:has(.tn-mega) .tn-families button[aria-pressed=true] {font-weight:650;color:var(--menu-selected)}
 #site-nav .tn-index {display:grid;align-content:start;justify-items:start;overflow:auto;gap:2px}
-#site-nav .tn-index a {padding:6px 0;font-size:20px;white-space:nowrap;line-height:1.5;color:#333}
+#site-nav .tn-index a {padding:6px 0;font-size:18px;white-space:nowrap;line-height:1.5;color:#333}
 #site-nav .tn-index a:hover {color:var(--menu-selected)}
 #site-nav .tn-index a[aria-current=location] {font-weight:500;color:var(--menu-selected)}
 #site-nav .tn-dismiss,#site-nav .tn-group-select {display:none}
@@ -203,7 +203,7 @@
 #site-nav .tn-panel:has(.tn-mega) .tn-rail {min-height:0;overflow:auto;padding:0;scrollbar-width:thin}
 #site-nav .tn-panel:has(.tn-mega) :is(.tn-rail,.tn-main > .tn-cards,.tn-equipment-groups,.tn-index,.tn-directory) {padding-top:26px}
 #site-nav .tn-panel:has(.tn-mega) .tn-families {display:grid;justify-items:start;gap:14px}
-#site-nav .tn-panel:has(.tn-mega) .tn-families button {width:100%;white-space:nowrap;padding:3px 0;font-size:22px;font-weight:600}
+#site-nav .tn-panel:has(.tn-mega) .tn-families button {width:100%;white-space:nowrap;padding:3px 0;font-weight:600}
 #site-nav .tn-panel:has(.tn-mega) .tn-families button[aria-pressed=true] {font-weight:700}
 #site-nav .tn-panel:has(.tn-mega) .tn-main {padding:0}
 #site-nav [data-kind=solutions] .tn-directory {grid-template-columns:repeat(3,minmax(0,1fr))}

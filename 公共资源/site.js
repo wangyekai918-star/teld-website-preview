@@ -1,6 +1,9 @@
 // 在页面中引入本脚本，再按需放置 <teld-header> 和 <teld-footer>。
 (() => {
   if (customElements.get('teld-header')) return;
+  if (/^Win/i.test(navigator.userAgentData?.platform || navigator.platform)) {
+    document.documentElement.dataset.os = 'windows';
+  }
   const entry = new URL(document.currentScript.src);
   const assets = new URL('./', entry);
   const siteRoot = new URL('../', assets);
