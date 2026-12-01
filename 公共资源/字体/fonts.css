@@ -1,5 +1,5 @@
 html {
-  --site-heading-spacing: .016em;
+  --site-heading-font: 'MiSans Heading', var(--site-font-sans);
   --site-font-sans: -apple-system, BlinkMacSystemFont, system-ui, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
 }
 
@@ -8,4 +8,12 @@ html {
   src:url('./tcloud-number-vf.woff2') format('woff2');
   font-weight:300 700;
   font-display:swap;
+}
+
+@font-face {
+  font-family: 'MiSans Heading';
+  src: url('./misans-semibold-compact.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
 }

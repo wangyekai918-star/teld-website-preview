@@ -4,7 +4,7 @@
 .fr-hero picture img {object-fit:cover;object-position:64% center}
 .fr-hero::after {content:"";z-index:-1;background:linear-gradient(90deg,rgba(7,19,30,.85),rgba(7,19,30,.52) 41%,transparent 76%)}
 .fr-hero .platform-wrap {padding-block:clamp(76px,7.8vw,130px)}
-.fr-hero h1 {font-size:clamp(38px,calc(4.6vw - 6px),58px);line-height:1.12;font-weight:650;font-family:var(--site-heading-font, inherit);letter-spacing:var(--site-heading-spacing, .02em)}
+.fr-hero h1 {font-size:clamp(38px,calc(4.6vw - 6px),58px);line-height:1.12;font-weight:650;font-family:var(--site-heading-font, inherit);letter-spacing:normal}
 .fr-hero h1 span {display:block}
 .fr-hero .intro {margin:20px 0 26px;max-width:30em;color:#fff;font-size:18px;line-height:1.7}
 .fr-hero-actions {display:flex;flex-wrap:wrap;gap:12px}

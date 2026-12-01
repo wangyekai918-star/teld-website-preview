@@ -104,6 +104,6 @@ ul[data-home-13], ol[data-home-13], li[data-home-13] { list-style: none; margin:
 .left-img[data-home-13] { width: 110px; height: 110px; }
 .bg-item:hover .left-img-wrap[data-home-13] { display: block; }
 
-.home-preview :is(.info-block-left .h2, .video-title, .floor-title-2, .swiper-slide-last .h2, .left-title) {font-family:var(--site-heading-font, inherit);letter-spacing:var(--site-heading-spacing, .016em)}
+.home-preview :is(.info-block-left .h2, .video-title, .floor-title-2, .swiper-slide-last .h2, .left-title) {font-family:var(--site-heading-font, inherit);letter-spacing:normal}
 
 .home-preview :is(.img-poster,.img-poster-corp,.icon-play-wrap,.icon-play-wrap-corp){display:none}
