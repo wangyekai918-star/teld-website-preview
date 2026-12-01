@@ -22,8 +22,7 @@
 }
 .g3-cards img { display:block;margin:0 auto 24px;object-fit:contain;width:clamp(78px,7.2vw,115px);height:clamp(78px,7vw,110px) }
 .g3-cards h3 { font-size:clamp(20px,1.55vw,26px);line-height:1.35;letter-spacing:-.025em;font-weight:650;text-align:center;margin-bottom:15px }
-.g3-cards p { font-size:clamp(14px,1.04vw,17px);line-height:1.7;color:#455971;text-wrap:pretty;line-break:strict }
-.g3-cards p span { white-space:nowrap }
+.g3-cards p { font-size:clamp(14px,1.04vw,17px);line-height:1.7;color:#455971 }
 .g3-spec .g3-wrap { max-width:1090px }
 .spec-intro { display:flex;align-items:center;justify-content:center;gap:clamp(42px,7vw,118px);margin-block:52px }
 .spec-machine { width:min(37%,365px);height:auto;object-fit:contain }
@@ -45,7 +44,7 @@
   .spec-group dl { margin-inline-start:-10px }
 }
 .spec-group dt { color:var(--muted);font-size:14px;line-height:1.5;margin-bottom:5px }
-.spec-group dd { font-size:17px;line-height:1.5;overflow-wrap:anywhere }
+.spec-group dd { font-size:16px;line-height:1.5;overflow-wrap:anywhere }
 /* Neutral surfaces let the scene photography carry the colour. */
 .g3-apps { color:#1d1d1f }
 .g3-apps button { appearance:none;border:0;cursor:pointer;font:inherit;color:inherit }
@@ -76,7 +75,7 @@
  .g3-wrap { width:calc(100% - 40px) }
  .g3-hero { padding-top:94px;background:linear-gradient(110deg,#d0e0ee,#a1c1db);overflow:hidden }
  .g3-hero>img { width:124%;max-width:none;margin-left:-12% }
- .g3-hero::before { content:"";position:absolute;inset:0 0 auto;height:94px;background:url("../product/sky.webp") center / 124% 100% no-repeat;pointer-events:none }
+ .g3-hero::before { content:"";position:absolute;inset:0 0 auto;height:94px;background:url("../../../公共资源/product/sky.webp") center / 124% 100% no-repeat;pointer-events:none }
  .hero-copy { top:30px;z-index:1 }
  .g3-detail h1 { font-size:clamp(30px,7vw,40px) }
  .hero-copy p { font-size:15px }

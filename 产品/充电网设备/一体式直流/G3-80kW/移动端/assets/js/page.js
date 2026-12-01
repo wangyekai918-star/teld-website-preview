@@ -1,24 +1,4 @@
 'use strict';
-function mountFooterGroups(signal) {
-  const groups = document.querySelectorAll('#site-footer .foot-group');
-  groups.forEach(group => {
-    const button = group.querySelector('h2 button');
-    button.addEventListener('click', () => {
-      const open = !group.classList.contains('is-open');
-      groups.forEach(item => {
-        const expanded = item === group && open;
-        item.classList.toggle('is-open', expanded);
-        item.querySelector('.foot-fold').inert = !expanded;
-        item.querySelector('h2 button').setAttribute('aria-expanded', String(expanded));
-      });
-      if (open) {
-        const headerBottom = document.querySelector('.tn-bar').getBoundingClientRect().bottom;
-        const offset = button.getBoundingClientRect().top - headerBottom;
-        if (offset < 0) window.scrollBy(0, offset);
-      }
-    });
-  });
-}
 
 function mountScenes(section, signal) {
   const track = section.querySelector('.scene-track');
@@ -60,7 +40,4 @@ if (new URLSearchParams(location.search).get('adaptive') === '1') {
   });
 }
 const signal = new AbortController().signal;
-mountFooterGroups(signal);
 mountScenes(document.getElementById('applications'), signal);
-mountNavigation(document.getElementById('site-nav'), signal, mountDrawer);
-mountFooter(document.getElementById('site-footer'), signal);

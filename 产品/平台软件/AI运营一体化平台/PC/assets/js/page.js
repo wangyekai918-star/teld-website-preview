@@ -15,10 +15,10 @@ function mountImageViewer(main) {
     if (scene) {
       const preview = scene.cloneNode(true);
       preview.querySelector('.ops-enlarge').remove();
-      preview.querySelector('img').loading = 'eager';
+      preview.querySelector('img:not(.page-icon)').loading = 'eager';
       stage.replaceChildren(preview);
     } else {
-      const thumbnail = trigger.querySelector('img');
+      const thumbnail = trigger.querySelector('img:not(.page-icon)');
       image.src = thumbnail.currentSrc || thumbnail.src;
       image.alt = thumbnail.alt;
       stage.replaceChildren(image);
@@ -142,5 +142,3 @@ if (new URLSearchParams(location.search).get('adaptive') === '1') {
 const signal = new AbortController().signal;
 mountSwitches(document.querySelector('main'), signal);
 mountConsultDialog(document.querySelector('main'));
-mountNavigation(document.getElementById('site-nav'), signal, undefined);
-mountFooter(document.getElementById('site-footer'), signal);

@@ -11,7 +11,7 @@ function mountImageViewer(main) {
   function show(next) {
     index = (next + group.length) % group.length;
     const trigger = group[index];
-    const thumbnail = trigger.querySelector('img');
+    const thumbnail = trigger.querySelector('img:not(.page-icon)');
     image.src = thumbnail.currentSrc || thumbnail.src;
     image.alt = thumbnail.alt;
     dialog.querySelector('#viewer-title').textContent = trigger.dataset.imagePreview;
@@ -151,5 +151,3 @@ if (new URLSearchParams(location.search).get('adaptive') === '1') {
 }
 const signal = new AbortController().signal;
 mountPlatform(document.querySelector('main'), signal);
-mountNavigation(document.getElementById('site-nav'), signal, undefined);
-mountFooter(document.getElementById('site-footer'), signal);

@@ -1,28 +1,8 @@
 'use strict';
-function mountFooterGroups(signal) {
-  const groups = document.querySelectorAll('#site-footer .foot-group');
-  groups.forEach(group => {
-    const button = group.querySelector('h2 button');
-    button.addEventListener('click', () => {
-      const open = !group.classList.contains('is-open');
-      groups.forEach(item => {
-        const expanded = item === group && open;
-        item.classList.toggle('is-open', expanded);
-        item.querySelector('.foot-fold').inert = !expanded;
-        item.querySelector('h2 button').setAttribute('aria-expanded', String(expanded));
-      });
-      if (open) {
-        const headerBottom = document.querySelector('.tn-bar').getBoundingClientRect().bottom;
-        const offset = button.getBoundingClientRect().top - headerBottom;
-        if (offset < 0) window.scrollBy(0, offset);
-      }
-    });
-  });
-}
 
 function mountImageViewer(main) {
   const dialog = main.querySelector('.image-viewer');
-  const image = dialog.querySelector('img');
+  const image = dialog.querySelector('.viewer-stage img');
   const stage = dialog.querySelector('.viewer-stage');
   let trigger;
 
@@ -30,7 +10,7 @@ function mountImageViewer(main) {
   main.querySelectorAll('[data-image-preview]').forEach(button => {
     button.addEventListener('click', () => {
       trigger = button;
-      const thumbnail = button.querySelector('img');
+      const thumbnail = button.querySelector('img:not(.page-icon)');
       image.src = button.dataset.fullImage;
       image.alt = thumbnail.alt;
       dialog.querySelector('#viewer-title').textContent = button.dataset.imagePreview;
@@ -86,7 +66,4 @@ if (new URLSearchParams(location.search).get('adaptive') === '1') {
   });
 }
 const signal = new AbortController().signal;
-mountFooterGroups(signal);
 mountPlatform(document.querySelector('main'), signal);
-mountNavigation(document.getElementById('site-nav'), signal, mountDrawer);
-mountFooter(document.getElementById('site-footer'), signal);

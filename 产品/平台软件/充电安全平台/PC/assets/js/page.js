@@ -11,7 +11,7 @@ function mountImageViewer(main, selectCase) {
   function show(next) {
     index = (next + group.length) % group.length;
     const trigger = group[index];
-    const thumbnail = trigger.querySelector('img');
+    const thumbnail = trigger.querySelector('img:not(.page-icon)');
     image.src = thumbnail.currentSrc || thumbnail.src;
     image.alt = thumbnail.alt;
     dialog.querySelector('#viewer-title').textContent = trigger.dataset.imagePreview;
@@ -86,7 +86,7 @@ function mountCaseCarousel(gallery) {
       slide.classList.toggle('is-active', i === index);
       slide.inert = i !== index;
     });
-    title.textContent = slides[index].querySelector('img').alt;
+    title.textContent = slides[index].querySelector('img:not(.page-icon)').alt;
     dots.forEach((dot, i) => dot.setAttribute('aria-current', String(i === index)));
     progress = dots[index].querySelector('i').animate(
       [{ width: '0%' }, { width: '115%' }],
@@ -143,5 +143,3 @@ const signal = new AbortController().signal;
 mountConsultDialog(document.querySelector('main'));
 const selectCase = mountCaseCarousel(document.querySelector('.case-reports'));
 mountImageViewer(document.querySelector('main'), selectCase);
-mountNavigation(document.getElementById('site-nav'), signal, undefined);
-mountFooter(document.getElementById('site-footer'), signal);

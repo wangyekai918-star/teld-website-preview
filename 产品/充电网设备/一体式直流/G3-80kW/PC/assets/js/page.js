@@ -40,5 +40,3 @@ if (new URLSearchParams(location.search).get('adaptive') === '1') {
 }
 const signal = new AbortController().signal;
 mountScenes(document.getElementById('applications'), signal);
-mountNavigation(document.getElementById('site-nav'), signal, undefined);
-mountFooter(document.getElementById('site-footer'), signal);

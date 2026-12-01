@@ -1,0 +1,10 @@
+html {
+  --site-font-sans: -apple-system, BlinkMacSystemFont, system-ui, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+}
+
+@font-face {
+  font-family:'TCloudNumber';
+  src:url('./tcloud-number-vf.woff2') format('woff2');
+  font-weight:300 700;
+  font-display:swap;
+}
