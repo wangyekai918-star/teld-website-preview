@@ -104,7 +104,7 @@ window.teldCatalog = {
     ],
     "software": [
       [
-        "源网荷储一体化",
+        "综合能源运营一体化",
         "面向综合能源管理，协同源、网、荷、储各类资源",
         "energy-dispatch"
       ],

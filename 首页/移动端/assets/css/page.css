@@ -133,6 +133,6 @@ ul[data-home-8], ol[data-home-8], li[data-home-8] { margin: 0px; padding: 0px; l
 .swiper-slide-corp .corp-button-line[data-home-3] {flex-wrap:wrap;justify-content:flex-start;gap:8px}
 .swiper-slide-corp .corp-button-line li[data-home-3] {margin:0}
 
-.home-preview :is(.content-wrap .line1, .floor-title-2, .swiper-slide-last .h2, .corp-title) {font-family:var(--site-heading-font, inherit);letter-spacing:var(--site-heading-spacing, .02em)}
+.home-preview :is(.content-wrap .line1, .floor-title-2, .swiper-slide-last .h2, .corp-title) {font-family:var(--site-heading-font, inherit);letter-spacing:var(--site-heading-spacing, .016em)}
 
 .home-preview :is(.img-poster,.img-poster-corp,.icon-play-wrap,.icon-play-wrap-corp){display:none}

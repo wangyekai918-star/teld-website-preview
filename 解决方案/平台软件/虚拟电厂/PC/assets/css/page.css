@@ -6,7 +6,7 @@
 .platform-detail :is(h1,h2,h3,h4,p,figure,dl,dd) { margin:0;color:inherit }
 .platform-wrap { width:min(1200px,calc(100% - 2 * clamp(28px,6vw,96px)));margin-inline:auto }
 .platform-section { padding-block:clamp(56px,5.8vw,100px);scroll-margin-top:60px }
-.platform-section h2 { text-align:center;font-size:clamp(34px,3.5vw,48px);font-weight:650;line-height:1.2;font-family:var(--site-heading-font, inherit);letter-spacing:var(--site-heading-spacing, .02em) }
+.platform-section h2 { text-align:center;font-size:clamp(34px,3.5vw,48px);font-weight:650;line-height:1.2;font-family:var(--site-heading-font, inherit);letter-spacing:var(--site-heading-spacing, .016em) }
 .surface-soft,.platform-consult { background:var(--soft) }
 .surface-soft + .platform-consult { background:white }
 .surface-soft + .platform-consult .consult-card { background:var(--soft) }
@@ -15,7 +15,7 @@
 .hero-grid { display:grid;grid-template-columns:1.06fr 1fr;align-items:center;gap:clamp(24px,4vw,72px);padding-block:clamp(64px,7vw,116px) }
 .platform-category { font-size:17px;font-weight:600 }
 .platform-intro .platform-category { color:#6e6e73 }
-.platform-intro h1 { margin:14px 0 22px;font-size:clamp(36px,calc(4.3vw - 8px),64px);line-height:1.08;font-family:var(--site-heading-font, inherit);letter-spacing:var(--site-heading-spacing, .02em);font-weight:660 }
+.platform-intro h1 { margin:14px 0 22px;font-size:clamp(30px,calc(4.3vw - 14px),58px);line-height:1.08;font-family:var(--site-heading-font, inherit);letter-spacing:var(--site-heading-spacing, .016em);font-weight:660 }
 .platform-intro .platform-summary { color:var(--muted);font-size:17px;line-height:1.75;text-wrap:pretty }
 @media(min-width:651px) {
   .platform-visual { margin-inline:clamp(-24px,-1.5vw,-8px) clamp(-54px,-3.25vw,-18px) }
@@ -35,7 +35,7 @@
 .consult-copy #consult-heading { text-align:left;font-size:16px;font-weight:600;letter-spacing:0;color:var(--muted) }
 .consult-copy .consult-product {
   margin:10px 0 22px;font-size:clamp(29px,3.1vw,46px);font-weight:650;
-  font-family:var(--site-heading-font, inherit);letter-spacing:var(--site-heading-spacing, .02em);line-height:1.18;
+  font-family:var(--site-heading-font, inherit);letter-spacing:var(--site-heading-spacing, .016em);line-height:1.18;
 }
 .consult-product span { display:inline-block }
 .consult-visual { display:block;width:100%;max-width:340px;height:auto;justify-self:center }
@@ -305,5 +305,5 @@ html:has(.image-viewer[open],.consult-dialog[open]) { overflow:hidden }
 }
 
 .platform-intro { container-type:inline-size }
-#platform-title { font-size:min(clamp(36px,calc(4.3vw - 8px),64px),9.75cqi) }
+#platform-title { font-size:min(clamp(30px,calc(4.3vw - 14px),58px),calc(9.75cqi - 6px)) }
 #platform-title span { display:block }

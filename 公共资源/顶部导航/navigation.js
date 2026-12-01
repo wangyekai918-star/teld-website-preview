@@ -196,16 +196,12 @@ function mountNavigation(host, signal, mountDrawer) {
     ["products/charging-safety-sensing-bay", siteRoot + 'index.html?product=charging-safety'],
     ["products/ai-station", siteRoot + 'index.html?product=ai-operations']
   ]);
-  const photoVersions = new Map([
-    ['products/solar-storage-perspective', '?v=af751e2d'],
-    ['products/ai-station', '?v=ca236f99']
-  ]);
+  const productPhotoVersion = '?v=110bf51b';
   function modelCard(name) {
     const file = cardArt.get(name);
     const productUrl = productPages.get(file);
-    const imageVersion = photoVersions.get(file) || '';
     const link = productUrl ? 'href="' + productUrl + '"' : 'aria-disabled="true"';
-    return '<a class="tn-model" '+link+'><div class="tn-picture"><img src="'+commonAssets+'nav-photos/'+file+'.webp'+imageVersion+'" alt="">'+sourceDot(file)+'</div>'+
+    return '<a class="tn-model" '+link+'><div class="tn-picture"><img src="'+commonAssets+'nav-photos/'+file+'.webp'+productPhotoVersion+'" alt="">'+sourceDot(file)+'</div>'+
       '<span class="tn-caption"><strong>'+name+'</strong></span></a>';
   }
   function productContent() {

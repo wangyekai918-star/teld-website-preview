@@ -207,7 +207,7 @@
 #site-nav .tn-panel:has(.tn-mega) .tn-families button[aria-pressed=true] {font-weight:700}
 #site-nav .tn-panel:has(.tn-mega) .tn-main {padding:0}
 #site-nav [data-kind=solutions] .tn-directory {grid-template-columns:repeat(3,minmax(0,1fr))}
-#site-nav [data-kind=products] .tn-picture {height:clamp(108px,9.6vw,160px);padding:clamp(10px,0.9vw,16px) 13% 2px}
+#site-nav [data-kind=products] .tn-picture {height:clamp(132px,13vw,220px);padding:clamp(12px,1vw,18px) 7% 4px}
 #site-nav [data-kind=products] .tn-caption {min-height:48px;padding:3px 12px 11px}
 
 @media (max-width:1319px) {

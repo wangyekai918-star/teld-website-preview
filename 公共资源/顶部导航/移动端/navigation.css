@@ -298,7 +298,7 @@ html.mobile-menu-open {overflow:hidden;overscroll-behavior:none}
 #site-nav .tn-main {flex:1}
 #site-nav .tn-cards {grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding-bottom:0}
 #site-nav .tn-model {justify-content:flex-start}
-#site-nav .tn-picture {height:clamp(84px,24vw,128px);padding:9px 12% 2px}
+#site-nav .tn-picture {height:clamp(112px,32vw,162px);padding:12px 6% 4px}
 #site-nav .tn-caption {display:block;text-align:left;min-height:42px;padding:4px 12px 10px;font-size:16px;line-height:1.35}
 #site-nav .tn-caption small {display:block;margin-top:3px}
 #site-nav .tn-model:hover img {transform:none}
