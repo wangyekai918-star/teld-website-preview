@@ -12,7 +12,7 @@
 .surface-soft + .platform-consult .consult-card { background:var(--soft) }
 .surface-soft + .platform-consult .consult-visual { mix-blend-mode:multiply }
 .platform-hero { background:#fff }
-.hero-grid { display:grid;grid-template-columns:minmax(0,1fr);gap:20px;padding-block:16px 32px }
+.hero-grid { display:grid;grid-template-columns:minmax(0,1fr);gap:20px;padding-block:10px 19px }
 .hero-grid > .vpp-hero-visual { width:min(100%,460px);margin-inline:auto }
 .platform-intro { max-width:680px;width:100%;margin-inline:auto }
 .hero-grid h1 { text-align:center;margin:0;font-size:clamp(30px,calc(4.3vw - 14px),58px);line-height:1.08;font-family:var(--site-heading-font, inherit);letter-spacing:normal;font-weight:660 }

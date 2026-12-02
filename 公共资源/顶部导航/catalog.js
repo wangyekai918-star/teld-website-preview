@@ -75,8 +75,8 @@ window.teldCatalog = {
     ]
   ],
   "platforms": [
-    "光储充放一体化平台",
-    "虚拟电厂平台",
+    "光储充放检一体化平台",
+    "虚拟电厂运营平台",
     "充电安全平台",
     "AI运营一体化平台"
   ],
@@ -120,7 +120,7 @@ window.teldCatalog = {
         "battery-storage"
       ],
       [
-        "双车停充管一体化",
+        "全域双车停充管一体化",
         "面向区域停车与充电业务，统筹停车、充电和运营管理",
         "parking-barrier"
       ],
@@ -274,11 +274,11 @@ window.teldNavigationArt = {
   ],
   "sw": [
     [
-      "光储充放一体化平台",
+      "光储充放检一体化平台",
       "products/solar-storage-perspective"
     ],
     [
-      "虚拟电厂平台",
+      "虚拟电厂运营平台",
       "products/vpp-trading-room"
     ],
     [

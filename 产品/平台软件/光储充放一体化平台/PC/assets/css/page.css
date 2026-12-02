@@ -12,7 +12,7 @@
 .surface-soft + .platform-consult .consult-card { background:var(--soft) }
 .surface-soft + .platform-consult .consult-visual { mix-blend-mode:multiply }
 .platform-hero { background:#fff }
-.hero-grid { display:grid;grid-template-columns:1.06fr 1fr;align-items:center;gap:clamp(24px,4vw,72px);padding-block:clamp(64px,7vw,116px) }
+.hero-grid { display:grid;grid-template-columns:1.06fr 1fr;align-items:center;gap:clamp(24px,4vw,72px);padding-block:clamp(38px,4.2vw,70px) }
 .platform-category { font-size:17px;font-weight:600 }
 .platform-intro .platform-category { color:#6e6e73 }
 .platform-intro h1 { margin:14px 0 22px;font-size:clamp(30px,calc(4.3vw - 14px),58px);line-height:1.08;font-family:var(--site-heading-font, inherit);letter-spacing:normal;font-weight:660 }
@@ -217,7 +217,7 @@
   .platform-wrap { width:calc(100% - 40px) }
   .platform-section { padding:48px 0;scroll-margin-top:50px }
   .platform-section h2 { font-size:32px }
-  .hero-grid { display:flex;flex-direction:column;align-items:stretch;padding-block:40px 26px;gap:20px }
+  .hero-grid { display:flex;flex-direction:column;align-items:stretch;padding-block:24px 16px;gap:20px }
   .platform-category { font-size:15px }
   .platform-intro h1 { font-size:clamp(28px,calc(8.8vw - 6px),42px);margin:12px 0 16px }
   .platform-intro .platform-summary { line-height:1.65 }

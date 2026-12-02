@@ -225,7 +225,7 @@ function mountNavigation(host, signal, mountDrawer) {
   function solutionContent() {
     const items = family === 1 ? catalog.solutions.software : catalog.solutions.equipment;
     return '<div class="tn-directory">' + items.map(([name, desc, key]) =>
-      entry(name, desc, '', solutionPages[key])
+      entry(name.replace(/\n/g, '<br>'), desc, '', solutionPages[key])
     ).join('') + '</div>';
   }
   function content() {
