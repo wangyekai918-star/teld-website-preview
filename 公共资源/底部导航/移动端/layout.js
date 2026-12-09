@@ -15,7 +15,7 @@ window.siteFooter = `<footer id="site-footer" aria-label="网站页尾">
           <h2><button type="button" aria-controls="foot-group-0" aria-expanded="false">关于特来电</button></h2>
           <div class="foot-fold" inert>
             <ul id="foot-group-0">
-              <li><a href="https://www.teld.cn/www/about" target="_blank" rel="noopener" >企业简介</a></li>
+              <li><a href="@root/index.html?product=company-profile">企业简介</a></li>
               <li><a href="https://www.teld.cn/www/dynamicNew" target="_blank" rel="noopener" >企业资讯</a></li>
               <li><a href="https://www.teld.cn/www/ecological" target="_blank" rel="noopener" >生态党建</a></li>
             </ul>

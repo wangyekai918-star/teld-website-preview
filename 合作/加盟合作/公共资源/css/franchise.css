@@ -126,7 +126,7 @@
 .fr-state.optional svg:where(.page-icon) {color:var(--blue)}
 .fr-state.excluded svg:where(.page-icon) {color:#76767c}
 .fr-edition .platform-primary:disabled {min-height:48px;margin-top:8px;padding:11px 16px;opacity:1;font-size:15px;cursor:default}
-.fr-edition:not(:has(.fr-pick)) .platform-primary:disabled {background:var(--soft);color:var(--ink)}
+.fr-edition:not(:has(.fr-pick)) .platform-primary {background:#fff;color:var(--blue);border:1px solid var(--blue)}
 @media(max-width:899px) {
   [aria-labelledby="plans"] {container-type:inline-size}
   .fr-editions {

@@ -30,7 +30,7 @@ ul[data-home-3], li[data-home-3], ol[data-home-3] { list-style: none; margin: 0p
 .swiper-slide.slide2 .content-wrap li.line1 span[data-home-3] { display: inline-block; margin: 0px 0.25em; }
 .swiper-slide.slide2 .content-wrap li.line2[data-home-3] { margin-bottom: 2rem; font-size: 0.75rem; letter-spacing: 3px; }
 .swiper-slide.slide2 .content-wrap li.line3[data-home-3] { margin-bottom: 6.25rem; }
-.swiper-slide.slide2 .content-wrap li.line3 .btn-wrap[data-home-3] { width: 8.3125rem; line-height: 2.5rem; background: rgba(255, 255, 255, 0.15); border-radius: 4px; margin: 0px auto; font-size: 0.9375rem; }
+.swiper-slide.slide2 .content-wrap li.line3 .btn-wrap[data-home-3] { display:block; color:inherit; text-decoration:none; width: 8.3125rem; line-height: 2.5rem; background: rgba(255, 255, 255, 0.15); border-radius: 4px; margin: 0px auto; font-size: 0.9375rem; }
 .swiper-slide.slide2 .icon-play-wrap[data-home-3] { z-index: 2; width: 4.4375rem; height: 4.4375rem; background-color: rgba(255, 255, 255, 0.15); }
 .swiper-slide.slide2 .icon-play-wrap.is-horizontal[data-home-3] { top: 52%; }
 .swiper-slide.slide2 div.img-poster[data-home-3] { width: 100%; height: 100%; background-size: cover; background-position: center center; background-image: url("../media/teld-official-index-intr-01-mid-mobile.jpg"); }

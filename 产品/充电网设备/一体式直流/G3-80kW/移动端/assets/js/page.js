@@ -6,9 +6,9 @@ function mountScenes(section, signal) {
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const carousel = new window.Swiper(track, {
     loop:true, loopedSlides:slideCount, centeredSlides:true,
-    slidesPerView:2.6, spaceBetween:20,
+    initialSlide:1, slidesPerView:2, spaceBetween:28,
     // Swiper 4 breakpoints apply up to the specified width.
-    breakpoints:{650:{slidesPerView:1.22, spaceBetween:12}, 1024:{slidesPerView:1.65, spaceBetween:16}},
+    breakpoints:{767:{slidesPerView:1.15, spaceBetween:12}, 1024:{slidesPerView:1.65, spaceBetween:16}},
     slideToClickedSlide:true, grabCursor:true, a11y:false, speed:reduced.matches ? 0 : 350
   });
   track.querySelectorAll('.swiper-slide-duplicate').forEach(slide => slide.setAttribute('aria-hidden','true'));

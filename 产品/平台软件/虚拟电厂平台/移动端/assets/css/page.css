@@ -99,7 +99,7 @@ html:has(.image-viewer[open],.consult-dialog[open]) { overflow:hidden }
 }
 
 .platform-detail .hero-grid h1 span { display:block;font-size:.54em;line-height:1.45;letter-spacing:0;margin-top:4px;color:#4c5360 }
-.vpp-hero-visual img,.vpp-feature-panel img { display:block;width:100%;height:auto }
+.vpp-hero-visual img { display:block;width:100%;height:auto }
 .vpp-values,.vpp-features,.vpp-versions { margin-top:clamp(24px,3vw,44px) }
 .vpp-values { display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px }
 .vpp-values article { padding:24px;background:white;border-radius:18px }
@@ -126,9 +126,14 @@ html:has(.image-viewer[open],.consult-dialog[open]) { overflow:hidden }
 .vpp-feature-trigger span { width:8px;height:8px;flex:none;border:solid currentColor;border-width:1.8px 1.8px 0 0;transform:rotate(45deg) }
 .vpp-feature-trigger[aria-expanded=true] { background:var(--soft);color:var(--ink) }
 .vpp-feature-trigger:hover { background:#f6f6f8 }
-.vpp-feature-panel { grid-column:2;grid-row:1 / span 6;align-self:center;background:var(--soft);border-radius:16px;padding:16px }
-.vpp-feature-panel button { display:block;width:100%;overflow:hidden;border-radius:8px }
+.vpp-feature-panel { grid-column:2;grid-row:1 / span 6;align-self:center;container:vpp-preview / inline-size;background:var(--soft);border-radius:16px;padding:16px }
+.vpp-feature-panel button { display:grid;place-items:center;width:100%;aspect-ratio:1440 / 772;overflow:hidden;border-radius:8px }
+.vpp-feature-panel img { display:block;width:100%;height:auto;border-radius:inherit }
+/* Reserve caption lines as the preview narrows so switching keeps the same footprint. */
 .vpp-feature-panel p { padding:14px 4px 0 }
+@container vpp-preview (max-width:800px) { .vpp-feature-panel p { min-height:calc(14px + 2lh) } }
+@container vpp-preview (max-width:405px) { .vpp-feature-panel p { min-height:calc(14px + 3lh) } }
+@container vpp-preview (max-width:275px) { .vpp-feature-panel p { min-height:calc(14px + 4lh) } }
 .vpp-versions { display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px }
 .vpp-version { padding:24px;border-radius:16px;background:white }
 .vpp-version h3 { font-size:clamp(19px,1.5vw,22px);font-weight:650;letter-spacing:-.025em;line-height:1.4 }

@@ -15,22 +15,22 @@ function mountNavigation(host, signal, mountDrawer) {
     '<a class="tn-entry" ' + (href ? 'href="' + href + '"' : 'aria-disabled="true"') + (newTab ? ' target="_blank" rel="noopener"' : '') + '>' + artwork + '<span>' + label + '</span>' +
     (description ? '<small>' + description + '</small>' : '') + '</a>';
   const navIcons = {
-    "bag-shopping": `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-73.940 -26.095 595.880 595.880" color="#007aff" fill="#007aff" class="nav-icon tn-solution-icon" aria-hidden="true" focusable="false">
+    "bag-shopping": `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-73.940 -26.095 595.880 595.880" fill="currentColor" class="nav-icon tn-partner-icon" aria-hidden="true" focusable="false">
   <path fill="currentColor" d="M160 112c0-35.3 28.7-64 64-64s64 28.7 64 64v48H160zm-48 48H48c-26.5 0-48 21.5-48 48v208c0 53 43 96 96 96h256c53 0 96-43 96-96V208c0-26.5-21.5-48-48-48h-64v-48C336 50.1 285.9 0 224 0S112 50.1 112 112zm24 48a24 24 0 1 1 0 48a24 24 0 1 1 0-48m152 24a24 24 0 1 1 48 0a24 24 0 1 1-48 0" />
 </svg>`,
-    "handshake-simple": `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-13.921 -80.248 668.189 668.189" color="#007aff" fill="#007aff" class="nav-icon tn-solution-icon" aria-hidden="true" focusable="false">
+    "handshake-simple": `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-13.921 -80.248 668.189 668.189" fill="currentColor" class="nav-icon tn-partner-icon" aria-hidden="true" focusable="false">
   <path fill="currentColor" d="m323.4 85.2l-96.8 78.4c-16.1 13-19.2 36.4-7 53.1c12.9 17.8 38 21.3 55.3 7.8l99.3-77.2c7-5.4 17-4.2 22.5 2.8s4.2 17-2.8 22.5L373 188.8L550.2 352H592c26.5 0 48-21.5 48-48V176c0-26.5-21.5-48-48-48h-80.7l-3.9-2.5L434.8 79c-15.3-9.8-33.2-15-51.4-15c-21.8 0-43 7.5-60 21.2m22.8 124.4l-51.7 40.2c-31.5 24.6-77.2 18.2-100.8-14.2c-22.2-30.5-16.6-73.1 12.7-96.8l83.2-67.3c-11.6-4.9-24.1-7.4-36.8-7.4C234 64 215.7 69.6 200 80l-72 48H48c-26.5 0-48 21.5-48 48v128c0 26.5 21.5 48 48 48h108.2l91.4 83.4c19.6 17.9 49.9 16.5 67.8-3.1c5.5-6.1 9.2-13.2 11.1-20.6l17 15.6c19.5 17.9 49.9 16.6 67.8-2.9c4.5-4.9 7.8-10.6 9.9-16.5c19.4 13 45.8 10.3 62.1-7.5c17.9-19.5 16.6-49.9-2.9-67.8z" />
 </svg>`,
-    "merchant-storefront": `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-9.453 17.912 1021.291 1021.291" color="#007aff" fill="#007aff" class="nav-icon tn-solution-icon" aria-hidden="true" focusable="false">
+    "merchant-storefront": `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-9.453 17.912 1021.291 1021.291" fill="currentColor" class="nav-icon tn-partner-icon" aria-hidden="true" focusable="false">
   <path fill="currentColor" d="M684.455 796.672h-367.17A29.384 29.384 0 0 1 287.9 767.51c0-16.072 13.223-29.206 29.384-29.206h367.171c16.161 0 29.384 13.134 29.384 29.184a29.384 29.384 0 0 1-29.384 29.184m122.079-220.36a207.471 207.471 0 0 1-24.621 1.491 200.103 200.103 0 0 1-121.945-41.294 30.275 30.275 0 0 0-37.131 0 200.103 200.103 0 0 1-121.967 41.294 200.103 200.103 0 0 1-121.968-41.294 30.342 30.342 0 0 0-37.175 0 200.392 200.392 0 0 1-146.254 39.803 29.206 29.206 0 0 0-32.902 28.872v248.365c0 32.656 25.979 59.147 58.079 59.147h560.484c32.056 0 58.034-26.49 58.034-59.147V605.273c0-17.408-15.271-31.165-32.634-28.94m94.72-244.535L835.94 204.755a90.357 90.357 0 0 0-80.473-48.929H246.272a90.357 90.357 0 0 0-80.473 48.907l-65.313 127.043c-36.263 82.454 17.408 179.935 107.787 187.192a140.755 140.755 0 0 0 127.777-60.55 29.473 29.473 0 0 1 48.573 0 140.733 140.733 0 0 0 116.247 61.017 140.733 140.733 0 0 0 116.246-61.017 29.429 29.429 0 0 1 48.595 0 140.755 140.755 0 0 0 127.755 60.55c90.38-7.257 144.028-104.738 107.788-187.214" />
 </svg>`,
-    "phone": `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-83.100 -64.292 659.390 659.390" color="#007aff" fill="#007aff" class="nav-icon tn-solution-icon" aria-hidden="true" focusable="false">
+    "phone": `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-83.100 -64.292 659.390 659.390" fill="currentColor" class="nav-icon tn-partner-icon" aria-hidden="true" focusable="false">
   <path fill="currentColor" d="M164.9 24.6c-7.7-18.6-28-28.5-47.4-23.2l-88 24C12.1 30.2 0 46 0 64c0 247.4 200.6 448 448 448c18 0 33.8-12.1 38.6-29.5l24-88c5.3-19.4-4.6-39.7-23.2-47.4l-96-40c-16.3-6.8-35.2-2.1-46.3 11.6L304.7 368c-70.4-33.3-127.4-90.3-160.7-160.7l49.3-40.3c13.7-11.2 18.4-30 11.6-46.3l-40-96z" />
 </svg>`,
-    "user-tie": `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-55.689 -11.653 559.374 559.374" color="#007aff" fill="#007aff" class="nav-icon tn-solution-icon" aria-hidden="true" focusable="false">
+    "user-tie": `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-55.689 -11.653 559.374 559.374" fill="currentColor" class="nav-icon tn-partner-icon" aria-hidden="true" focusable="false">
   <path fill="currentColor" d="M96 128a128 128 0 1 0 256 0a128 128 0 1 0-256 0m94.5 200.2l18.6 31l-33.3 123.9l-36-146.9c-2-8.1-9.8-13.4-17.9-11.3C51.9 342.4 0 405.8 0 481.3c0 17 13.8 30.7 30.7 30.7h386.6c17 0 30.7-13.8 30.7-30.7c0-75.5-51.9-138.9-121.9-156.4c-8.1-2-15.9 3.3-17.9 11.3l-36 146.9l-33.3-123.9l18.6-31c6.4-10.7-1.3-24.2-13.7-24.2h-39.5c-12.4 0-20.1 13.6-13.7 24.2z" />
 </svg>`,
-    "users": `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-15.872 -76.737 672.88 672.88" color="#007aff" fill="#007aff" class="nav-icon tn-solution-icon" aria-hidden="true" focusable="false">
+    "users": `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-15.872 -76.737 672.88 672.88" fill="currentColor" class="nav-icon tn-partner-icon" aria-hidden="true" focusable="false">
   <path fill="currentColor" d="M144 0a80 80 0 1 1 0 160a80 80 0 1 1 0-160m368 0a80 80 0 1 1 0 160a80 80 0 1 1 0-160M0 298.7C0 239.8 47.8 192 106.7 192h42.7c15.9 0 31 3.5 44.6 9.7c-1.3 7.2-1.9 14.7-1.9 22.3c0 38.2 16.8 72.5 43.3 96H21.3C9.6 320 0 310.4 0 298.7M405.3 320h-.7c26.6-23.5 43.3-57.8 43.3-96c0-7.6-.7-15-1.9-22.3c13.6-6.3 28.7-9.7 44.6-9.7h42.7c58.9 0 106.7 47.8 106.7 106.7c0 11.8-9.6 21.3-21.3 21.3H405.4zM224 224a96 96 0 1 1 192 0a96 96 0 1 1-192 0m-96 261.3c0-73.6 59.7-133.3 133.3-133.3h117.3c73.7 0 133.4 59.7 133.4 133.3c0 14.7-11.9 26.7-26.7 26.7H154.6c-14.7 0-26.7-11.9-26.7-26.7z" />
 </svg>`,
     "个人中心": `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#555b63" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="nav-icon" aria-hidden="true" focusable="false">
@@ -55,10 +55,12 @@ function mountNavigation(host, signal, mountDrawer) {
     '<button type="button" ' + (mountDrawer ? 'class="tn-entry" ' : '') + (i === 2 ? 'data-sign-out' : 'disabled') + '>' + (mountDrawer ? '' : navIcons[label]) + label + '</button>'
   ).join('');
   const categories = {
-    products: ['充电网设备', '平台软件'],
+    products: ['充电设备', '平台软件'],
     solutions: ['场景解决方案', '平台解决方案']
   };
-  const aboutLinks = ['企业简介','企业资讯','生态党建','人才招聘'].map(label => entry(label)).join('');
+  const aboutLinks = ['企业简介','企业资讯','生态党建','人才招聘'].map(label =>
+    entry(label, '', '', label === '企业简介' ? new URL('index.html?product=company-profile', siteRoot).href : '')
+  ).join('');
   function trigger([key, name]) {
     const label = '<span class="tn-tab-label">' + name + '</span>';
     const arrow = '<i aria-hidden="true"></i>';
@@ -164,7 +166,7 @@ function mountNavigation(host, signal, mountDrawer) {
   }
 
   const art = window.teldNavigationArt;
-  const cardArt = new Map([...art.hw,...art.sw]);
+  const cardArt = new Map(art.hw);
   const reduce = matchMedia('(prefers-reduced-motion: reduce)');
   const motion = new WeakMap();
   function animate(el, frames, duration, finish, delay = 0) {
@@ -187,25 +189,46 @@ function mountNavigation(host, signal, mountDrawer) {
       ).join('') + '</nav>';
   }
   const productPages = new Map([
-    ["products/g3-80", siteRoot + 'index.html?product=g3-80'],
-    ["products/solar-storage-perspective", siteRoot + 'index.html?product=solar-storage'],
-    ["products/vpp-trading-room", siteRoot + 'index.html?product=vpp'],
-    ["products/charging-safety-sensing-bay", siteRoot + 'index.html?product=charging-safety'],
-    ["products/ai-station", siteRoot + 'index.html?product=ai-operations']
+    ["products/g3-80", siteRoot + 'index.html?product=g3-80']
   ]);
   const productPhotoVersion = '?v=110bf51b';
+  function highlightList(lines) {
+    return '<ul class="tn-highlights">'+lines.map(line => '<li>'+line+'</li>').join('')+'</ul>';
+  }
+  function textCard(name, content, href, {icon = '', newTab = false} = {}) {
+    const link = href ? 'href="'+href+'"' : 'aria-disabled="true"';
+    const target = href && newTab ? ' target="_blank" rel="noopener"' : '';
+    return '<a class="tn-model tn-text-card" '+link+target+'>'+icon+'<strong>'+name+'</strong>'+content+'</a>';
+  }
+  function platformCard({name, page, highlights}) {
+    return textCard(name, highlightList(highlights), siteRoot+'index.html?product='+page);
+  }
   function modelCard(name) {
     const file = cardArt.get(name);
     const productUrl = productPages.get(file);
     const link = productUrl ? 'href="' + productUrl + '"' : 'aria-disabled="true"';
-    const [title, specification] = name.split('\n');
-    const picture = '<div class="tn-picture"><img src="'+commonAssets+'nav-photos/'+file+'.webp'+productPhotoVersion+'" alt=""></div>';
+    const isEquipment = !mobileView;
+    let [title, specification] = name.split('\n');
+    let artwork = file;
+    if (isEquipment) {
+      // Catalogue keys retain their full model names for routing and image lookup.
+      const model = /^(V4|D1|G3)-([\d/]+kW(?: Pro)?)(.+)$/.exec(title);
+      if (model) {
+        title = model[1] + model[3];
+        specification = model[2];
+      }
+      if (file === 'products/d1') artwork = 'products/menu-d1';
+    }
+    const highlights = isEquipment && catalog.equipmentHighlights[name];
+    const list = highlights ? highlightList(highlights) : '';
+    const artAttribute = isEquipment ? ' data-art="'+artwork.slice('products/'.length)+'"' : '';
+    const picture = '<div class="tn-picture"'+artAttribute+'><img src="'+commonAssets+'nav-photos/'+artwork+'.webp'+productPhotoVersion+'" alt=""></div>';
     return '<a class="tn-model" '+link+'>'+picture+
-      '<span class="tn-caption"><strong>'+title+'</strong>'+(specification ? '<small>'+specification+'</small>' : '')+'</span></a>';
+      '<div class="tn-caption"><strong>'+title+'</strong>'+(specification ? '<small>'+specification+'</small>' : '')+list+'</div></a>';
   }
   function productContent() {
     if (family === 1) {
-      return '<div class="tn-cards">'+catalog.platforms.map(modelCard).join('')+'</div>';
+      return '<div class="tn-cards tn-text-cards">'+catalog.platforms.map(platformCard).join('')+'</div>';
     }
     return '<div class="tn-equipment-groups">'+catalog.groups.map(([title, items], i) =>
       '<section class="tn-equipment-group" aria-labelledby="tn-group-'+i+'">'+
@@ -216,6 +239,7 @@ function mountNavigation(host, signal, mountDrawer) {
   }
 
   const solutionPages = {
+    'truck-moving': siteRoot + 'index.html?product=truck-solution',
     'energy-dispatch': siteRoot + 'index.html?product=source-grid-solution',
     'battery-storage': siteRoot + 'index.html?product=solar-storage-solution',
     'parking-barrier': siteRoot + 'index.html?product=dual-parking-solution',
@@ -224,8 +248,8 @@ function mountNavigation(host, signal, mountDrawer) {
   };
   function solutionContent() {
     const items = family === 1 ? catalog.solutions.software : catalog.solutions.equipment;
-    return '<div class="tn-directory">' + items.map(([name, desc, key]) =>
-      entry(name.replace(/\n/g, '<br>'), desc, '', solutionPages[key])
+    return '<div class="tn-cards tn-text-cards">' + items.map(([name, desc, key]) =>
+      textCard(name, '<small>'+desc+'</small>', solutionPages[key])
     ).join('') + '</div>';
   }
   function content() {
@@ -234,7 +258,7 @@ function mountNavigation(host, signal, mountDrawer) {
     if (active === 'partners') {
       return art.coop.map(({name, items}) => {
         const cards = items.map(([label, desc, iconName, path, newTab]) =>
-          entry(label, desc, navIcons[iconName], path ? new URL(path, siteRoot).href : '', newTab));
+          textCard(label, '<small>'+desc+'</small>', path ? new URL(path, siteRoot).href : '', {icon: navIcons[iconName], newTab}));
         return '<section class="tn-partner-group"><h3>'+name+'</h3><div class="tn-partner-cards">'+cards.join('')+'</div></section>';
       }).join('');
     }
@@ -298,6 +322,10 @@ function mountNavigation(host, signal, mountDrawer) {
     host.querySelectorAll('[data-menu]').forEach(b=>b.setAttribute('aria-expanded',String(b.dataset.menu===active)));
     if (mobileView) {
       mobileView.update(drawerOpen, active);
+    } else if (panel.dataset.kind === 'about') {
+      motion.get(panel)?.cancel();
+      panel.inert = !active;
+      panel.hidden = !active;
     } else if (active) {
       revealSurface(panel, previousHeight, true);
     } else if (wasOpen) {
@@ -315,6 +343,13 @@ function mountNavigation(host, signal, mountDrawer) {
     sync();
     if (restore) (drawer && previous?.closest('.tn-drawer') ? toggle : previous)?.focus();
   }
+  function alignAboutMenu() {
+    if (active !== 'about' || mobileView) return;
+    const trigger = host.querySelector('[data-menu="about"]').getBoundingClientRect();
+    const center = trigger.left - host.getBoundingClientRect().left + trigger.width / 2;
+    panel.style.setProperty('--about-center', center + 'px');
+  }
+  window.addEventListener('resize', alignAboutMenu, {signal});
   function openMenu(key, button, initialFamily) {
     clearTimeout(timer);
     showAccount(false);
@@ -322,10 +357,11 @@ function mountNavigation(host, signal, mountDrawer) {
     if (mobileView) { drawerOpen = true; familyOffsets.fill(0); }
     const previousHeight = panel.getBoundingClientRect().height;
     active=key; opener=button;
+    alignAboutMenu();
     family = initialFamily ?? selectedFamilies.get(key) ?? 0;
     drawPanel(); sync(previousHeight);
     panel.scrollTop=0;
-    if (mobileView) return;
+    if (mobileView || key === 'about') return;
     revealItems(panel.querySelectorAll('.tn-index a'));
     revealItems(panel.querySelectorAll('.tn-families button,.tn-main h2,.tn-model,.tn-entry'));
 
@@ -407,20 +443,26 @@ function mountNavigation(host, signal, mountDrawer) {
     if (e.pointerType === 'mouse') bar.classList.add('tn-mouse-inside');
   }, {signal});
   bar.addEventListener('pointerleave', () => bar.classList.remove('tn-mouse-inside'), {signal});
+  function schedulePointerClose() {
+    clearTimeout(timer);
+    timer = setTimeout(() => {
+      if (!panel.matches(':hover') && !panel.querySelector(':focus-visible')) closeAll();
+    }, active === 'about' ? 300 : 140);
+  }
   host.addEventListener('pointerover', e => {
     if (drawer || !mouse.matches || e.pointerType === 'touch' || e.target === scrim) return;
     clearTimeout(timer);
     const b=e.target.closest('[data-menu]');
     if (b) openMenu(b.dataset.menu,b);
-    else if (e.target.closest('.tn-first,.tn-logo')) closeAll();
+    else if (e.target.closest('.tn-first,.tn-logo')) {
+      if (active === 'about') schedulePointerClose();
+      else closeAll();
+    }
   });
   host.addEventListener('pointerout', e => {
     if (drawer || !mouse.matches || !active) return;
     if (!host.contains(e.relatedTarget) || e.relatedTarget === scrim) {
-      clearTimeout(timer);
-      timer = setTimeout(() => {
-        if (!panel.querySelector(':focus-visible')) closeAll();
-      }, 140);
+      schedulePointerClose();
     }
   });
   host.addEventListener('click', e => {
@@ -485,7 +527,7 @@ function mountNavigation(host, signal, mountDrawer) {
     }
     else if (e.key === 'ArrowDown' && host.contains(e.target) && e.target.dataset.menu) {
       e.preventDefault();openMenu(e.target.dataset.menu,e.target);
-      (panel.querySelector('[data-family][aria-pressed="true"]') || panel.querySelector('.tn-entry'))?.focus();
+      (panel.querySelector('[data-family][aria-pressed="true"]') || panel.querySelector('.tn-text-card[href],.tn-entry'))?.focus();
     }
   },{signal});
   host.addEventListener('focusout',e=>{if(e.relatedTarget && !host.contains(e.relatedTarget))closeAll();});

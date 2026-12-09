@@ -1,0 +1,70 @@
+* {box-sizing:border-box}
+body {margin:0;color:#606060;background:#fff;font-family:var(--site-font-sans,"PingFang SC","Microsoft YaHei",sans-serif)}
+.truck :where(h1,h2,h3,p,ul,figure) {margin:0}
+.truck :where(h1,h2,h3) {font-weight:400}
+.truck img {display:block;max-width:100%;height:auto}
+.truck .wrap {width:min(var(--content-width),1362px);margin-inline:auto}
+.truck .section {margin-top:var(--section-gap)}
+.truck h2 {margin-bottom:var(--title-gap);text-align:center;font-size:var(--heading);line-height:1.4}
+.hero {position:relative;isolation:isolate;display:flex;align-items:flex-end;color:white}
+.hero .hero-photo {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero p {max-width:960px;line-height:1.95}
+.station,.diagram img {width:100%}
+.station {border-radius:16px}
+.benefits {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5.8%}
+.benefits article {border-top:2px solid #c5c5c5;padding-top:16px}
+.benefits article:nth-child(2) {border-color:#8cbdff}
+.benefits p {font-size:16px;line-height:1.75;font-weight:300;color:#909090}
+.diagram {display:block;cursor:zoom-in}
+.truck dialog {padding:0;border:0;border-radius:16px;width:min(1440px,96vw);max-width:96vw;color:#606060}
+.truck dialog::backdrop {background:#111a}
+.diagram-viewport {overflow:auto;padding:48px 16px 24px}
+.diagram-viewport img {width:100%;min-width:920px;max-width:none}
+.close-diagram {position:absolute;top:8px;right:10px;width:34px;height:34px;border:0;border-radius:50%;background:#f1f3f5;font-size:24px;cursor:pointer}
+.product-gallery {position:relative}
+.products {
+  --product-gap:5.8%;
+  display:grid;
+  grid-auto-flow:column;
+  grid-auto-columns:calc((100% - 2 * var(--product-gap)) / 3);
+  gap:var(--product-gap);
+  overflow-x:auto;
+  overscroll-behavior-x:contain;
+  scroll-snap-type:x mandatory;
+  scrollbar-width:none;
+}
+.products::-webkit-scrollbar {display:none}
+.products article {scroll-snap-align:start;min-width:0;background:#f8f9fa;border-radius:18px;overflow:hidden}
+.equipment {aspect-ratio:400/304;display:grid;place-items:center;padding-top:7%}
+.equipment img {width:51%;transition:transform .25s ease}
+.products .transformer img {width:87%}
+.products .g3 img {width:52%}
+.product-copy {padding:6px 6% 13%}
+.product-copy h3 {min-height:3.12em;font-size:18px;line-height:1.56}
+.product-copy h3 span {display:block}
+.product-copy ul {margin-top:18px;padding:0;list-style:none}
+.product-copy li {display:flex;gap:4px;font-size:14px;font-weight:300;line-height:1.7;color:#909090}
+.product-copy li + li {margin-top:3px}
+.product-copy li::before {content:"·"}
+.cases {padding-bottom:var(--section-gap)}
+.gallery {position:relative}
+.case-track {display:flex;gap:var(--case-gap);padding-inline:var(--case-edge);scroll-padding-inline:var(--case-edge);overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none}
+.case-track::-webkit-scrollbar {display:none}
+.case-track figure {position:relative;flex:0 0 var(--case-width);border-radius:18px;overflow:hidden;scroll-snap-align:start;background:#eef1f4}
+.case-track img {width:100%;aspect-ratio:839/518;object-fit:cover}
+.case-track figcaption {position:absolute;inset:auto 3.8% 4.5%;color:#fff;font-size:var(--caption);line-height:1.45;text-shadow:0 1px 4px #0009}
+:is(.gallery,.product-controls) button {position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;border:0;border-radius:50%;background:#fffffff2;color:#333;box-shadow:0 2px 10px #0002;cursor:pointer}
+:is(.gallery,.product-controls) button::after {content:"";display:inline-block;width:9px;height:9px;border:solid currentColor;border-width:2px 2px 0 0;transform:rotate(45deg);margin-right:4px}
+.gallery .case-prev {left:2%}
+.gallery .case-next {right:2%}
+:is(.gallery .case-prev,.product-prev)::after {transform:rotate(-135deg);margin:0 0 0 4px}
+.product-prev {right:calc(100% + 14px)}
+.product-next {left:calc(100% + 14px)}
+.product-controls button:disabled {opacity:.35;cursor:default}
+.gallery button:disabled {visibility:hidden}
+@media(hover:hover) {
+  .gallery:not(:hover):not(:focus-within) button {opacity:0}
+}
+@media(hover:hover) and (prefers-reduced-motion:no-preference) {
+  .products article:hover img {transform:scale(1.05)}
+}
