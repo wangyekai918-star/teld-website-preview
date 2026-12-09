@@ -16,7 +16,7 @@ body {margin:0;color:#606060;background:#fff;font-family:var(--site-font-sans,"P
 @media (hover:hover) {
   .benefits article::before {
     content:"";position:absolute;inset:-2px 0 auto;height:2px;
-    background:#8cbdff;transform:scaleX(0);transform-origin:right;pointer-events:none;
+    background:#5CA7F7;transform:scaleX(0);transform-origin:right;pointer-events:none;
   }
   .benefits article:hover::before {transform:scaleX(1);transform-origin:left}
 }
