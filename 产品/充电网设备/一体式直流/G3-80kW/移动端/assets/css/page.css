@@ -23,8 +23,7 @@
 .spec-actions { gap: 12px; }
 .spec-actions button { min-height: 42px; }
 .g3-apps { padding-top: 8px; }
-.scene-track { margin-top: 26px; }
-.scene-track figcaption { padding-top: 12px; font-size: 18px; }
+.scene-carousel { --caption-gap: 12px; --caption-size: 18px; margin-top: 26px; }
 .scene-controls button { width: 44px; height: 44px; }
 @media (max-width: 359px) {
   .g3-metrics dl { grid-template-columns: 1fr 1fr; row-gap: 12px; }

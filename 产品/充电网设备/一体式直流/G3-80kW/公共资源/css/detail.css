@@ -91,18 +91,33 @@
 .spec-actions svg { width: 17px; height: 17px; fill: none; stroke: currentColor; }
 
 .g3-apps { padding: clamp(60px, 4.5vw, 86px) 0 50px; }
-.scene-track { margin-top: clamp(38px, 3.8vw, 73px); overflow: hidden; touch-action: pan-y; }
+.scene-carousel {
+  --caption-gap: 24px;
+  --caption-size: 24px;
+  position: relative;
+  margin-top: clamp(38px, 3.8vw, 73px);
+}
+.scene-track { overflow: hidden; touch-action: pan-y; }
 .scene-track figure { height: auto; }
 .scene-track img { display: block; width: 100%; height: auto; aspect-ratio: 949 / 475; object-fit: cover; }
-.scene-track figcaption { padding-top: 24px; font-size: 24px; }
-.scene-controls { display: flex; justify-content: center; gap: 10px; margin-top: 16px; }
+.scene-track figcaption { padding-top: var(--caption-gap); font-size: var(--caption-size); line-height: 1.5; }
+.scene-controls {
+  position: absolute;
+  inset: 0 max(12px, 2%) calc(var(--caption-gap) + 1.5 * var(--caption-size));
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  pointer-events: none;
+}
 .scene-controls button {
   display: grid; place-items: center; width: 40px; height: 40px;
-  border: 0; border-radius: 50%; color: #606060; background: #f2f4f6; cursor: pointer;
+  border: 0; border-radius: 50%; color: #333; background: #fffffff2;
+  box-shadow: 0 2px 10px #0002; cursor: pointer; pointer-events: auto;
 }
 .scene-controls button::after { content: ""; width: 9px; height: 9px; border: solid currentColor; border-width: 2px 2px 0 0; transform: translateX(-2px) rotate(45deg); }
 .scene-controls [data-previous]::after { transform: translateX(2px) rotate(-135deg); }
 .scene-controls button:focus-visible, .scene-track:focus-visible { outline: 2px solid #5488c7; outline-offset: -2px; }
 @media (hover: hover) {
-  .scene-controls button:hover { background: #e4e9ed; }
+  .scene-controls button:hover { background: #fff; }
 }
