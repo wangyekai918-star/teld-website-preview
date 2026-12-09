@@ -8,7 +8,8 @@
   <script id="site-layout" defer src="../../../../公共资源/site.js?v=41de2118"
     onerror="document.head.appendChild(document.createElement('script')).src='../公共资源/单页预览/入口.js'"></script>
   <link rel="stylesheet" href="assets/css/page.css?v=db34b425">
-  <link rel="stylesheet" href="../公共资源/css/related-products.css?v=2e75eb28">
+  <link rel="stylesheet" href="../公共资源/css/related-products.css?v=2cb37f49">
+  <script defer src="../公共资源/related-products.js"></script>
   <script defer src="assets/js/page.js?v=db2a29fa"></script>
 
 </head>
@@ -257,11 +258,41 @@
 <section class="platform-section related-products" aria-labelledby="related-products-heading">
   <div class="platform-wrap">
     <h2 id="related-products-heading">相关产品</h2>
-    <div class="related-product-grid">
-      <a class="related-product-card" data-product="v2g-240"><span class="related-product-picture"><img src="../公共资源/related-products/v2g-240.webp" loading="lazy" alt=""></span><span class="related-product-caption"><span class="related-product-name">240kW V2G分体式直流充电机</span><svg class="related-product-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8h9M8 3.5 12.5 8 8 12.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
-      <a class="related-product-card" data-product="v2g-20"><span class="related-product-picture"><img src="../公共资源/related-products/v2g-20.webp" loading="lazy" alt=""></span><span class="related-product-caption"><span class="related-product-name">20kW V2G一体式直流充电机</span><svg class="related-product-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8h9M8 3.5 12.5 8 8 12.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
-      <a class="related-product-card" data-product="storage-261"><span class="related-product-picture"><img src="../公共资源/related-products/storage-261.webp" loading="lazy" alt=""></span><span class="related-product-caption"><span class="related-product-name">261储能电池</span><svg class="related-product-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8h9M8 3.5 12.5 8 8 12.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
-      <a class="related-product-card" data-product="controller" title="微网控制器示意图"><span class="related-product-picture"><img src="../公共资源/related-products/controller.webp" loading="lazy" alt=""></span><span class="related-product-caption"><span class="related-product-name">微网控制器</span><svg class="related-product-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8h9M8 3.5 12.5 8 8 12.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+    <div class="related-product-gallery">
+      <div class="related-product-grid" id="related-product-track" role="region" aria-labelledby="related-products-heading" tabindex="0">
+        <article class="related-product-card" data-product="v2g-240">
+          <span class="related-product-picture"><img src="../公共资源/related-products/v2g-240.webp" loading="lazy" alt=""></span>
+          <div class="related-product-copy">
+            <h3>V2G分体式直流充电机 <span>240kW</span></h3>
+            <ul><li>240kW 双向充放电</li><li>主机与终端分区布置</li><li>参与场站削峰调度</li></ul>
+          </div>
+        </article>
+        <article class="related-product-card" data-product="v2g-20">
+          <span class="related-product-picture"><img src="../公共资源/related-products/v2g-20.webp" loading="lazy" alt=""></span>
+          <div class="related-product-copy">
+            <h3>V2G一体式直流充电机 <span>20kW</span></h3>
+            <ul><li>20kW 双向充放电</li><li>充放电单元集成在一台设备</li><li>适合园区车网互动试点</li></ul>
+          </div>
+        </article>
+        <article class="related-product-card" data-product="storage-261">
+          <span class="related-product-picture"><img src="../公共资源/related-products/storage-261.webp" loading="lazy" alt=""></span>
+          <div class="related-product-copy">
+            <h3>261储能电池</h3>
+            <ul><li>低谷储电，高峰释放</li><li>与光伏、充电负荷协同运行</li><li>就地储存富余电量</li></ul>
+          </div>
+        </article>
+        <article class="related-product-card" data-product="controller" title="微网控制器示意图">
+          <span class="related-product-picture"><img src="../公共资源/related-products/controller.webp" loading="lazy" alt=""></span>
+          <div class="related-product-copy">
+            <h3>微网控制器</h3>
+            <ul><li>集中查看微网运行状态</li><li>协调光伏、储能与充电负荷</li><li>按时段配置能量调度策略</li></ul>
+          </div>
+        </article>
+      </div>
+      <div class="related-product-controls">
+        <button type="button" class="related-product-prev" aria-label="上一个产品" aria-controls="related-product-track" disabled></button>
+        <button type="button" class="related-product-next" aria-label="下一个产品" aria-controls="related-product-track"></button>
+      </div>
     </div>
   </div>
 </section>
