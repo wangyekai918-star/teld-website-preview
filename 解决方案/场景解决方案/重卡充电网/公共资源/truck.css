@@ -12,8 +12,17 @@ body {margin:0;color:#606060;background:#fff;font-family:var(--site-font-sans,"P
 .station,.diagram img {width:100%}
 .station {border-radius:16px}
 .benefits {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5.8%}
-.benefits article {border-top:2px solid #c5c5c5;padding-top:16px}
-.benefits article:nth-child(2) {border-color:#8cbdff}
+.benefits article {position:relative;border-top:2px solid #c5c5c5;padding-top:16px}
+@media (hover:hover) {
+  .benefits article::before {
+    content:"";position:absolute;inset:-2px 0 auto;height:2px;
+    background:#8cbdff;transform:scaleX(0);transform-origin:right;pointer-events:none;
+  }
+  .benefits article:hover::before {transform:scaleX(1);transform-origin:left}
+}
+@media (hover:hover) and (prefers-reduced-motion:no-preference) {
+  .benefits article::before {transition:transform .3s cubic-bezier(.4,0,.2,1)}
+}
 .benefits p {font-size:16px;line-height:1.75;font-weight:300;color:#909090}
 .diagram {display:block;cursor:zoom-in}
 .truck dialog {padding:0;border:0;border-radius:16px;width:min(1440px,96vw);max-width:96vw;color:#606060}
@@ -53,11 +62,19 @@ body {margin:0;color:#606060;background:#fff;font-family:var(--site-font-sans,"P
 .case-track figure {position:relative;flex:0 0 var(--case-width);border-radius:18px;overflow:hidden;scroll-snap-align:start;background:#eef1f4}
 .case-track img {width:100%;aspect-ratio:839/518;object-fit:cover}
 .case-track figcaption {position:absolute;inset:auto 3.8% 4.5%;color:#fff;font-size:var(--caption);line-height:1.45;text-shadow:0 1px 4px #0009}
-:is(.gallery,.product-controls) button {position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;border:0;border-radius:50%;background:#fffffff2;color:#333;box-shadow:0 2px 10px #0002;cursor:pointer}
-:is(.gallery,.product-controls) button::after {content:"";display:inline-block;width:9px;height:9px;border:solid currentColor;border-width:2px 2px 0 0;transform:rotate(45deg);margin-right:4px}
+:is(.gallery,.product-controls) button {
+  display:grid; place-items:center; padding:0;
+  position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;border:0;border-radius:50%;background:#fffffff2;color:#333;box-shadow:0 2px 10px #0002;cursor:pointer
+}
+:is(.gallery,.product-controls) button::after {
+  content:""; width:10px; height:16px; background:currentColor;
+  clip-path:polygon(15% 0, 100% 50%, 15% 100%, 0 91%, 70% 50%, 0 9%);
+  /* 平衡箭尖与开口两端的视觉重量。 */
+  transform:translateX(1.5px);
+}
 .gallery .case-prev {left:2%}
 .gallery .case-next {right:2%}
-:is(.gallery .case-prev,.product-prev)::after {transform:rotate(-135deg);margin:0 0 0 4px}
+:is(.gallery .case-prev,.product-prev)::after { transform:translateX(-1.5px) scaleX(-1); }
 .product-prev {right:calc(100% + 14px)}
 .product-next {left:calc(100% + 14px)}
 .product-controls button:disabled {opacity:.35;cursor:default}

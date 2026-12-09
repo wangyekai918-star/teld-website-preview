@@ -111,12 +111,18 @@
   pointer-events: none;
 }
 .scene-controls button {
-  display: grid; place-items: center; width: 40px; height: 40px;
+  display:grid; place-items:center; padding:0;
+  width: 40px; height: 40px;
   border: 0; border-radius: 50%; color: #333; background: #fffffff2;
   box-shadow: 0 2px 10px #0002; cursor: pointer; pointer-events: auto;
 }
-.scene-controls button::after { content: ""; width: 9px; height: 9px; border: solid currentColor; border-width: 2px 2px 0 0; transform: translateX(-2px) rotate(45deg); }
-.scene-controls [data-previous]::after { transform: translateX(2px) rotate(-135deg); }
+.scene-controls button::after {
+  content:""; width:10px; height:16px; background:currentColor;
+  clip-path:polygon(15% 0, 100% 50%, 15% 100%, 0 91%, 70% 50%, 0 9%);
+  /* 平衡箭尖与开口两端的视觉重量。 */
+  transform:translateX(1.5px);
+}
+.scene-controls [data-previous]::after { transform:translateX(-1.5px) scaleX(-1); }
 .scene-controls button:focus-visible, .scene-track:focus-visible { outline: 2px solid #5488c7; outline-offset: -2px; }
 @media (hover: hover) {
   .scene-controls button:hover { background: #fff; }

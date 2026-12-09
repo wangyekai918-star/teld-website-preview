@@ -39,16 +39,18 @@
 .related-product-copy li + li {margin-top:3px}
 .related-product-copy li::before {content:"·"}
 .related-product-controls button {
-  position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;padding:0;
-  border:0;border-radius:50%;background:#fffffff2;color:#333;box-shadow:0 2px 10px #0002;cursor:pointer;
+  display:grid; place-items:center; padding:0;
+  position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;border:0;border-radius:50%;background:#fffffff2;color:#333;box-shadow:0 2px 10px #0002;cursor:pointer;
 }
 .related-product-controls button::after {
-  content:"";display:inline-block;width:9px;height:9px;border:solid currentColor;
-  border-width:2px 2px 0 0;transform:rotate(45deg);margin-right:4px;
+  content:""; width:10px; height:16px; background:currentColor;
+  clip-path:polygon(15% 0, 100% 50%, 15% 100%, 0 91%, 70% 50%, 0 9%);
+  /* 平衡箭尖与开口两端的视觉重量。 */
+  transform:translateX(1.5px);
 }
 .related-product-prev {right:calc(100% + 14px)}
 .related-product-next {left:calc(100% + 14px)}
-.related-product-controls .related-product-prev::after {transform:rotate(-135deg);margin:0 0 0 4px}
+.related-product-controls .related-product-prev::after { transform:translateX(-1.5px) scaleX(-1); }
 .related-product-controls button:disabled {opacity:.35;cursor:default}
 @media(hover:hover) and (prefers-reduced-motion:no-preference) {
   .related-product-picture img {transition:transform .25s ease}
