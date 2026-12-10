@@ -1,7 +1,5 @@
-.related-products {color:#606060}
 .related-products .platform-wrap {width:min(77%,1362px)}
-.related-products h2 {font-size:36px;font-weight:400;line-height:1.4}
-.related-product-gallery {position:relative;margin-top:clamp(32px,2.85vw,55px)}
+.related-product-gallery {color:#606060;position:relative;margin-top:clamp(32px,2.85vw,55px)}
 .related-product-grid {
   --product-gap:5.8%;
   display:grid;
@@ -58,14 +56,12 @@
 }
 @media(max-width:1100px) {
   .related-products .platform-wrap {width:90%}
-  .related-products h2 {font-size:30px}
   .related-product-grid {--product-gap:24px}
   .related-product-controls button {width:32px;height:32px}
   .related-product-prev {right:calc(100% + 4px)}
   .related-product-next {left:calc(100% + 4px)}
 }
 [data-device="移动端"] .related-products .platform-wrap {width:min(calc(100% - 40px),1362px)}
-[data-device="移动端"] .related-products h2 {font-size:26px}
 [data-device="移动端"] .related-product-gallery {margin-top:24px}
 [data-device="移动端"] .related-product-grid {--product-gap:12px;grid-auto-columns:100%}
 [data-device="移动端"] .related-product-card {display:grid;grid-template-columns:30% 1fr;align-items:start;gap:12px;padding:18px 14px;border-radius:12px}
