@@ -41,7 +41,10 @@
 
   const products = document.querySelector('.products');
   // 暂用同款产品补齐第二组，待正式产品清单到位后移除此行。
-  products.append(...Array.from(products.children, card => card.cloneNode(true)));
-  mountCarousel(products, document.querySelector('.product-prev'), document.querySelector('.product-next'));
+  const originalProducts = Array.from(products.children);
+  products.append(...originalProducts.map(card => card.cloneNode(true)));
+  // 移动端从第二组的首款开始，使首屏两侧都能露出相邻产品。
+  const firstProduct = document.documentElement.dataset.device === '移动端' ? originalProducts.length : 0;
+  mountCarousel(products, document.querySelector('.product-prev'), document.querySelector('.product-next'), firstProduct);
   mountCarousel(document.querySelector('.case-track'), document.querySelector('.case-prev'), document.querySelector('.case-next'), 1);
 })();
