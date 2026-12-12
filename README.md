@@ -1,0 +1,75 @@
+# 特来电官网更新记录
+
+[打开官网预览](https://wangyekai918-star.github.io/teld-website-preview/)
+
+按上线时间倒序排列，均为北京时间。双端指 PC 和移动端。点击版本号可查看对应的代码改动。
+
+<!-- 每次官网改版都在本文件顶部补充上线时间、页面、适用端、改动内容和版本链接，保留历史记录。 -->
+
+## 2026-12-12 16:45 · 充电设备详情与全站图片命名
+
+[`300d142`](https://github.com/wangyekai918-star/teld-website-preview/commit/300d1422de5ceba943ff4451ee40539aa95c6dd2) · PC、移动端
+
+**8 类、31 款充电设备均可从菜单进入独立详情页。** 本次重做 G3-80kW 模板，并新增 30 个产品详情页。
+
+| 页面 | 适用端 | 本次改动 |
+| --- | --- | --- |
+| 全站顶部导航 · 产品 | 双端 | 按产品资料重排 8 个分类、31 款设备，更新产品简称、三条亮点和设备图，校准图片视觉大小，关联各自详情页。 |
+| 充电网设备菜单 | 移动端 | 分类锚点随列表滚动更新高亮，点按可直接定位到对应分类。 |
+| 充电网设备详情 | 双端 | 首屏背景和产品图分离，按产品资料展示关键词或简介、产品优势、型号、技术参数和使用场景。 |
+| 多型号设备 | 双端 | 参数相同的型号共用一组参数，参数不同的型号分组配图展示。PC 空间足够时并排显示，移动端纵向展开。 |
+| 重卡充电网 · 相关产品 | 移动端 | 按轮廓校准设备图片大小和底部对齐，统一图片与标题之间的 22px 间距。 |
+| 光储充放检一体化 · 相关产品 | 移动端 | 改为上图下文，调整图片高度、卡片内边距和标题间距。 |
+| 官网及流量合作 | 双端 | WebP、JPG 按官网、栏目、页面、用途分级命名，同步更新页面、样式、导航和独立预览中的图片路径。 |
+
+<details>
+<summary>设备分类、图片命名示例与待补充资料</summary>
+
+### 设备分类
+
+箱变 2 款、分体式直流 11 款、单桩 4 款、交流 3 款、自动充电 3 款、V2G 微网 4 款、充电模块 3 款、安全管理 1 款。
+
+### 图片与预览
+
+- 虚拟电厂产品图示例为 `www-pd-vpp-response.webp`，重卡解决方案相关产品图示例为 `www-sol-truck-related-d1.webp`。
+- GitHub Pages 首页继续使用视频静态封面。流量合作只发布运行所需的静态文件。
+
+### 待补充内容
+
+- 子母机式直流充电机的型号、参数明细和待补充说明保留红色「待完善」标记。
+- 11 款设备的 20 个场景图位暂用灰底，涉及 8 类场景。
+
+</details>
+
+## 2026 年 12 月 · 早前版本
+
+| 上线时间 | 页面 | 适用端 | 更新内容 | 版本 |
+| --- | --- | --- | --- | --- |
+| 12-10 14:07 | 虚拟电厂 · 应用案例 | 双端 | 案例数据沿用正文的字体、字号和字重，仅用蓝色强调关键数据，取消对「2026」的高亮。 | [`4f17b06`](https://github.com/wangyekai918-star/teld-website-preview/commit/4f17b06d813504886b8df72f38c64e49898b58dc) |
+| 12-10 11:18 | 光储充放检一体化 | 双端 | 「相关产品」标题与本页其他板块的标题样式统一。 | [`e97db25`](https://github.com/wangyekai918-star/teld-website-preview/commit/e97db25e8b7bbed63bc22286e078d0b30269a39e) |
+| 12-10 09:42 | 重卡充电网 | 移动端 | 相关产品改为上图下文，居中横滑，两侧露出相邻卡片。隐藏切换箭头，去掉架构图的「放大查看」提示。 | [`6fa4b03`](https://github.com/wangyekai918-star/teld-website-preview/commit/6fa4b0346e8ccbe10e8d3c364beb5c6c8495fd40) |
+| 12-09 11:38 | 重卡充电网 · 方案优势 | PC | 将鼠标悬停时的蓝色描边调整为 `#5CA7F7`。 | [`ad55ad0`](https://github.com/wangyekai918-star/teld-website-preview/commit/ad55ad0cd4be9064e9043c9af15126cb81803a7d) |
+| 12-09 11:37 | 全站轮播、重卡充电网 | 双端 | 调整轮播箭头在圆形按钮中的视觉位置。PC 端鼠标移入重卡优势卡片时，顶部蓝线从左向右展开，移出恢复灰色。 | [`6ea2ce6`](https://github.com/wangyekai918-star/teld-website-preview/commit/6ea2ce696981155d472aacb25cc157c52d90efd2) |
+| 12-09 11:20 | G3-80kW · 适用场景 | 双端 | 将场景轮播箭头移到图片左右两侧，与其他轮播的操作位置统一。 | [`88ebac6`](https://github.com/wangyekai918-star/teld-website-preview/commit/88ebac6f09a56077eb3fc5ec786eaf14d9462faf) |
+| 12-09 11:15 | 光储充放检一体化 | 双端 | 相关产品改用重卡方案的卡片布局和轮播样式，统一图片、产品介绍与切换控件。 | [`601d357`](https://github.com/wangyekai918-star/teld-website-preview/commit/601d35777e5ee0a078bf1fa1e0e9f60f7b76768a) |
+| 12-09 10:41 | 公共导航、公司简介、重卡、产品和加盟合作 | 双端 | 更新产品、解决方案和关于特来电的下拉导航。上线公司简介与重卡充电网方案，调整 G3-80kW 详情、虚拟电厂配图和加盟套餐按钮。 | [`8daf413`](https://github.com/wangyekai918-star/teld-website-preview/commit/8daf4138bfda42fd88443f26cffa911e87a1d764) |
+| 12-07 11:48 | 加盟合作 | 双端 | 更新三个合作案例的标题，替换世贸大厦充电站图片，补充高德、百度地图的电站推送说明。 | [`7101dde`](https://github.com/wangyekai918-star/teld-website-preview/commit/7101dde24bea719de329e518dd4efbc475ed2dfa) |
+| 12-02 09:58 | 平台软件与平台解决方案 | 双端 | 对齐菜单名称与详情页标题，调整综合能源运营、全域双车停充管和场站 AI 全托管的标题换行，缩小首屏上下留白。 | [`a55399c`](https://github.com/wangyekai918-star/teld-website-preview/commit/a55399c1161ac977d62af24418c7014207d4f7d9) |
+| 12-01 18:44 | 家充桩入口、页面跳转 | 双端 | PC 端右侧工具栏增加家充桩入口，悬停显示商品二维码。手机打开分享的 PC 页面链接时自动切换至移动版。 | [`ff3d77e`](https://github.com/wangyekai918-star/teld-website-preview/commit/ff3d77efd3b84258498ef3d4d1b40f3eb5558dab) |
+| 12-01 17:34 | 流量合作、产品导航、移动端交互 | 双端 | 流量合作以独立站点在新页面打开。调整充电设备导航，优化移动端套餐居中滑动及方案切换体验。 | [`424da7b`](https://github.com/wangyekai918-star/teld-website-preview/commit/424da7be97ac279723d1aaeecf8f452c85bdec07) |
+| 12-01 15:33 | 产品与解决方案 · 咨询弹窗 | 双端 | 按各页对应的业务资料恢复联系人、电话和可用邮箱。 | [`b6fa70c`](https://github.com/wangyekai918-star/teld-website-preview/commit/b6fa70c6d1dee851c1b335d39d844458480547a3) |
+| 12-01 15:26 | 正文排版、方案咨询 | 移动端 | 修复手机上长段落右侧异常留白，恢复能源解决方案咨询弹窗的联系信息。 | [`3c9211c`](https://github.com/wangyekai918-star/teld-website-preview/commit/3c9211c6da773708d2fe41b8dabab5b805ad6b19) |
+| 12-01 15:03 | 全站大标题 | 双端 | 大标题改用精简版 MiSans Semibold，字间距恢复默认。 | [`25a95fd`](https://github.com/wangyekai918-star/teld-website-preview/commit/25a95fd4d85cb3bc0a768f864a656c5f209fedd6) |
+| 12-01 14:22 | 产品菜单、全站标题 | 双端 | 校准菜单中横向和竖向设备图的显示大小，调整卡片高度及全站标题的字号、字重和字间距。 | [`f403d54`](https://github.com/wangyekai918-star/teld-website-preview/commit/f403d54b391214eb178e4b055924d4083dc7180d) |
+| 12-01 14:05 | 导航、解决方案、全站标题 | 双端 | 调整大标题字间距与 Windows 字重，优化菜单字号，解决方案分为「场景解决方案」和「平台解决方案」。 | [`4b8b33b`](https://github.com/wangyekai918-star/teld-website-preview/commit/4b8b33be8c8a1d6884c5310efde227ec563272cb) |
+| 12-01 13:30 | 全站导航与业务页面 | 双端 | 接入公共导航，调整菜单结构，同步更新产品、解决方案和加盟合作页面。 | [`198dae8`](https://github.com/wangyekai918-star/teld-website-preview/commit/198dae880c4df761c3d6b48e05a79936972bc8ab) |
+
+## 2026 年 11 月发布记录
+
+| 上线时间 | 页面 | 适用端 | 更新内容 | 版本 |
+| --- | --- | --- | --- | --- |
+| 11-30 09:56 | G3-80kW · 技术参数 | 移动端 | 将参数区域的产品图缩小 20%，为参数内容留出空间。 | [`fed0531`](https://github.com/wangyekai918-star/teld-website-preview/commit/fed053190249527d77cc20429489a4c6169b7987) |
+| 11-30 09:53 | 产品与解决方案 | 双端 | 同步更新产品详情及解决方案预览页面和对应的导航入口。 | [`893f1dd`](https://github.com/wangyekai918-star/teld-website-preview/commit/893f1ddd655d407039d0b94dd85aa06a5e956871) |
+| 11-27 17:27 | 产品导航 | 双端 | 按设备类别分组展示产品卡片，调整导航中的产品名称。 | [`3739902`](https://github.com/wangyekai918-star/teld-website-preview/commit/37399028b0e12652b3b3d95beea95a51961caf69) |
+| 11-27 16:48 | 场景轮播、板块标题 | 双端 | 调整场景轮播控件的居中位置，板块标题最大字号设为 48px。 | [`0b83a3a`](https://github.com/wangyekai918-star/teld-website-preview/commit/0b83a3a70a9cdf8db14e359aa4cdcde994560405) |
+| 11-27 16:43 | 官网首版 | 双端 | 上线 PC 和移动端预览，首页视频使用首帧图片展示。 | [`d77687d`](https://github.com/wangyekai918-star/teld-website-preview/commit/d77687d15b0ebe58cfde7739eac45f043d9c2f7b) |
