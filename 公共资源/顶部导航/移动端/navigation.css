@@ -110,10 +110,6 @@
 #site-nav .tn-panel:has(.tn-mega) .tn-families button {color:#9c9c9c;font-weight:500}
 #site-nav .tn-panel:has(.tn-mega) .tn-families button:hover {color:var(--ink)}
 #site-nav .tn-panel:has(.tn-mega) .tn-families button[aria-pressed=true] {font-weight:650;color:var(--menu-selected)}
-#site-nav .tn-index {display:grid;align-content:start;justify-items:start;overflow:auto;gap:2px}
-#site-nav .tn-index button {padding:5px 0;font-size:14px;line-height:1.5;color:#6a6e72}
-#site-nav .tn-index button:hover {color:var(--ink)}
-#site-nav .tn-index button[aria-current=location] {font-weight:500;color:var(--menu-selected)}
 #site-nav .tn-dismiss,#site-nav .tn-group-select {display:none}
 #site-nav .tn-directory,#site-nav .tn-about {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 #site-nav .tn-about {max-width:760px;margin-left:auto;grid-auto-flow:column;grid-template-rows:repeat(3,auto)}
@@ -289,6 +285,33 @@ html.mobile-menu-open {overflow:hidden;overscroll-behavior:none}
   padding:4px var(--gutter) max(20px,env(safe-area-inset-bottom));
 }
 #site-nav .tn-main {flex:1}
+/* 分类条与一级切换栏固定在滚动列表外，仅设备目录使用。 */
+#site-nav .tn-rail:has(+ .tn-index) {padding-bottom:2px}
+#site-nav .tn-index {
+  position:relative;display:flex;flex:none;align-items:center;justify-content:safe center;gap:8px;
+  padding-inline:calc(var(--gutter) - 8px);overflow-x:auto;overscroll-behavior-x:contain;
+  scrollbar-width:none;border-bottom:1px solid #eef0f2;
+  -webkit-mask-image:linear-gradient(to right,transparent,#000 12px,#000 calc(100% - 12px),transparent);
+  mask-image:linear-gradient(to right,transparent,#000 12px,#000 calc(100% - 12px),transparent);
+}
+#site-nav .tn-index::-webkit-scrollbar {display:none}
+#site-nav .tn-index a {
+  flex:none;position:relative;display:flex;align-items:center;min-height:44px;padding-inline:8px;
+  font-size:14px;line-height:1.4;font-weight:500;color:#60656b;white-space:nowrap;
+  transition:color .16s ease;
+}
+#site-nav .tn-index a::after {
+  content:"";position:absolute;bottom:0;left:50%;width:20px;height:3px;
+  border-radius:3px;background:var(--menu-selected);transform:translateX(-50%) scaleX(0);
+  transition:transform .18s ease;
+}
+#site-nav .tn-index a[aria-current=location] {color:var(--menu-selected);font-weight:600}
+#site-nav .tn-index a[aria-current=location]::after {transform:translateX(-50%) scaleX(1)}
+#site-nav .tn-index a:focus-visible {outline:2px solid var(--menu-selected);outline-offset:-2px}
+#site-nav .tn-index + .tn-main {padding-block:16px 0}
+/* 末组只有一款产品时，仍能定位到和其他分类相同的起点。 */
+#site-nav .tn-equipment-groups {height:100%}
+#site-nav .tn-equipment-group:last-child {min-height:100%;padding-bottom:max(20px,env(safe-area-inset-bottom))}
 #site-nav .tn-cards {grid-template-columns:repeat(2,minmax(0,1fr));padding-bottom:0}
 #site-nav .tn-model {justify-content:flex-start}
 #site-nav .tn-picture {height:calc(clamp(112px,32vw,162px) + var(--tn-equipment-extra-height, 0px));padding:12px 6% 4px}
@@ -319,7 +342,19 @@ html.mobile-menu-open {overflow:hidden;overscroll-behavior:none}
   #site-nav .tn-families::before {transition:none}
 }
 
-#site-nav .tn-equipment-group {--tn-equipment-extra-height:14px}
+#site-nav .tn-equipment-group .tn-cards {grid-template-columns:1fr;gap:16px}
+@media (min-width:600px) {
+  #site-nav .tn-equipment-group .tn-cards {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+#site-nav .tn-equipment-group .tn-picture {width:min(100%,236px);height:164px;padding:0;margin-inline:auto}
+#site-nav .tn-equipment-group .tn-picture img {position:relative;object-fit:contain;mix-blend-mode:normal}
+#site-nav .tn-equipment-group .tn-caption {padding:10px 18px 18px;color:#606060}
+#site-nav .tn-equipment-group .tn-caption strong {white-space:pre-line;text-wrap:pretty}
+#site-nav .tn-equipment-group .tn-highlights {
+  display:grid;gap:5px;list-style:none;margin:10px 0 0;padding:0;color:#777;font-size:13px;line-height:1.5;font-weight:400;
+}
+#site-nav .tn-equipment-group .tn-highlights li {display:flex;gap:.45em}
+#site-nav .tn-equipment-group .tn-highlights li::before {content:"·";flex:none}
 #site-nav .tn-equipment-group + .tn-equipment-group {margin-top:24px}
 #site-nav .tn-equipment-group h2 {margin:0 0 12px;font-size:18px;font-weight:600;line-height:1.4;text-align:left}
 

@@ -276,39 +276,16 @@
   position:relative;flex:none;width:100%;height:auto;aspect-ratio:332 / 240;padding:0;overflow:hidden;
 }
 #site-nav .tn-equipment-group .tn-picture img {
-  position:absolute;left:var(--image-x,50%);top:var(--image-y,50%);translate:-50% -50%;
-  width:var(--image-width,80%);height:auto;max-width:none;
+  position:relative;object-fit:contain;mix-blend-mode:normal;
 }
-/* Optical sizes follow the visible equipment silhouette inside each source image. */
-#site-nav .tn-equipment-group [data-art="menu-hv"] {--image-width:96.9%;--image-y:46.7%}
-#site-nav .tn-equipment-group [data-art="v4"] {--image-width:44.1%}
-#site-nav .tn-equipment-group [data-art="liquid-720"] {--image-width:30%;--image-x:48.9%;--image-y:50.7%}
-#site-nav .tn-equipment-group [data-art="menu-d1"] {--image-width:72%;--image-y:51.2%}
-#site-nav .tn-equipment-group [data-art="fast-terminal"] {--image-width:39%}
-#site-nav .tn-equipment-group [data-art="super-terminal"] {--image-width:31.8%;--image-x:48.5%}
-#site-nav .tn-equipment-group [data-art="g3-40"] {--image-width:22%}
-#site-nav .tn-equipment-group [data-art="g3-80"] {--image-width:55.4%}
-#site-nav .tn-equipment-group [data-art="g3-120-160"] {--image-width:52%;--image-y:50.7%}
-#site-nav .tn-equipment-group [data-art="g3-240"] {--image-width:79.6%}
-#site-nav .tn-equipment-group [data-art="ac-journey"] {--image-width:25.8%}
-#site-nav .tn-equipment-group [data-art="ac-pilot"] {--image-width:30.9%}
-#site-nav .tn-equipment-group [data-art="bow"] {--image-width:48.3%}
-#site-nav .tn-equipment-group [data-art="robot"] {--image-width:83.4%}
-#site-nav .tn-equipment-group [data-art="v2g-240"] {--image-width:56.2%;--image-x:54.5%;--image-y:51.3%}
-#site-nav .tn-equipment-group [data-art="v2g-20"] {--image-width:22%}
-#site-nav .tn-equipment-group [data-art="storage-261"] {--image-width:51.6%}
-#site-nav .tn-equipment-group [data-art="controller"] {--image-width:94.1%;--image-y:50.8%}
-#site-nav .tn-equipment-group [data-art="module-50"] {--image-width:69.9%}
-#site-nav .tn-equipment-group [data-art="module-60"] {--image-width:80.2%}
-#site-nav .tn-equipment-group [data-art="module-acdc"] {--image-width:83%}
-#site-nav .tn-equipment-group [data-art="module-dcdc"] {--image-width:69.9%}
-#site-nav .tn-equipment-group [data-art="safety-device"] {--image-width:69.2%}
 #site-nav .tn-equipment-group .tn-caption {
   display:flex;flex-direction:column;align-items:flex-start;gap:4px;
   min-height:0;padding:10px clamp(12px,1.1vw,20px) 22px;
   text-align:left;font-size:16px;font-weight:400;line-height:normal;color:var(--catalog-text);
 }
-#site-nav .tn-equipment-group .tn-caption small {margin:0;font:inherit;color:inherit}
+#site-nav .tn-equipment-group .tn-caption strong {white-space:pre-line;text-wrap:pretty}
+#site-nav .tn-equipment-group .tn-highlights {min-width:0;line-height:1.5}
+#site-nav .tn-equipment-group .tn-model[href]:is(:hover,:focus-visible) strong {color:var(--menu-selected)}
 #site-nav .tn-highlights {
   display:grid;gap:6px;margin:8px 0 0;padding:0;list-style:none;
   font-size:12px;font-weight:300;line-height:normal;color:#909090;

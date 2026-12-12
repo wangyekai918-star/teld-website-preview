@@ -5,7 +5,7 @@
 .swiper-slide .video-wrap[data-home-5] { position: absolute; inset: 0px; }
 .swiper-slide .video-wrap .preview-still[data-home-5] { width: 100%; height: 100%; object-fit: cover; }
 .swiper-slide .img-poster[data-home-5] { position: absolute; inset: 0px; display: block; width: 100%; height: 100%; }
-.swiper-slide div.img-poster[data-home-5] { width: 100%; height: 100%; background-size: cover; background-position: center center; background-image: url("../../../公共资源/media/teld-official-index-intr-01-mid.jpg"); }
+.swiper-slide div.img-poster[data-home-5] { width: 100%; height: 100%; background-size: cover; background-position: center center; background-image: url("../../../公共资源/media/www-home-intro-01-mid.jpg"); }
 .swiper-slide .mask-poster-pc[data-home-5] { background: rgba(40, 40, 40, 0.35); }
 .swiper-slide .bg-info[data-home-5] { pointer-events: none; z-index: 2; position: absolute; display: flex; left: 50%; top: 13.796%; transform: translate(-50%, 0px); -webkit-box-orient: vertical; -webkit-box-direction: normal; flex-direction: column; }
 .swiper-slide .bg-info .video-title[data-home-5] { line-height: 32px; margin-bottom: 16px; color: rgb(255, 255, 255); font-size: 32px; font-weight: normal; text-align: center; }
@@ -17,7 +17,7 @@
 .slide3 .slide-wrap[data-home-5] { background-color: rgb(255, 255, 255); }
 .slide-wrap-floor3[data-home-5] { display: flex; -webkit-box-orient: vertical; -webkit-box-direction: normal; flex-direction: column; -webkit-box-pack: center; justify-content: center; }
 .swiper-slide-last[data-home-5] { position: relative; }
-.swiper-slide-last .slide-wrap[data-home-5] { position: absolute; display: flex; inset: 0px; -webkit-box-pack: center; justify-content: center; -webkit-box-align: center; align-items: center; background-size: cover; background-position: center center; background-image: url("../../../公共资源/media/teld-official-index-footer-bg.jpg"); }
+.swiper-slide-last .slide-wrap[data-home-5] { position: absolute; display: flex; inset: 0px; -webkit-box-pack: center; justify-content: center; -webkit-box-align: center; align-items: center; background-size: cover; background-position: center center; background-image: url("../../../公共资源/media/www-home-footer-bg.jpg"); }
 .swiper-slide-last .content[data-home-5] { margin-top: -12%; }
 .swiper-slide-last .h2[data-home-5] { margin-bottom: 34px; line-height: 45px; font-size: 45px; color: rgb(255, 255, 255); font-weight: bold; text-align: center; }
 .swiper-slide-last .h5[data-home-5] { display: flex; -webkit-box-pack: center; justify-content: center; margin-bottom: 42px; }
@@ -27,7 +27,7 @@
 .swiper-slide-last .button .slash[data-home-5] { width: 2px; height: 18px; background: rgb(255, 255, 255); margin: 0px 0.7em; }
 .swiper-slide-corp[data-home-5] { position: relative; height: auto; }
 .swiper-slide-corp ul[data-home-5], .swiper-slide-corp li[data-home-5], .swiper-slide-corp ol[data-home-5] { list-style: none; margin: 0px; padding: 0px; }
-.swiper-slide-corp .slide-wrap .content[data-home-5] { background-image: url("../media/teld-official-index-corp-bg-pc.jpg"); background-size: 100% 100%; }
+.swiper-slide-corp .slide-wrap .content[data-home-5] { background-image: url("../media/www-home-corp-bg-pc.jpg"); background-size: 100% 100%; }
 .swiper-slide-corp .content[data-home-5] { display: flex; -webkit-box-pack: justify; justify-content: space-between; border: pink; padding: 69px 196px 135px; }
 .swiper-slide-corp .content .content-left[data-home-5] { flex-shrink: 1; width: 812px; margin-right: 40px; }
 .swiper-slide-corp .content .content-left .left-title[data-home-5] { margin-bottom: 28px; line-height: 26px; font-size: 26px; color: rgb(255, 255, 255); font-weight: bold; }
@@ -54,7 +54,7 @@ ul[data-home-6], ol[data-home-6], li[data-home-6] { margin: 0px; padding: 0px; l
 .floor-videos .swiper-slide[data-home-6] { height: 100vh; }
 .floor-videos .swiper-slide .video-wrap[data-home-6] { position: absolute; inset: 0px; background-size: cover; background-repeat: no-repeat; background-position: center center; max-height: 100vh; }
 .floor-videos .swiper-slide .video-wrap .preview-still[data-home-6] { width: 100%; height: 100%; object-fit: cover; }
-.floor-videos .swiper-slide1 .video-wrap[data-home-6] { background-image: url("../media/teld-official-index-beta-01.jpg"); }
+.floor-videos .swiper-slide1 .video-wrap[data-home-6] { background-image: url("../media/www-home-video-poster-01.jpg"); }
 .floor-videos .slide-wrap[data-home-6] { height: 100%; background-size: cover; }
 .info-block[data-home-6] { user-select: none; box-sizing: border-box; z-index: 2; position: absolute; bottom: 91px; left: 50%; transform: translateX(-50%); display: flex; -webkit-box-align: center; align-items: center; height: 127px; background: rgba(0, 42, 71, 0.5); border-radius: 26px; padding: 18px 23px 20px; white-space: nowrap; }
 .info-block .info-block-left[data-home-6] { display: flex; -webkit-box-orient: vertical; -webkit-box-direction: normal; flex-direction: column; -webkit-box-pack: center; justify-content: center; -webkit-box-align: center; align-items: center; }

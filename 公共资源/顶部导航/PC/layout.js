@@ -2,7 +2,7 @@ window.siteHeader = `<header id="site-nav" aria-label="网站导航">
   <div class="tn-bar">
     <div class="tn-bar-inner">
       <a class="tn-logo" href="@root/index.html" aria-label="特来电首页">
-        <img class="tn-color-logo" src="@assets/teld-logo-transparent.webp" alt="特来电">
+        <img class="tn-color-logo" src="@assets/www-common-nav-logo.webp" alt="特来电">
         <img class="tn-light-logo" src="@assets/teld-on-dark.png" alt="">
       </a>
       <nav class="tn-desktop" data-nav-items aria-label="主导航"></nav>

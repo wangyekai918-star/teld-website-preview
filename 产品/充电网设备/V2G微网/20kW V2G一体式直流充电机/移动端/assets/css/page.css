@@ -1,0 +1,61 @@
+.hw-detail { --section-gap: 56px; --heading-gap: 28px; }
+.hw-wrap { width: min(680px, calc(100% - 36px)); }
+.hw-detail h2 { font-size: 26px; letter-spacing: .06em; }
+.hw-hero { background-size: auto 70%; }
+.hw-hero-inner {
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: center;
+  gap: 26px;
+  min-height: 0;
+  padding: 40px 0 0;
+}
+.hw-product { grid-row: 1; width: min(84%, 320px); aspect-ratio: 439 / 384; }
+.hw-intro { width: min(100%, 440px); text-align: center; }
+.hw-intro h1 { font-size: 24px; letter-spacing: .02em; }
+.hw-intro .hw-description { margin-top: 18px; font-size: 14px; line-height: 1.8; text-align: left; letter-spacing: normal; }
+.hw-actions { justify-content: center; gap: 16px; margin-top: 30px; }
+.hw-actions :is(button, a) { min-height: 42px; gap: 9px; font-size: 15px; }
+.hw-features, .hw-spec { padding-top: var(--section-gap); }
+.hw-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.hw-cards article { min-height: 0; padding: 16px 14px 20px; }
+.hw-cards img { width: 88px; height: 83px; object-fit: contain; }
+.hw-cards h3 { margin: 18px 0 9px; font-size: 18px; }
+.hw-cards p { line-height: 1.65; text-align: left; }
+.hw-table { font-size: 14px; letter-spacing: normal; }
+.hw-table th:first-child { width: 34%; }
+.hw-table thead th { padding-bottom: 20px; font-size: 15px; }
+.hw-table thead img { width: 130px; height: 104px; margin-bottom: 12px; }
+.hw-table tbody tr { height: 44px; }
+.hw-table td { text-wrap: balance; }
+.hw-apps { padding-bottom: 36px; }
+.scene-carousel { --caption-gap: 14px; --caption-size: 18px; }
+.scene-track { width: 84%; margin-inline: auto; }
+.scene-track figcaption { text-align: center; }
+.scene-controls { display: none; }
+@media (max-width: 359px) {
+  .hw-intro h1 { font-size: 21px; }
+  .hw-actions { gap: 10px; }
+  .hw-actions :is(button, a) { width: calc(50% - 5px); }
+  .hw-cards { gap: 10px; }
+  .hw-cards article { padding-inline: 11px; }
+  .hw-table { font-size: 13px; }
+  .hw-table thead th { font-size: 14px; }
+  .hw-table tbody th { padding-right: 3px; }
+  .hw-table td { padding-inline: 4px; }
+}
+
+.hw-table thead th { overflow-wrap: anywhere; }
+.hw-dimensions { display: block; margin-left: -.5em; }
+@media (max-width: 359px) {
+  .hw-cards h3 { font-size: 16px; }
+  .hw-model { font-size: 13px; }
+}
+
+.hw-install { display: block; margin-bottom: 3px; }
+.hw-table .hw-model { font-size: min(4vw, 15px); }
+.hw-table td { line-height: 1.6; }
+@media (max-width: 359px) {
+  .hw-intro h1 { font-size: 20px; }
+}
+
+.hw-intro h1 .hw-type { display: block; }

@@ -166,7 +166,6 @@ function mountNavigation(host, signal, mountDrawer) {
   }
 
   const art = window.teldNavigationArt;
-  const cardArt = new Map(art.hw);
   const reduce = matchMedia('(prefers-reduced-motion: reduce)');
   const motion = new WeakMap();
   function animate(el, frames, duration, finish, delay = 0) {
@@ -188,12 +187,11 @@ function mountNavigation(host, signal, mountDrawer) {
         '<a href="#tn-group-'+i+'" data-index="'+i+'"'+(i === 0 ? ' aria-current="location"' : '')+'>'+name+'</a>'
       ).join('') + '</nav>';
   }
-  const productPages = new Map([
-    ["products/g3-80", siteRoot + 'index.html?product=g3-80']
-  ]);
-  const productPhotoVersion = '?v=110bf51b';
+  function escapeText(value) {
+    return value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
+  }
   function highlightList(lines) {
-    return '<ul class="tn-highlights">'+lines.map(line => '<li>'+line+'</li>').join('')+'</ul>';
+    return '<ul class="tn-highlights">'+lines.map(line => '<li>'+escapeText(line)+'</li>').join('')+'</ul>';
   }
   function textCard(name, content, href, {icon = '', newTab = false} = {}) {
     const link = href ? 'href="'+href+'"' : 'aria-disabled="true"';
@@ -203,28 +201,32 @@ function mountNavigation(host, signal, mountDrawer) {
   function platformCard({name, page, highlights}) {
     return textCard(name, highlightList(highlights), siteRoot+'index.html?product='+page);
   }
-  function modelCard(name) {
-    const file = cardArt.get(name);
-    const productUrl = productPages.get(file);
-    const link = productUrl ? 'href="' + productUrl + '"' : 'aria-disabled="true"';
-    const isEquipment = !mobileView;
-    let [title, specification] = name.split('\n');
-    let artwork = file;
-    if (isEquipment) {
-      // Catalogue keys retain their full model names for routing and image lookup.
-      const model = /^(V4|D1|G3)-([\d/]+kW(?: Pro)?)(.+)$/.exec(title);
-      if (model) {
-        title = model[1] + model[3];
-        specification = model[2];
-      }
-      if (file === 'products/d1') artwork = 'products/menu-d1';
-    }
-    const highlights = isEquipment && catalog.equipmentHighlights[name];
-    const list = highlights ? highlightList(highlights) : '';
-    const artAttribute = isEquipment ? ' data-art="'+artwork.slice('products/'.length)+'"' : '';
-    const picture = '<div class="tn-picture"'+artAttribute+'><img src="'+commonAssets+'nav-photos/'+artwork+'.webp'+productPhotoVersion+'" alt=""></div>';
-    return '<a class="tn-model" '+link+'>'+picture+
-      '<div class="tn-caption"><strong>'+title+'</strong>'+(specification ? '<small>'+specification+'</small>' : '')+list+'</div></a>';
+  // 图片区宽、高上限和光学校正偏移（百分比），两端共用，保持图片原比例。
+  const equipmentFit = {
+    'hv-integrated': [88, 78, -1], 'substation': [76, 78],
+    'v4-240': [84, 81], 'd1-480': [84, 79], 'v4-pro-600': [84, 73],
+    'v4-liquid-720': [84, 73], 'd1-720-960': [84, 72],
+    'd1-2000-2500-3000': [84, 67], 'd1-3120-3840': [84, 61],
+    'fast-terminal': [84, 88, -6], 'super-terminal': [84, 84, 1],
+    's1-liquid': [84, 80], 'stone': [80, 76, 2],
+    'g3-40': [84, 87, 0, 1], 'g3-80': [84, 76, -2],
+    'g3-120-160': [84, 76, -1.5], 'g3-240-360-500': [84, 73, -2],
+    'ac-journey': [84, 85, 5], 'ac-pilot': [84, 83, -1.5], 'ac-dual': [84, 78],
+    'bow': [84, 80, -4, 3], 'flexible-robot': [84, 64], 'underbody-robot': [77, 76, 0, -6],
+    'v2g-240': [84, 79, -1], 'v2g-20': [84, 88, 1, 1],
+    'storage-261': [84, 74], 'controller': [70, 76],
+    'module-50': [86, 78], 'module-60': [85, 78], 'module-acdc': [70, 78, 1],
+    'safety-device': [84, 63]
+  };
+  function modelCard({name, image, highlights, page}) {
+    const link = page ? 'href="'+siteRoot+'index.html?product='+encodeURIComponent(page)+'"' : 'aria-disabled="true"';
+    const [width, height, x = 0, y = 0] = equipmentFit[image] || [84, 78];
+    const fit = 'width:'+width+'%;height:'+height+'%;left:'+x+'%;top:'+y+'%';
+    const photo = image
+      ? '<img src="'+commonAssets+'nav-photos/equipment/www-common-nav-equipment-'+image+'.webp?v=optical1" style="'+fit+'" alt="" decoding="async">'
+      : '';
+    return '<a class="tn-model" '+link+'><div class="tn-picture">'+photo+'</div>'+
+      '<div class="tn-caption"><strong>'+escapeText(name)+'</strong>'+highlightList(highlights)+'</div></a>';
   }
   function productContent() {
     if (family === 1) {
@@ -271,7 +273,7 @@ function mountNavigation(host, signal, mountDrawer) {
     panel.setAttribute('aria-label',title);
     const grouped = active === 'products' || active === 'solutions';
     if (grouped) {
-      const showGroups = !mobileView && active === 'products' && family === 0;
+      const showGroups = active === 'products' && family === 0;
       const tabs = categories[active].map((name,i) =>
         '<button type="button" data-family="'+i+'" aria-pressed="'+(i===family)+'"><span class="tn-tab-label">'+name+'</span></button>'
       ).join('');
@@ -384,21 +386,23 @@ function mountNavigation(host, signal, mountDrawer) {
     gallery.innerHTML = content();
     gallery.setAttribute('aria-label', categories[active][next]+'目录');
     gallery.scrollTop = 0;
-    if (!mobileView && active === 'products') {
+    if (active === 'products') {
       if (next === 0) {
         gallery.insertAdjacentHTML('beforebegin', equipmentIndex());
       } else {
         panel.querySelector('.tn-index').remove();
       }
     }
-    if (mobileView) gallery.scrollTop = familyOffsets[next];
-    else revealSurface(panel, previousHeight, true);
+    if (mobileView) {
+      gallery.scrollTop = familyOffsets[next];
+      syncEquipmentIndex(true);
+    } else revealSurface(panel, previousHeight, true);
     button.focus({preventScroll:true});
   }
   // Index positions are relative to the first section so every jump keeps the same top inset.
-  function syncEquipmentIndex() {
+  function syncEquipmentIndex(align = false) {
     const index = panel.querySelector('.tn-index');
-    if (!index || panel.hidden) return;
+    if (!index || panel.hidden || panel.inert) return;
     const gallery = panel.querySelector('.tn-main');
     const groups = gallery.querySelectorAll('.tn-equipment-group');
     const firstTop = groups[0].getBoundingClientRect().top;
@@ -408,20 +412,25 @@ function mountNavigation(host, signal, mountDrawer) {
       current = i;
     }
     const link = index.children[current];
-    if (link.hasAttribute('aria-current')) return;
-    index.querySelector('[aria-current]')?.removeAttribute('aria-current');
-    link.setAttribute('aria-current', 'location');
+    if (!link.hasAttribute('aria-current')) {
+      index.querySelector('[aria-current]')?.removeAttribute('aria-current');
+      link.setAttribute('aria-current', 'location');
+    } else if (!align) return;
+    if (mobileView) {
+      // 只移动分类条，避免 scrollIntoView 连带滚动抽屉或底层页面。
+      const left = link.offsetLeft + (link.offsetWidth - index.clientWidth) / 2;
+      index.scrollTo({left, behavior: align || reduce.matches ? 'instant' : 'smooth'});
+      return;
+    }
     const bounds = index.getBoundingClientRect();
     const item = link.getBoundingClientRect();
     if (item.top < bounds.top) index.scrollTop += item.top - bounds.top;
     if (item.bottom > bounds.bottom) index.scrollTop += item.bottom - bounds.bottom;
   }
-  if (!mobileView) {
-    panel.addEventListener('scroll', event => {
-      if (event.target.matches('.tn-main')) syncEquipmentIndex();
-    }, {capture:true, passive:true, signal});
-    window.addEventListener('resize', syncEquipmentIndex, {signal});
-  }
+  panel.addEventListener('scroll', event => {
+    if (event.target.matches('.tn-main')) syncEquipmentIndex();
+  }, {capture:true, passive:true, signal});
+  window.addEventListener('resize', () => syncEquipmentIndex(true), {signal});
   function jumpToEquipment(link) {
     const gallery = panel.querySelector('.tn-main');
     const groups = gallery.querySelectorAll('.tn-equipment-group');
@@ -509,14 +518,15 @@ function mountNavigation(host, signal, mountDrawer) {
       e.preventDefault();
       host.querySelector('.tn-dismiss').click();
     } else if (e.key === 'Escape' && (active || drawerOpen)) {e.preventDefault();closeAll(true);}
-    else if (panel.contains(e.target) && e.target.hasAttribute('data-index') && ['ArrowUp','ArrowDown','Home','End'].includes(e.key)) {
+    else if (panel.contains(e.target) && e.target.hasAttribute('data-index') &&
+      (['ArrowUp','ArrowDown','Home','End'].includes(e.key) || (mobileView && ['ArrowLeft','ArrowRight'].includes(e.key)))) {
       e.preventDefault();
       const count = catalog.groups.length;
       const next = e.key === 'Home' ? 0 : e.key === 'End' ? count - 1 :
-        (Number(e.target.dataset.index) + (e.key === 'ArrowDown' ? 1 : -1) + count) % count;
+        (Number(e.target.dataset.index) + (['ArrowDown','ArrowRight'].includes(e.key) ? 1 : -1) + count) % count;
       const tab = panel.querySelector('[data-index="'+next+'"]');
       jumpToEquipment(tab);
-      tab.focus();
+      tab.focus({preventScroll:true});
     }
     else if (panel.contains(e.target) && e.target.hasAttribute('data-family') && ['ArrowUp','ArrowDown','ArrowLeft','ArrowRight','Home','End'].includes(e.key)) {
       e.preventDefault();

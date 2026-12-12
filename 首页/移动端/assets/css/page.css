@@ -5,13 +5,13 @@
 .swiper-slide .video-wrap[data-home-3] { position: absolute; inset: 0px; }
 .swiper-slide .video-wrap .preview-still[data-home-3] { width: 100%; height: 100%; object-fit: cover; }
 .swiper-slide .img-poster[data-home-3] { position: absolute; inset: 0px; display: block; width: 100%; height: 100%; }
-.swiper-slide div.img-poster[data-home-3] { width: 100%; height: 100%; background-size: cover; background-position: center center; background-image: url("../../../公共资源/media/teld-official-index-intr-01-mid.jpg"); }
+.swiper-slide div.img-poster[data-home-3] { width: 100%; height: 100%; background-size: cover; background-position: center center; background-image: url("../../../公共资源/media/www-home-intro-01-mid.jpg"); }
 .swiper-slide .icon-play-wrap[data-home-3] { position: absolute; top: 45%; left: 50%; transform: translateX(-50%); width: 64px; height: 64px; border-radius: 64px; background-color: rgba(7, 19, 27, 0.47); background-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAI4AAACOCAMAAADQI8A6AAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAABjUExURf///////////////////////////0xpcf///////////////////////////////////////////////////////////////////////////////////////////////////yUnaZwAAAAgdFJOUyTmBRElAR0AIiBNGULzDCoH3hXXO3Ds+TCMgmSpmlfNtI+MAgAABYBJREFUeNrVnNFy4joMhoVjqxJJSQgBQiGU93/Kk1CK2DldHDnxmuqyMx2+kX7Fsi0L3gLNOVOtsjrPkZmuxox5Xmeryjj3FmgQiNKT3DgAwF4NAG5UPVMgEgSh5AMJDAj/s+GPA1MuSPFwepYaeSCBpzYwMdY9URQcYSESFB8SkRDNjeOqDFlYxhIxZpWbHcdVNRJYUJsFwno0EIyFYbIQaJZ4LBCMhrEQbFaApuOYDMUz4R7CzMyA41b5E82oNJSv3EQcZ2oWmKlAXBs3BcetPHFSR2zlwnFMzRZmNcu1CcRxVS6umc9BeeVUOBIoiGISMAWOy9jGwbGcOS2OqclCJLNUGx2O0clGLyCjwRGa+Dx+nConiGyUV2NxTA7/wHLjwREaG5/G/sgDHt3E1Y8fx9UE/8iodj4cl4lv4vsnc89x3IqFJj4Pr9xTnArhnxpWT3B8KR4/3UEj4/hyBo1w4ssHNMKJLx94DBUksdr9iHMLVYJw/YQjWZUwu+Dhc5wK5+HjDHodEyNTJDWDXse2bVpAiqBmwanG6pjssvs8HRvLNKOaqz9x3OiNA7fd+2W/22xbmg3I3r/NoHQOYPN5GWxxOraENLN7QOkc4PKwu/Lse6AGkGZzj+AYVqRl+7F+H3iuIZtLQ2wER/XNIS6XhxvQZTYNUebuOAZBYyxA82kIzQ1HX1jQDUg0ZJFmKTRAqi490Jwaovobx6AF0APNqyGL5gvHrUhwwoEmasjSEC3wxyq+hiRaILEKBpr8HZJogT+v4mtIcguUdVdEDVF2xZGidHrIREOsd08+4BhFrKJqyLLpcQKkQ0RjNISk3lJAgHSIgcmrIUl7hXhALx2i4rgsaUzIlBrKHRhU05w3/S9Z/puGim+gi1ZDaEDKUlV1uimQwAOk1ZDlCtTFBRaLocxZMnmyTK0hyytQK9mHE64hSxnUEXBCNUT1fDh+DTH5cfK5cPwaan3/QjkgRMERD8ladvDyIPAUHB3Qrms9v8bTcJRAi61lDw7ZqDgCNPCcnrvHUlwcAbLngWfTYEocAcLy0Mdr/SI4wPajx1m8Bg4xNqf9q3iHsTx3w6nQpxeHIXpmoS2+isT3Q8nJvzvUfGwGmKFIYvLgYFwc5vJ4g3nfHMG3SERaQkU0y8Pidi51KMi7hMYpMEQ0H+u7a0qkJPWOiGZ7j9O2gRH8dYziVERzO/JdHwqLNKo4XbGNgENYFnfRdOeSeWTpXkXAIbaNiGbbMtPIjY1+2zdqY3MXzfqjsEzjt30unw1HkrtbfItmWSJrNsUuo1AcX3IvToNoVEcGcqCix/Emd0tMygOVNzMXjiS3iEZ/3OTy0GA9WxG65RAnneVyVDkZh/hxRdj2MBR2VCniCcch5vYhuWVHrj7IfTMYjiOiOT8kt0UKOuaWS4BwHCn3ZEUIvASQK5JwHGLwrAiqKxKJVggOSbnnSW5/msv1WijO44qwkBUhNFb6y0cSnD+Se+dbEfx5FXQ1i816wDkjIre+FUF/NSu9i4quh8t7V5RNn9zTRSMdjXKtr4mWPe6u/ug2i71nRdAIWdf0IMbF5ku7F0Vyq5oe3iqde9YDh2JFULSE6N1DdvvNc10ReM6GGb17gGj5udvv97vNsWSO0E6kbBpkLrbdqdsWxBSh2UrdUkls27a1TJFa0dRVGHFvFKNRL30b4ws3eaZvgX3xBuH07dOv31yevvU+/cOEV362kf5Riwcn3ZOf9A+ift9zsfSP6dI/NUz/EPP3PVNN/4g3/RPn9A/Af/nz+PTDA9KPVkg/eCL9WI7fP7Qk/UiXRANv0o8DSj8sKdooKdaNkuJoo6SEaOygLWGJO4asHjOGrI4+hkx8NExG+/uQtmEimvhFYy82wu4/GFwA0dcrVe0AAAAASUVORK5CYII="); background-size: 100% 100%; background-repeat: no-repeat; cursor: pointer; margin: 0px auto; }
 .slide3[data-home-3] { min-height: 900px; max-height: 1300px; }
 .slide3 .slide-wrap[data-home-3] { background-color: rgb(255, 255, 255); }
 .slide-wrap-floor3[data-home-3] { display: flex; -webkit-box-orient: vertical; -webkit-box-direction: normal; flex-direction: column; -webkit-box-pack: center; justify-content: center; }
 .swiper-slide-last[data-home-3] { position: relative; }
-.swiper-slide-last .slide-wrap[data-home-3] { position: absolute; display: flex; inset: 0px; -webkit-box-pack: center; justify-content: center; -webkit-box-align: center; align-items: center; background-size: cover; background-position: center center; background-image: url("../../../公共资源/media/teld-official-index-footer-bg.jpg"); }
+.swiper-slide-last .slide-wrap[data-home-3] { position: absolute; display: flex; inset: 0px; -webkit-box-pack: center; justify-content: center; -webkit-box-align: center; align-items: center; background-size: cover; background-position: center center; background-image: url("../../../公共资源/media/www-home-footer-bg.jpg"); }
 .swiper-slide-last .content[data-home-3] { margin-top: -12%; }
 .swiper-slide-last .h2[data-home-3] { margin-bottom: 34px; line-height: 45px; font-size: 45px; color: rgb(255, 255, 255); font-weight: bold; text-align: center; }
 .swiper-slide-last .h5[data-home-3] { display: flex; -webkit-box-pack: center; justify-content: center; margin-bottom: 42px; }
@@ -33,7 +33,7 @@ ul[data-home-3], li[data-home-3], ol[data-home-3] { list-style: none; margin: 0p
 .swiper-slide.slide2 .content-wrap li.line3 .btn-wrap[data-home-3] { display:block; color:inherit; text-decoration:none; width: 8.3125rem; line-height: 2.5rem; background: rgba(255, 255, 255, 0.15); border-radius: 4px; margin: 0px auto; font-size: 0.9375rem; }
 .swiper-slide.slide2 .icon-play-wrap[data-home-3] { z-index: 2; width: 4.4375rem; height: 4.4375rem; background-color: rgba(255, 255, 255, 0.15); }
 .swiper-slide.slide2 .icon-play-wrap.is-horizontal[data-home-3] { top: 52%; }
-.swiper-slide.slide2 div.img-poster[data-home-3] { width: 100%; height: 100%; background-size: cover; background-position: center center; background-image: url("../media/teld-official-index-intr-01-mid-mobile.jpg"); }
+.swiper-slide.slide2 div.img-poster[data-home-3] { width: 100%; height: 100%; background-size: cover; background-position: center center; background-image: url("../media/www-home-intro-01-mid-mobile.jpg"); }
 .swiper-slide.slide2 .img-poster-mask[data-home-3] { width: 100%; height: 100%; background-color: rgba(10, 19, 26, 0.48); }
 .swiper-slide.slide2 .icon-play-wrap[data-home-3] { width: 4.375rem; height: 4.375rem; }
 .swiper-slide-last .h2[data-home-3] { margin-bottom: 0.9375rem; line-height: 1.125rem; font-size: 1.125rem; font-weight: bold; }
@@ -42,8 +42,8 @@ ul[data-home-3], li[data-home-3], ol[data-home-3] { list-style: none; margin: 0p
 .swiper-slide-last .h5 > li b.num[data-home-3] { font-size: 0.75rem; }
 .swiper-slide-last .button[data-home-3] { width: 12.5rem; height: 2rem; border-radius: 0.875rem; font-size: 0.8125rem; }
 .swiper-slide-last .button .slash[data-home-3] { width: 1px; height: 0.6875rem; }
-.swiper-slide-last.swiper-slide-last-mobile .slide-wrap[data-home-3] { background-image: url("../media/teld-official-index-footer-bg-mobile.jpg"); }
-.swiper-slide-corp[data-home-3] { position: relative; width: 100%; padding-top: 153.55%; background-size: 100% 100%; background-image: url("../media/teld-official-index-block-intr-bg-mobile.jpg"); }
+.swiper-slide-last.swiper-slide-last-mobile .slide-wrap[data-home-3] { background-image: url("../media/www-home-footer-bg-mobile.jpg"); }
+.swiper-slide-corp[data-home-3] { position: relative; width: 100%; padding-top: 153.55%; background-size: 100% 100%; background-image: url("../media/www-home-block-intro-bg-mobile.jpg"); }
 .swiper-slide-corp .slide-wrap-corp[data-home-3] { position: absolute; inset: 0px; }
 .swiper-slide-corp .slide-wrap-corp .small-video-wrap[data-home-3] { position: relative; width: 64.467%; margin: 2.4375rem auto 1.25rem; }
 .swiper-slide-corp .slide-wrap-corp .small-video-wrap .preview-still[data-home-3] { display: block; width: 100%; }
@@ -66,9 +66,9 @@ ul[data-home-8], ol[data-home-8], li[data-home-8] { margin: 0px; padding: 0px; l
 .floor-videos[data-home-8] { position: relative; }
 .floor-videos .swiper-slide[data-home-8] { height: 100vh; }
 .floor-videos .swiper-slide .video-wrap[data-home-8] { position: absolute; inset: 0px; background-size: cover; background-repeat: no-repeat; background-position: center center; max-height: 100vh; }
-.floor-videos .swiper-slide1 .video-wrap[data-home-8] { background-image: url("../../../公共资源/media/teld-official-index-beta-04.jpg"); }
-.floor-videos .swiper-slide2 .video-wrap[data-home-8] { background-image: url("../../../公共资源/media/teld-official-index-beta-05.jpg"); }
-.floor-videos .swiper-slide3 .video-wrap[data-home-8] { background-image: url("../../../公共资源/media/teld-official-index-beta-06.jpg"); }
+.floor-videos .swiper-slide1 .video-wrap[data-home-8] { background-image: url("../../../公共资源/media/www-home-video-poster-04.jpg"); }
+.floor-videos .swiper-slide2 .video-wrap[data-home-8] { background-image: url("../../../公共资源/media/www-home-video-poster-05.jpg"); }
+.floor-videos .swiper-slide3 .video-wrap[data-home-8] { background-image: url("../../../公共资源/media/www-home-video-poster-06.jpg"); }
 .floor-videos .slide-wrap[data-home-8] { height: 100%; background-size: cover; }
 .info-wrap {
   position:absolute;z-index:2;inset:auto max(12px,4vw) max(44px,calc(env(safe-area-inset-bottom) + 32px));

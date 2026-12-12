@@ -1,0 +1,27 @@
+@media (max-width: 1280px) {
+  .hw-hero-inner { padding-inline: 0; gap: 3%; }
+  .hw-intro h1 { font-size: 34px; }
+  .hw-cards { gap: 20px; }
+  .hw-cards article { padding-inline: 20px; }
+}
+@media (max-width: 1100px) {
+  .hw-table th:first-child { width: 170px; }
+  .hw-hero-inner { min-height: 460px; grid-template-columns: minmax(0, 1fr) 38%; }
+  .hw-intro h1 { font-size: 30px; letter-spacing: .04em; }
+  .hw-detail h2 { font-size: 32px; }
+  .hw-cards { gap: 14px; }
+  .hw-cards article { padding-inline: 16px; }
+  .hw-cards h3 { font-size: 21px; margin-top: 22px; }
+  .scene-carousel { --caption-gap: 22px; --caption-size: 20px; }
+}
+@media (max-width: 960px) {
+  .hw-intro h1 { font-size: 28px; }
+
+
+  .hw-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+  .hw-cards article { min-height: 0; padding-inline: 28px; }
+}
+
+
+.hw-intro .hw-description { text-wrap: balance; }
+@media (max-width: 1100px) { .hw-table thead td:first-child { width: 170px; } }
