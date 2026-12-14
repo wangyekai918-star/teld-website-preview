@@ -6,6 +6,21 @@
 
 <!-- 每次官网改版都在本文件顶部补充上线时间、页面、适用端、改动内容和版本链接，保留历史记录。 -->
 
+## 2026-12-14 16:57 · 生态党建、企业发展历程与关联产品
+
+[`53aa122`](https://github.com/wangyekai918-star/teld-website-preview/commit/53aa1220f36d4b65f2e35d7a7cb7be985ab20484) · PC、移动端
+
+| 页面 | 适用端 | 本次改动 |
+| --- | --- | --- |
+| 关于特来电 · [生态党建](https://wangyekai918-star.github.io/teld-website-preview/?product=ecological) | 双端 | 顶部导航和页脚接入独立详情页。展示两大原则、四个认知和六篇党建文化故事，正文采用本次提供的 Word 文档。 |
+| 生态党建 · 文化故事 | 双端 | 故事可左右切换，正文在卡片内上下滚动。滑到底部隐藏阅读提示，移除点击翻页和返回开头操作。 |
+| 生态党建 · 页面适配 | PC | 宽屏背景和轮播延伸至屏幕边缘，放大四个认知的卡片、标语和手写说明。 |
+| 生态党建 · 页面适配 | 移动端 | 认知卡片纵排，故事上图下文，支持手势切换，取消箭头的蓝色触摸高亮。 |
+| 关于特来电 · [企业简介](https://wangyekai918-star.github.io/teld-website-preview/?product=company-profile#history-title) | 双端 | 保留 2023 至 2026 年内容，补齐 2014 至 2022 年的 9 条历程，移除重复的模拟记录。 |
+| [光储充放检一体化解决方案](https://wangyekai918-star.github.io/teld-website-preview/?product=solar-storage-solution#related-products-heading) · 相关产品 | 双端 | 更新 V2G 微网的 240kW 分体式直流充电机、20kW 一体式直流充电机、261kWh 储能电池和微网控制器的配图、亮点与详情链接。 |
+| 充电网设备 · 31 款详情页 | 双端 | 操作图标内嵌到页面，分隔线由 CSS 绘制，每款产品的优势卡片复用一张背景。 |
+| 企业简介、重卡充电网、流量合作 | 双端 | 企业简介的数字图形和重卡架构图内嵌到页面，保留架构图放大查看。流量合作去掉旧的 SVG 字体引用。 |
+
 ## 2026-12-12 16:45 · 充电设备详情与全站图片命名
 
 [`300d142`](https://github.com/wangyekai918-star/teld-website-preview/commit/300d1422de5ceba943ff4451ee40539aa95c6dd2) · PC、移动端
