@@ -79,14 +79,7 @@
 }
 .hw-actions button:disabled { border-color: #8f8f8f; color: #8f8f8f; opacity: 1; }
 .hw-actions a:is(:hover, :focus-visible) { background-color: #e6f1fc; }
-/* 原稿的两个按钮图标位于同一张矢量图中。 */
-.hw-actions :is(button, a)::after {
-  content: '';
-  width: 20px;
-  height: 20px;
-  background: url('../product/detail-controls.svg') -514px -458px no-repeat;
-}
-.hw-actions a::after { background-position: -693px -458px; }
+.hw-actions svg { flex: none; }
 
 .hw-features { padding-top: var(--heading-gap); }
 .hw-cards {
@@ -98,13 +91,9 @@
 .hw-cards article {
   padding: 18px min(1.6vw, 31px) 28px;
   min-height: 342px;
-  background: center top / 100% 100% no-repeat;
+  background: url('../product/www-pd-feature-bg.png') center top / 100% 100% no-repeat;
   border-radius: 11px;
 }
-.hw-cards article:nth-child(1) { background-image: url('../product/feature-bg-1.png'); }
-.hw-cards article:nth-child(2) { background-image: url('../product/feature-bg-2.png'); }
-.hw-cards article:nth-child(3) { background-image: url('../product/feature-bg-3.png'); }
-.hw-cards article:nth-child(4) { background-image: url('../product/feature-bg-4.png'); }
 .hw-cards img {
   display: block;
   width: 129px;

@@ -58,8 +58,9 @@ function mountNavigation(host, signal, mountDrawer) {
     products: ['充电设备', '平台软件'],
     solutions: ['场景解决方案', '平台解决方案']
   };
+  const aboutPages = { '企业简介': 'company-profile', '生态党建': 'ecological' };
   const aboutLinks = ['企业简介','企业资讯','生态党建','人才招聘'].map(label =>
-    entry(label, '', '', label === '企业简介' ? new URL('index.html?product=company-profile', siteRoot).href : '')
+    entry(label, '', '', aboutPages[label] ? new URL('index.html?product=' + aboutPages[label], siteRoot).href : '')
   ).join('');
   function trigger([key, name]) {
     const label = '<span class="tn-tab-label">' + name + '</span>';

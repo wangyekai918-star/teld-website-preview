@@ -1,0 +1,67 @@
+.party h2 { font-size:clamp(26px,1.875vw,36px) }
+.party-hero { aspect-ratio:1920/690 }
+.runner { position:absolute; width:29.69%; left:15.1%; top:11.59% }
+.quote { position:absolute; left:48.61%; top:20.3%; width:28.5% }
+.quote h1 { font-size:min(1.46vw,28px); white-space:nowrap }
+.quote [lang="en"] { font-size:min(.73vw,14px) }
+.author { margin-top:min(1.04vw,20px); font-size:min(.94vw,18px) }
+.principles { padding-block:min(5.26vw,101px) min(9.27vw,178px) }
+.principle-grid { margin:min(7.29vw,140px) 9.48% 0 8.7%; grid-template-columns:49% 46.2%; gap:4.8% }
+.principle-grid article:first-child { grid-template-columns:63% 35%; gap:2% }
+.principle-grid article:last-child { grid-template-columns:78% 20%; gap:2% }
+.principle-grid h3 { font-size:clamp(16px,1.145vw,22px) }
+.principle-grid p { font-size:clamp(12px,.625vw,13px); margin-top:min(1vw,19px) }
+.insights { padding-bottom:min(4.1vw,79px) }
+.insights ul { width:min(90%,1536px); margin:min(3.75vw,72px) auto 0; grid-template-columns:repeat(2,minmax(0,1fr)); gap:min(2.08vw,40px) min(2.5vw,48px) }
+.insights li { aspect-ratio:5.1; grid-template-columns:31% 1fr }
+.insights h3 img { width:67% }
+.insights li div img { width:calc(var(--script) * 1.06) }
+.stories { min-height:min(46.875vw,900px); padding-block:min(3.49vw,67px) min(10vw,192px); --edge:7.04%; --gap:min(1.59vw,30.56px); --columns:2 }
+.story-track { margin-top:min(2.18vw,42px) }
+.story {
+  padding:clamp(20px,1.62vw,31px) clamp(22px,1.98vw,38px);
+  grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:3%; row-gap:clamp(14px,1vw,19px);
+  align-content:start
+}
+.story h3 { font-size:clamp(18px,1.25vw,24px); margin-bottom:clamp(4px,.52vw,10px) }
+.story-copy { font-size:12px; height:10lh }
+.story-controls { margin-top:clamp(24px,1.68vw,32px) }
+/* 宽屏延展背景和滚动区域，保留原画板的图文尺寸。 */
+@media (min-width:1920px) {
+  .party-hero { height:690px; aspect-ratio:auto }
+  .runner { width:570px; left:calc(50% - 670px) }
+  .quote { width:547px; left:calc(50% - 27px) }
+  .principles { padding-inline:calc(50% - 960px); background-size:550px auto,190px auto }
+  .insights::after { width:390px; bottom:-21px }
+  .stories { background-position:center top }
+  .story-track { grid-auto-columns:810px }
+}
+@media (max-width:1500px) {
+  .principle-grid { margin-inline:5%; grid-template-columns:1fr 1fr; gap:4% }
+  .stories { --edge:5% }
+  .quote { width:37% }
+  .quote h1 { font-size:clamp(18px,1.7vw,24px) }
+  .quote [lang="en"] { font-size:12px }
+  .author { font-size:15px }
+}
+@media (min-width:1201px) and (max-width:1370px) {
+  .principle-grid h3 { letter-spacing:normal; font-size:clamp(15px,1.25vw,16px) }
+  .principle-grid p { min-height:6em; text-wrap:pretty }
+}
+@media (max-width:1200px) {
+  .story { grid-template-areas:"title" "photo" "text" "more"; grid-template-columns:1fr; grid-template-rows:3.1em auto auto auto }
+  .story img { max-height:280px }
+  .story-copy { font-size:14px; height:8lh }
+  .principle-grid article:is(:first-child,:last-child) { grid-template-columns:1fr; gap:15px }
+  .principle-grid { align-items:start }
+  .principle-grid img { margin:auto; width:auto; height:126px; object-fit:contain }
+  .principle-grid h3 { min-height:3.1em; font-size:18px }
+  .principle-grid h3 span { display:block }
+  .principle-grid p { font-size:14px; min-height:6em }
+}
+@media (max-width:990px) {
+  .quote { width:46%; top:17% }
+  .quote [lang="en"] { font-size:11px }
+  .insights ul { grid-template-columns:1fr; max-width:744px }
+  .story h3 { font-size:16px }
+}

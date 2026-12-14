@@ -4,9 +4,6 @@
   const next = document.querySelector('.history-next');
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 
-  // 暂用现有四个年份重复一轮，待补充正式历程后移除。
-  track.append(...Array.from(track.children, card => card.cloneNode(true)));
-
   function move(direction) {
     const step = track.children[1].offsetLeft - track.children[0].offsetLeft;
     const index = Math.round(track.scrollLeft / step);

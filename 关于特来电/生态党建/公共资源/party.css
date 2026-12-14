@@ -1,0 +1,66 @@
+* { box-sizing:border-box }
+body { margin:0; font-family:var(--site-font-sans,system-ui,sans-serif); background:white; color:#606060 }
+.party { --gold:#bd996a; font-family:"PingFang SC","Microsoft YaHei",sans-serif; -webkit-text-size-adjust:100% }
+.party :where(h1,h2,h3,p,ul) { margin:0; padding:0; font-weight:400 }
+.party img { display:block; max-width:100%; height:auto }
+.party h2 { text-align:center; line-height:1.4; letter-spacing:.09em }
+.party-hero { position:relative; background:url("图片/www-about-party-hero.png") right bottom / 74.12% auto no-repeat }
+.quote h1 { color:#d1151a; letter-spacing:.19em; line-height:1.45 }
+.quote [lang="en"] { font-family:Arial,sans-serif; letter-spacing:.055em; line-height:1.6; margin-top:4px }
+.author { display:flex; align-items:center; justify-content:flex-end; gap:.38em; letter-spacing:.1em; line-height:1.5 }
+.author::before { content:""; width:2.12em; height:1px; background:linear-gradient(to right,currentColor 45%,transparent 45% 55%,currentColor 55%) }
+.principles { background:url("图片/www-about-party-facets.png") left center / 28.65% auto no-repeat,url("图片/www-about-party-triangles-top.png") 99% 33% / 9.9% auto no-repeat }
+.principle-grid,.principle-grid article,.insights ul,.insights li { display:grid; align-items:center }
+.principle-grid h3 { line-height:1.55; letter-spacing:.09em }
+.principle-grid p,.story-copy { line-height:2; font-weight:300; color:#909090; letter-spacing:.05em }
+.insights { position:relative }
+.insights::after { content:""; position:absolute; pointer-events:none; right:4.7%; bottom:-1.1vw; width:20.31%; aspect-ratio:390/179; background:url("图片/www-about-party-triangles-bottom.png") center/contain no-repeat }
+.insights ul { list-style:none; position:relative; z-index:1 }
+.insights li { align-items:stretch; background:#eeeeef }
+.insights li > * { display:grid; place-items:center }
+.insights h3 { background:#f7f7f7 }
+.insights h3 img { width:61% }
+.insights .culture { --script:77.3% }
+.insights .management { --script:83.3% }
+.insights .talent { --script:51.3% }
+.insights .affairs { --script:72.2% }
+.insights li div img { width:var(--script) }
+.stories { background:url("图片/www-about-party-hall.png") center bottom / cover no-repeat }
+.story-track {
+  display:grid; grid-auto-flow:column; gap:var(--gap);
+  grid-auto-columns:calc((100% + var(--gap)) / var(--columns) - var(--gap));
+  overflow-x:auto; overscroll-behavior-x:contain; scroll-snap-type:x mandatory;
+  padding-inline:var(--edge); scroll-padding-inline:var(--edge); scrollbar-width:none
+}
+.story-track::-webkit-scrollbar,.story-copy::-webkit-scrollbar { display:none }
+.story {
+  scroll-snap-align:start; min-width:0; display:grid; align-items:center;
+  border:1px solid rgb(189 153 106 / 55%); border-radius:17px; background:rgb(255 255 255 / 80%);
+  grid-template-areas:"title title" "text photo" "more photo"
+}
+.story h3 { grid-area:title; color:var(--gold); letter-spacing:.08em; line-height:1.5 }
+.story img { grid-area:photo; width:100%; aspect-ratio:355.52/245.864; object-fit:cover; align-self:start }
+.story:first-child img { object-fit:fill }
+.story:nth-child(4) img { object-position:72% center }
+.story:nth-child(5) img { object-position:center 41% }
+.story:nth-child(6) img { object-position:center 16% }
+.story-copy { grid-area:text; overflow-y:auto; scrollbar-width:none; text-align:justify; height:9lh }
+.story-copy p { font-weight:inherit }
+.story-copy p + p { margin-top:1.5em }
+.party button { background:transparent; color:inherit; font:inherit; padding:0; border:0; cursor:pointer }
+.party :focus-visible { outline:2px solid var(--gold); outline-offset:2px }
+.scroll-hint { grid-area:more; justify-self:start; font-size:14px; line-height:1.6; letter-spacing:.05em }
+.story-controls { display:flex; justify-content:center; gap:clamp(24px,2.24vw,43px) }
+.story-controls button {
+  -webkit-tap-highlight-color:transparent;
+  width:clamp(44px,3vw,57px); aspect-ratio:1; border-radius:50%;
+  color:var(--gold); border:1px solid; position:relative; transition:background .2s,color .2s
+}
+.story-controls button::before,.story-controls button::after { content:""; position:absolute; top:50%; right:26% }
+.story-controls button::before { width:49%; border-top:2px solid; transform:translateY(-50%) }
+.story-controls button::after { width:14%; aspect-ratio:1; border:solid; border-width:2px 2px 0 0; transform:translateY(-50%) rotate(45deg) }
+.story-controls button:first-child { transform:rotate(180deg) }
+.story-controls button:disabled { cursor:default; opacity:.56 }
+@media (hover:hover) {
+  .story-controls button:enabled:hover { background:var(--gold); color:white; border-color:var(--gold) }
+}

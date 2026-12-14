@@ -1,11 +1,7 @@
 (() => {
   const diagram = document.querySelector('.diagram');
   const dialog = document.querySelector('.truck dialog');
-  diagram.addEventListener('click', event => {
-    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-    event.preventDefault();
-    dialog.showModal();
-  });
+  diagram.addEventListener('click', () => dialog.showModal());
   dialog.querySelector('.close-diagram').addEventListener('click', () => dialog.close());
   dialog.addEventListener('click', event => {
     if (event.target === dialog) dialog.close();

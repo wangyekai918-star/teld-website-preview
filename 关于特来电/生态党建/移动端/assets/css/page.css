@@ -1,0 +1,42 @@
+.party { --gutter:clamp(18px,5.35vw,32px) }
+.party h2 { font-size:clamp(21px,5.65vw,28px); letter-spacing:.04em }
+.party-hero {
+  display:flex; flex-direction:column-reverse; align-items:center;
+  padding:46px 0 12px; background-size:auto 100%; background-position:70% center
+}
+.quote { max-width:92%; width:max-content; text-align:center }
+.quote h1 { font-size:clamp(18px,5.6vw,27px); letter-spacing:.09em }
+.quote [lang="en"] { font-size:clamp(10px,2.85vw,14px); letter-spacing:.025em }
+.author { font-size:14px; margin-top:14px }
+.runner { width:min(67%,340px); margin-top:12px }
+.principles { padding:56px var(--gutter) 0; background-size:64% auto,23% auto; background-position:left 35%, right 65% }
+.principle-grid { margin:32px auto 0; max-width:560px; gap:36px }
+.principle-grid h3 { font-size:18px; letter-spacing:.03em; text-align:center; text-wrap:balance }
+.principle-grid h3 span { display:block }
+.principle-grid p { font-size:15px; line-height:1.8; margin-top:12px; color:#737373; letter-spacing:normal }
+.principle-grid img { height:130px; margin:18px auto 0; object-fit:contain }
+.insights { padding:56px var(--gutter) 48px }
+.insights::after { width:32%; right:0 }
+.insights ul { max-width:540px; gap:16px; margin:28px auto 0 }
+.insights li { grid-template-columns:100% }
+.insights h3 { padding:16px 0 }
+.insights h3 img { width:132px }
+.insights li div { padding-block:20px }
+.insights li div img { width:min(96%,calc(var(--script) * 1.17)) }
+.stories { --edge:8%; --gap:14px; --columns:1; padding:50px 0 76px; background-position:center bottom }
+.story-track { margin-top:26px }
+.story {
+  background:rgb(255 255 255 / 92%); padding:20px 18px; row-gap:16px;
+  grid-template-areas:"title" "photo" "text" "more";
+  grid-template-columns:minmax(0,1fr); grid-template-rows:3.25em auto auto auto;
+}
+.story h3 { font-size:17px; line-height:1.5; letter-spacing:.03em; text-wrap:balance }
+.story img { max-height:290px }
+.story-copy { height:9lh; font-size:15px; line-height:1.8; letter-spacing:normal; color:#737373 }
+.story-controls { margin-top:20px }
+@media(max-height:730px) {
+  .story-copy { height:7lh }
+}
+@media(min-width:680px) {
+  .stories { --edge:6%; --columns:2 }
+}

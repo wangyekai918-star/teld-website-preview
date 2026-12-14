@@ -16,7 +16,7 @@ window.siteFooter = `<footer id="site-footer" aria-label="网站页尾">
           <ul id="foot-group-0">
             <li><a href="@root/index.html?product=company-profile">企业简介</a></li>
             <li><a href="https://www.teld.cn/www/dynamicNew" target="_blank" rel="noopener" >企业资讯</a></li>
-            <li><a href="https://www.teld.cn/www/ecological" target="_blank" rel="noopener" >生态党建</a></li>
+            <li><a href="@root/index.html?product=ecological">生态党建</a></li>
           </ul>
         </section>
         <section class="foot-group">
