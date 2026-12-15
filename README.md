@@ -6,6 +6,18 @@
 
 <!-- 每次官网改版都在本文件顶部补充上线时间、页面、适用端、改动内容和版本链接，保留历史记录。 -->
 
+## 2026-12-15 17:46 · 七个场景解决方案与详情页面包屑
+
+[`a713afd`](https://github.com/wangyekai918-star/teld-website-preview/commit/a713afd3a9511a82c7a6f9acac2395c651af7db7) · PC、移动端
+
+| 页面 | 适用端 | 本次改动 |
+| --- | --- | --- |
+| 顶部导航 · 场景解决方案 | 双端 | 按新顺序配置七个入口和暂拟副标题，分别链接到[重卡充电网](https://wangyekai918-star.github.io/teld-website-preview/?product=truck-solution)、[城市公共充电网](https://wangyekai918-star.github.io/teld-website-preview/?product=urban-solution)、[县域充电网](https://wangyekai918-star.github.io/teld-website-preview/?product=county-solution)、[居民小区充电网](https://wangyekai918-star.github.io/teld-website-preview/?product=residential-solution)、[园区充电网](https://wangyekai918-star.github.io/teld-website-preview/?product=park-solution)、[公交充电网](https://wangyekai918-star.github.io/teld-website-preview/?product=bus-solution)、[无人车运营来电岛生态岛链](https://wangyekai918-star.github.io/teld-website-preview/?product=autonomous-solution)。 |
+| 场景解决方案详情 | 双端 | 按最新设计稿更新重卡并新增六个独立页面，替换首图、方案优势和架构配图，补齐 26 张相关产品卡片及 27 个案例，支持轮播。县域和公交按原稿省略架构图。 |
+| 场景解决方案详情 | 移动端 | 调整首图取景与渐变，首屏正文首行缩进两个汉字，产品与案例支持横滑。 |
+| 充电设备与场景解决方案 | PC | 31 个设备详情页和 7 个场景方案页在首屏大标题上方展示面包屑，可打开对应菜单并定位分类。移动端不显示。 |
+| 产品、解决方案与加盟合作 | PC | 面包屑悬停保持原色，键盘聚焦显示下划线。[加盟合作](https://wangyekai918-star.github.io/teld-website-preview/?product=franchise)的板块标题统一为 36px。 |
+
 ## 2026-12-15 11:17 · 解决方案组件化预览
 
 [`533d3ef`](https://github.com/wangyekai918-star/teld-website-preview/commit/533d3efe77a250ae4500a80bfbb8af6b286bf2b5) · PC、移动端 · [打开独立预览](https://wangyekai918-star.github.io/teld-website-preview/components.html)
