@@ -6,6 +6,16 @@
 
 <!-- 每次官网改版都在本文件顶部补充上线时间、页面、适用端、改动内容和版本链接，保留历史记录。 -->
 
+## 2026-12-15 11:17 · 解决方案组件化预览
+
+[`533d3ef`](https://github.com/wangyekai918-star/teld-website-preview/commit/533d3efe77a250ae4500a80bfbb8af6b286bf2b5) · PC、移动端 · [打开独立预览](https://wangyekai918-star.github.io/teld-website-preview/components.html)
+
+| 页面 | 适用端 | 本次改动 |
+| --- | --- | --- |
+| 页面总览 | 双端 | 新增独立文件 `components.html`，汇集 4 个平台软件页和 5 个平台解决方案页。默认展示组件版，可切换线上版。官网首页和导航保持不变。 |
+| [公共组件](https://wangyekai918-star.github.io/teld-website-preview/components.html#components/cards) | 双端 | 提供首屏、标题、信息卡片、数据展示、Tab 切换、轮播、相关产品展示、图片展示、步骤流程和底部咨询 10 类组件。配置仅影响当前预览，刷新后恢复。 |
+| [组件实例](https://wangyekai918-star.github.io/teld-website-preview/components.html#instances/cards) | 双端 | 按类型浏览 103 个实例，支持目录定位和电脑、手机预览。实例栏只保留名称与规格说明。 |
+
 ## 2026-12-14 16:57 · 生态党建、企业发展历程与关联产品
 
 [`53aa122`](https://github.com/wangyekai918-star/teld-website-preview/commit/53aa1220f36d4b65f2e35d7a7cb7be985ab20484) · PC、移动端
