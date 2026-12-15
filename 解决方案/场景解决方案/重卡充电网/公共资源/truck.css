@@ -2,7 +2,7 @@
 body {margin:0;color:#606060;background:#fff;font-family:var(--site-font-sans,"PingFang SC","Microsoft YaHei",sans-serif)}
 .truck :where(h1,h2,h3,p,ul,figure) {margin:0}
 .truck :where(h1,h2,h3) {font-weight:400}
-.truck img {display:block;max-width:100%;height:auto}
+.truck :where(img) {display:block;max-width:100%;height:auto}
 .truck .wrap {width:min(var(--content-width),1362px);margin-inline:auto}
 .truck .section {margin-top:var(--section-gap)}
 .truck h2 {margin-bottom:var(--title-gap);text-align:center;font-size:var(--heading);line-height:1.4}
@@ -24,12 +24,13 @@ body {margin:0;color:#606060;background:#fff;font-family:var(--site-font-sans,"P
   .benefits article::before {transition:transform .3s cubic-bezier(.4,0,.2,1)}
 }
 .benefits p {font-size:16px;line-height:1.75;font-weight:300;color:#909090}
+.diagram img {border-radius:12px}
 .diagram {display:block;width:100%;border:0;padding:0;background:transparent;cursor:zoom-in}
-.diagram svg,.diagram-viewport svg {display:block;width:100%;height:auto}
+.diagram img,.diagram-viewport img {display:block;width:100%;height:auto}
 .truck dialog {padding:0;border:0;border-radius:16px;width:min(1440px,96vw);max-width:96vw;color:#606060}
 .truck dialog::backdrop {background:#111a}
 .diagram-viewport {overflow:auto;padding:48px 16px 24px}
-.diagram-viewport svg {min-width:920px;max-width:none}
+.diagram-viewport img {min-width:920px;max-width:none}
 .close-diagram {position:absolute;top:8px;right:10px;width:34px;height:34px;border:0;border-radius:50%;background:#f1f3f5;font-size:24px;cursor:pointer}
 .product-gallery {position:relative}
 .products {
@@ -45,10 +46,12 @@ body {margin:0;color:#606060;background:#fff;font-family:var(--site-font-sans,"P
 }
 .products::-webkit-scrollbar {display:none}
 .products article {scroll-snap-align:start;min-width:0;background:#f8f9fa;border-radius:18px;overflow:hidden}
-.equipment {aspect-ratio:400/304;display:grid;place-items:center;padding-top:7%}
-.equipment img {width:51%;transition:transform .25s ease}
-.products .transformer img {width:87%}
-.products .g3 img {width:52%}
+/* 限制图像的宽和高，按产品轮廓等比例缩放。 */
+.equipment {aspect-ratio:400/304;display:grid;grid-template-rows:minmax(0,1fr);place-items:center;padding:7% 6% 0}
+.equipment img {width:100%;height:74%;object-fit:contain;transition:transform .25s ease}
+.equipment.wide img {height:85%}
+.products a {display:block;height:100%;color:inherit;text-decoration:none}
+.products a:focus-visible {outline:2px solid #5ca7f7;outline-offset:-3px;border-radius:inherit}
 .product-copy {padding:6px 6% 13%}
 .product-copy h3 {min-height:3.12em;font-size:18px;line-height:1.56}
 .product-copy h3 span {display:block}
@@ -62,6 +65,7 @@ body {margin:0;color:#606060;background:#fff;font-family:var(--site-font-sans,"P
 .case-track::-webkit-scrollbar {display:none}
 .case-track figure {position:relative;flex:0 0 var(--case-width);border-radius:18px;overflow:hidden;scroll-snap-align:start;background:#eef1f4}
 .case-track img {width:100%;aspect-ratio:839/518;object-fit:cover}
+.case-track figure::before {content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,#08131e12 30%,#08131e99);pointer-events:none}
 .case-track figcaption {position:absolute;inset:auto 3.8% 4.5%;color:#fff;font-size:var(--caption);line-height:1.45;text-shadow:0 1px 4px #0009}
 :is(.gallery,.product-controls) button {
   display:grid; place-items:center; padding:0;
@@ -84,5 +88,5 @@ body {margin:0;color:#606060;background:#fff;font-family:var(--site-font-sans,"P
   .gallery:not(:hover):not(:focus-within) button {opacity:0}
 }
 @media(hover:hover) and (prefers-reduced-motion:no-preference) {
-  .products article:hover img {transform:scale(1.05)}
+  .products a:hover img {transform:scale(1.05)}
 }

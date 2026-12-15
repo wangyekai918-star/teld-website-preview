@@ -243,6 +243,12 @@ function mountNavigation(host, signal, mountDrawer) {
 
   const solutionPages = {
     'truck-moving': siteRoot + 'index.html?product=truck-solution',
+    'city': siteRoot + 'index.html?product=urban-solution',
+    'road': siteRoot + 'index.html?product=county-solution',
+    'house-chimney': siteRoot + 'index.html?product=residential-solution',
+    'park': siteRoot + 'index.html?product=park-solution',
+    'bus': siteRoot + 'index.html?product=bus-solution',
+    'autonomous-delivery': siteRoot + 'index.html?product=autonomous-solution',
     'energy-dispatch': siteRoot + 'index.html?product=source-grid-solution',
     'battery-storage': siteRoot + 'index.html?product=solar-storage-solution',
     'parking-barrier': siteRoot + 'index.html?product=dual-parking-solution',
@@ -445,6 +451,15 @@ function mountNavigation(host, signal, mountDrawer) {
       openMenu(button.dataset.navMenu, button, requested === undefined ? undefined : Number(requested));
       opener = button;
       if (requested !== undefined) selectFamily(panel.querySelector('[data-family="' + requested + '"]'));
+      if (button.hasAttribute('data-nav-group')) {
+        const link = Array.from(panel.querySelectorAll('.tn-index [data-index]'))
+          .find(item => item.textContent === button.dataset.navGroup);
+        if (link) {
+          jumpToEquipment(link);
+          link.focus({preventScroll:true});
+          return;
+        }
+      }
       (panel.querySelector('[data-family][aria-pressed="true"]') || panel.querySelector('a[href]'))?.focus({preventScroll:true});
     }, {signal});
   });

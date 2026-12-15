@@ -30,3 +30,11 @@
 @media (max-width: 960px) {
   .hw-intro h1 span + span { display: block; }
 }
+
+.platform-breadcrumb {margin-bottom:14px;font-family:var(--site-font-sans, sans-serif);-webkit-font-smoothing:antialiased}
+.platform-breadcrumb ol {display:flex;align-items:center;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.platform-breadcrumb li {display:flex;align-items:center;gap:8px}
+.platform-breadcrumb li+li::before {content:"/" / "";color:#98989d;font-size:13px}
+.platform-breadcrumb button {appearance:none;border:0;padding:0;background:transparent;font:inherit;cursor:pointer}
+.platform-breadcrumb :is(a,button) {font-size:15px;line-height:1.5;font-weight:400;color:#6e6e73;text-decoration:none}
+.platform-breadcrumb :is(a,button):focus-visible {text-decoration:underline;text-underline-offset:.2em}

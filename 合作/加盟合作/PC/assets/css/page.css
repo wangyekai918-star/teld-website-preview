@@ -6,7 +6,7 @@
 .platform-detail :is(h1,h2,h3,h4,p,figure,dl,dd) { margin:0;color:inherit }
 .platform-wrap { width:min(1200px,calc(100% - 2 * clamp(28px,6vw,96px)));margin-inline:auto }
 .platform-section { padding-block:clamp(56px,5.8vw,100px);scroll-margin-top:60px }
-.platform-section h2 { text-align:center;font-size:clamp(34px,3.5vw,48px);font-weight:650;line-height:1.2;font-family:var(--site-heading-font, inherit);letter-spacing:normal }
+.platform-section h2 { text-align:center;font-size:36px;font-weight:650;line-height:1.2;font-family:var(--site-heading-font, inherit);letter-spacing:normal }
 .surface-soft,.platform-consult { background:var(--soft) }
 .surface-soft + .platform-consult { background:white }
 .surface-soft + .platform-consult .consult-card { background:var(--soft) }
@@ -139,7 +139,7 @@ html:has(.image-viewer[open],.consult-dialog[open]) { overflow:hidden }
 .platform-breadcrumb li+li::before {content:"/" / "";color:#98989d;font-size:13px}
 .platform-breadcrumb button {appearance:none;border:0;padding:0;background:transparent;font:inherit;cursor:pointer}
 .platform-breadcrumb :is(a,button) {font-size:15px;line-height:1.5;font-weight:400;color:#6e6e73;text-decoration:none}
-.platform-breadcrumb :is(a,button):is(:hover,:focus-visible) {color:#0067c7;text-decoration:none}
+.platform-breadcrumb :is(a,button):focus-visible {text-decoration:underline;text-underline-offset:.2em}
 
 #audiences {scroll-margin-top:80px}
 .client-section .solution-lead {max-width:45em}

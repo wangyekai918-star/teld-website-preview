@@ -1,23 +1,35 @@
 (() => {
   const diagram = document.querySelector('.diagram');
   const dialog = document.querySelector('.truck dialog');
-  diagram.addEventListener('click', () => dialog.showModal());
-  dialog.querySelector('.close-diagram').addEventListener('click', () => dialog.close());
-  dialog.addEventListener('click', event => {
-    if (event.target === dialog) dialog.close();
-  });
+  if (diagram && dialog) {
+    diagram.addEventListener('click', () => dialog.showModal());
+    dialog.querySelector('.close-diagram').addEventListener('click', () => dialog.close());
+    dialog.addEventListener('click', event => {
+      if (event.target === dialog) dialog.close();
+    });
+  }
 
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   function mountCarousel(track, previous, next, initialIndex = 0) {
     const cards = [...track.children];
-    const stride = () => cards[1].offsetLeft - cards[0].offsetLeft;
-
+    function offset(card) {
+      const start = card.offsetLeft - cards[0].offsetLeft;
+      if (getComputedStyle(card).scrollSnapAlign !== 'center') return start;
+      const inset = parseFloat(getComputedStyle(track).paddingLeft);
+      return Math.min(track.scrollWidth - track.clientWidth, Math.max(0, start + inset - (track.clientWidth - card.offsetWidth) / 2));
+    }
     function move(direction) {
-      const step = stride();
-      const current = Math.round(track.scrollLeft / step);
-      track.scrollTo({left:(current + direction) * step, behavior:reducedMotion.matches ? 'instant' : 'smooth'});
+      const points = cards.map(offset);
+      const target = direction > 0 ? points.find(x => x > track.scrollLeft + 1)
+        : points.reverse().find(x => x < track.scrollLeft - 1);
+      if (target !== undefined) track.scrollTo({left:target, behavior:reducedMotion.matches ? 'instant' : 'smooth'});
     }
     function updateButtons() {
+      const canScroll = track.scrollWidth > track.clientWidth + 1;
+      if (previous.parentElement.classList.contains('product-controls')) {
+        previous.parentElement.hidden = !canScroll;
+        track.tabIndex = canScroll ? 0 : -1;
+      }
       previous.disabled = track.scrollLeft <= 1;
       next.disabled = track.scrollLeft >= track.scrollWidth - track.clientWidth - 1;
     }
@@ -31,16 +43,19 @@
     });
     track.addEventListener('scroll', updateButtons, {passive:true});
     new ResizeObserver(updateButtons).observe(track);
-    if (initialIndex) track.scrollLeft = initialIndex * stride();
+    if (initialIndex) {
+      // 设备样式和页面导航完成首次布局后再定位，避免以未排版的卡片宽度计算偏移。
+      requestAnimationFrame(() => {
+        track.scrollTo({left:offset(cards[initialIndex]), behavior:'instant'});
+        updateButtons();
+      });
+    }
     updateButtons();
   }
 
   const products = document.querySelector('.products');
-  // 暂用同款产品补齐第二组，待正式产品清单到位后移除此行。
-  const originalProducts = Array.from(products.children);
-  products.append(...originalProducts.map(card => card.cloneNode(true)));
-  // 移动端从第二组的首款开始，使首屏两侧都能露出相邻产品。
-  const firstProduct = document.documentElement.dataset.device === '移动端' ? originalProducts.length : 0;
-  mountCarousel(products, document.querySelector('.product-prev'), document.querySelector('.product-next'), firstProduct);
-  mountCarousel(document.querySelector('.case-track'), document.querySelector('.case-prev'), document.querySelector('.case-next'), 1);
+  const cases = document.querySelector('.case-track');
+  mountCarousel(products, document.querySelector('.product-prev'), document.querySelector('.product-next'));
+  // 四张案例时先展现中间两张，三张时从首张开始。
+  mountCarousel(cases, document.querySelector('.case-prev'), document.querySelector('.case-next'), cases.children.length === 4 ? 1 : 0);
 })();
