@@ -6,6 +6,19 @@
 
 <!-- 每次官网改版都在本文件顶部补充上线时间、页面、适用端、改动内容和版本链接，保留历史记录。 -->
 
+## 2026-12-16 14:49 · 充电设备资料更新与解决方案相关产品同步
+
+[`8311020`](https://github.com/wangyekai918-star/teld-website-preview/commit/8311020647c7482c0a46dc1b9938d9c777187286) · PC、移动端
+
+| 页面 | 适用端 | 本次改动 |
+| --- | --- | --- |
+| 顶部导航 · 充电设备 | 双端 | 按 12 月 16 日版产品资料更新名称、亮点和终端配图，调整设备图的大小与位置。菜单现有 33 款设备。 |
+| 设备详情 · 新增产品 | 双端 | 新增[液冷超充终端](https://wangyekai918-star.github.io/teld-website-preview/?product=liquid-terminal)和[G2.5 一体式直流充电机 400kW](https://wangyekai918-star.github.io/teld-website-preview/?product=g25-400)独立页面。[直流快充终端](https://wangyekai918-star.github.io/teld-website-preview/?product=fast-terminal)仅保留自身型号与参数。 |
+| 设备详情 · 文案及参数 | 双端 | 更新首屏、产品优势和技术参数。D1 720/960kW 的首屏与参数统一为 DC50–1000V，尺寸以 `*` 分隔并去掉小数末尾多余的零。[子母机](https://wangyekai918-star.github.io/teld-website-preview/?product=stone)暂不展示技术参数与使用场景。 |
+| 设备详情 · 图片 | 双端 | 更新首屏与参数区配图，分开展示控制器、单轴与三轴机器人等组合图，更新[启航 14kW 双枪](https://wangyekai918-star.github.io/teld-website-preview/?product=ac-dual)的壁挂和立柱图。 |
+| 场景解决方案 | 双端 | 菜单更名为“重卡物流充电网”。缩短七个场景方案首屏的渐变范围，拓宽简介文字区域。 |
+| 解决方案 · 相关产品 | 双端 | 七个场景方案和[光储充放检一体化](https://wangyekai918-star.github.io/teld-website-preview/?product=solar-storage-solution#related-products-heading)共 30 张卡片复用菜单名称、三条亮点和详情链接。28 张硬件卡同步菜单图及缩放比例，2 张软件卡保留原配图。[公交充电网](https://wangyekai918-star.github.io/teld-website-preview/?product=bus-solution#products-title)改用 D1 2000/2500/3000kW，[城市公共充电网](https://wangyekai918-star.github.io/teld-website-preview/?product=urban-solution#products-title)补齐液冷超充终端链接。 |
+
 ## 2026-12-15 17:46 · 七个场景解决方案与详情页面包屑
 
 [`a713afd`](https://github.com/wangyekai918-star/teld-website-preview/commit/a713afd3a9511a82c7a6f9acac2395c651af7db7) · PC、移动端
