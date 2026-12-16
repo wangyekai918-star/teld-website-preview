@@ -16,18 +16,20 @@
   container:related-card / inline-size;min-width:0;overflow:hidden;scroll-snap-align:start;
   border-radius:18px;background:#f8f9fa;color:inherit;text-decoration:none;
 }
+/* 保留卡片图区，按菜单的 332:240 画幅和最大展示尺寸校准产品。 */
 .related-product-picture {
-  display:grid;place-items:center;grid-template-rows:minmax(0,1fr);aspect-ratio:400/304;padding-top:7%;
+  aspect-ratio:400/304;display:grid;place-content:center;place-items:center;
+  grid-template:min(85.6%,244px) / min(90%,337px);
 }
 .related-product-picture img {
-  display:block;position:relative;object-fit:contain;width:var(--product-width,84%);height:var(--product-height);
+  display:block;position:relative;object-fit:contain;
+  width:var(--product-width,84%);height:var(--product-height,76%);
+  left:var(--product-x,0%);top:var(--product-y,0%);
 }
-.related-product-card[data-product="v2g-240"] {--product-height:79%}
-.related-product-card[data-product="v2g-240"] img {left:-1%}
-.related-product-card[data-product="v2g-20"] {--product-height:88%}
-.related-product-card[data-product="v2g-20"] img {left:1%;top:1%}
-.related-product-card[data-product="storage-261"] {--product-height:74%}
-.related-product-card[data-product="controller"] {--product-width:70%;--product-height:76%}
+.related-product-card[data-product="v2g-240"] {--product-height:78%;--product-x:-1%}
+.related-product-card[data-product="v2g-20"] {--product-height:87%;--product-x:1%;--product-y:4.5%}
+.related-product-card[data-product="storage-261"] {--product-height:77%;--product-x:0.5%}
+.related-product-card[data-product="controller"] {--product-width:73%;--product-x:0.5%}
 .related-product-copy {padding:6px 6% 13%}
 .related-product-copy h3 {min-height:3.12em;font-size:18px;font-weight:400;line-height:1.56}
 .related-product-copy h3 span {white-space:nowrap}
@@ -71,7 +73,7 @@
 [data-device="移动端"] .related-product-gallery {margin-top:24px}
 [data-device="移动端"] .related-product-grid {--product-gap:12px;grid-auto-columns:100%}
 [data-device="移动端"] .related-product-card {padding:16px 20px 24px;border-radius:12px}
-[data-device="移动端"] .related-product-picture {height:clamp(138px,38vw,182px);aspect-ratio:auto;padding:0}
+[data-device="移动端"] .related-product-picture {height:clamp(138px,38vw,182px);aspect-ratio:auto;grid-template:min(100%,164px) / min(100%,236px)}
 [data-device="移动端"] .related-product-copy {padding:12px 0 0}
 [data-device="移动端"] .related-product-copy h3 {min-height:0;font-size:16px}
 [data-device="移动端"] .related-product-copy ul {min-height:0;margin-top:8px}

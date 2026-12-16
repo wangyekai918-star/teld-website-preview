@@ -60,3 +60,8 @@
   .hw-cards h3 { font-size: 16px; }
   .hw-model { font-size: 13px; }
 }
+
+.hw-intro .hw-metrics { grid-template-columns: 24% 44% 32%; }
+.hw-metrics > div:nth-child(3)::before { display: block; }
+.hw-metrics dt { font-size: min(3.5vw, 13px); letter-spacing: normal; }
+.hw-metrics dd { font-size: min(4.5vw, 20px); }

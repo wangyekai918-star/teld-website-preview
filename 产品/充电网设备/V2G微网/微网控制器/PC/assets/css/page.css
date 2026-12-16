@@ -27,8 +27,7 @@
 
 .hw-table { font-size: 15px; letter-spacing: normal; }
 .hw-table th:first-child { width: 150px; }
-.hw-table thead th { font-size: 16px; padding-inline: 10px; }
-.hw-table thead th:first-child { padding-left: 0; }
+.hw-table thead th { font-size: 16px; }
 .hw-table td + td { border-left: 1px solid #e0e3e7; }
 @media (max-width: 1199px) {
   .hw-table { font-size: 14px; }
@@ -39,8 +38,7 @@
 @media (max-width: 900px) {
   .hw-table { font-size: 13px; }
   .hw-table th:first-child { width: 96px; }
-  .hw-table thead th { padding-inline: 5px; font-size: 14px; }
-  .hw-table thead img { height: 92px; }
+  .hw-table thead th { font-size: 14px; }
 }
 
 .platform-breadcrumb {margin-bottom:14px;font-family:var(--site-font-sans, sans-serif);-webkit-font-smoothing:antialiased}

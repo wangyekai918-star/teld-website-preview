@@ -177,3 +177,20 @@
 .hw-intro .hw-description { max-width: 560px; }
 
 .hw-type { display: inline-block; }
+
+/* 两个独立图层按各自宽高比占位，缩放时保留完整外形。 */
+.hw-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 0.450fr) minmax(0, 0.418fr);
+  grid-template-rows: minmax(0, 1fr);
+  align-items: center;
+  gap: 5%;
+}
+.hw-pair > img, .hw-table .hw-pair > img {
+  display: block; width: 100%; height: 100%; margin: 0; min-width: 0; object-fit: contain;
+}
+
+.hw-spec-pair { width: min(100%, 160px); height: 132px; margin: 0 auto 19px; gap: 8%; }
+@media (max-width: 767px) {
+  .hw-spec-pair { width: min(100%, 130px); height: 104px; margin-bottom: 12px; }
+}

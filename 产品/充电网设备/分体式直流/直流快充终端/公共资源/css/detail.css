@@ -230,12 +230,6 @@
 .hw-spec-scroll td + td { border-left: 1px solid #e0e3e7; }
 .hw-spec-scroll .hw-model { font-family: Arial, sans-serif; font-size: 16px; line-height: 1.6; }
 .hw-variant-name { display: block; font-size: 16px; margin-bottom: 5px; }
-.hw-comparison[data-count="5"] { --label: 160px; }
-.hw-comparison[data-count="5"] .hw-table { min-width: 1140px; font-size: 14px; }
-.hw-comparison[data-count="5"] .hw-model { font-size: 14px; }
-.hw-comparison[data-count="5"] .hw-variant-name { font-size: 15px; }
-.hw-comparison[data-count="5"] thead th { padding-inline: 4px; }
-.hw-comparison[data-count="5"] thead th:first-child { padding-left: 0; }
 .hw-pages { display: flex; justify-content: center; padding-bottom: 16px; }
 .hw-pages[hidden] { display: none; }
 .hw-pages button {

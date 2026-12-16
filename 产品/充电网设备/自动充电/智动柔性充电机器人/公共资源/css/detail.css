@@ -187,7 +187,20 @@
 
 .scene-placeholder { width: 100%; aspect-ratio: 841 / 471; background: #eef0f3; }
 .hw-intro h1 { text-wrap: balance; }
+.hw-table .hw-model { font-family: Arial, "PingFang SC", "Microsoft YaHei", sans-serif; }
+.hw-model span { display: block; white-space: nowrap; }
+.hw-table td + td { border-left: 1px solid #e0e3e7; }
+.hw-table thead img { width: 196px; }
 
-.hw-models .hw-model { font-family: Arial, "PingFang SC", "Microsoft YaHei", sans-serif; }
-.hw-models .hw-model span, .hw-size span { display: inline-block; }
-.hw-size { display: block; line-height: 1.8; }
+/* 两个独立图层按各自宽高比占位，缩放时保留完整外形。 */
+.hw-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 1.414fr) minmax(0, 1.080fr);
+  grid-template-rows: minmax(0, 1fr);
+  align-items: center;
+  gap: 5%;
+}
+.hw-pair > img, .hw-table .hw-pair > img {
+  display: block; width: 100%; height: 100%; margin: 0; min-width: 0; object-fit: contain;
+}
+.hw-pair { gap: 1%; }

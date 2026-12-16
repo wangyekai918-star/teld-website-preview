@@ -191,8 +191,11 @@ function mountNavigation(host, signal, mountDrawer) {
   function escapeText(value) {
     return value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
   }
+  function highlightItems(lines) {
+    return lines.map(line => '<li>'+escapeText(line)+'</li>').join('');
+  }
   function highlightList(lines) {
-    return '<ul class="tn-highlights">'+lines.map(line => '<li>'+escapeText(line)+'</li>').join('')+'</ul>';
+    return '<ul class="tn-highlights">'+highlightItems(lines)+'</ul>';
   }
   function textCard(name, content, href, {icon = '', newTab = false} = {}) {
     const link = href ? 'href="'+href+'"' : 'aria-disabled="true"';
@@ -202,33 +205,74 @@ function mountNavigation(host, signal, mountDrawer) {
   function platformCard({name, page, highlights}) {
     return textCard(name, highlightList(highlights), siteRoot+'index.html?product='+page);
   }
-  // 图片区宽、高上限和光学校正偏移（百分比），两端共用，保持图片原比例。
+  // 每项依次为图片宽度上限、高度上限、水平和垂直偏移，均相对图片区域（%）。
+  // 同排按设备顶沿对齐，线缆、底座和宽扁机型单独微调，双端保持原图比例。
   const equipmentFit = {
-    'hv-integrated': [88, 78, -1], 'substation': [76, 78],
-    'v4-240': [84, 81], 'd1-480': [84, 79], 'v4-pro-600': [84, 73],
-    'v4-liquid-720': [84, 73], 'd1-720-960': [84, 72],
-    'd1-2000-2500-3000': [84, 67], 'd1-3120-3840': [84, 61],
-    'fast-terminal': [84, 88, -6], 'super-terminal': [84, 84, 1],
-    's1-liquid': [84, 80], 'stone': [80, 76, 2],
-    'g3-40': [84, 87, 0, 1], 'g3-80': [84, 76, -2],
-    'g3-120-160': [84, 76, -1.5], 'g3-240-360-500': [84, 73, -2],
-    'ac-journey': [84, 85, 5], 'ac-pilot': [84, 83, -1.5], 'ac-dual': [84, 78],
-    'bow': [84, 80, -4, 3], 'flexible-robot': [84, 64], 'underbody-robot': [77, 76, 0, -6],
-    'v2g-240': [84, 79, -1], 'v2g-20': [84, 88, 1, 1],
-    'storage-261': [84, 74], 'controller': [70, 76],
-    'module-50': [86, 78], 'module-60': [85, 78], 'module-acdc': [70, 78, 1],
-    'safety-device': [84, 63]
+    'hv-integrated': [89, 76, -2, -1.5], 'substation': [70, 76, 0, 1],
+    'v4-240': [84, 77], 'd1-480': [84, 77, -1], 'v4-pro-600': [84, 76],
+    'v4-liquid-720': [84, 73], 'd1-720-960': [84, 73, -0.5],
+    'd1-2000-2500-3000': [84, 72, -0.5],
+    'd1-3120-3840': [84, 70, -1, -1],
+    'fast-terminal': [84, 73, -5], 'liquid-terminal': [84, 73, -5.5],
+    'super-terminal': [86, 72, 2.5], 's1-liquid': [84, 71, 3, -0.5],
+    'stone': [83, 73, 3],
+    'g3-40': [84, 76, -0.5], 'g3-80': [84, 76, -2],
+    'g3-120-160': [84, 76, -1.5], 'g3-240-360-500': [84, 76, -2.5],
+    'g25-400': [84, 76, 3],
+    'ac-journey': [84, 80, 4], 'ac-pilot': [84, 80, -2], 'ac-dual': [84, 80],
+    'bow': [84, 72, -5, 1], 'flexible-robot': [84, 69, -1],
+    'underbody-robot': [70, 72, 1, -5.5],
+    'v2g-240': [84, 78, -1], 'v2g-20': [84, 87, 1, 4.5],
+    'storage-261': [84, 77, 0.5], 'controller': [73, 76, 0.5],
+    'safety-device': [84, 65],
+    'module-50': [85, 76, 1.5, -2], 'module-60': [83, 76, 2, -2],
+    'module-acdc': [65, 76, 3, 2.5]
   };
+  function equipmentPhoto(image) {
+    const [width, height, x = 0, y = 0] = equipmentFit[image] || [84, 78];
+    return {
+      src: commonAssets+'nav-photos/equipment/www-common-nav-equipment-'+image+'.webp?v=equipment1216',
+      fit: 'width:var(--tn-fit-width,'+width+'%);height:'+height+'%;left:'+x+'%;top:var(--tn-fit-top,'+y+'%)'
+    };
+  }
   function modelCard({name, image, highlights, page}) {
     const link = page ? 'href="'+siteRoot+'index.html?product='+encodeURIComponent(page)+'"' : 'aria-disabled="true"';
-    const [width, height, x = 0, y = 0] = equipmentFit[image] || [84, 78];
-    const fit = 'width:'+width+'%;height:'+height+'%;left:'+x+'%;top:'+y+'%';
-    const photo = image
-      ? '<img src="'+commonAssets+'nav-photos/equipment/www-common-nav-equipment-'+image+'.webp?v=optical1" style="'+fit+'" alt="" decoding="async">'
-      : '';
-    return '<a class="tn-model" '+link+'><div class="tn-picture">'+photo+'</div>'+
+    const {src, fit} = equipmentPhoto(image);
+    const photo = image ? '<img src="'+src+'" style="'+fit+'" alt="" decoding="async">' : '';
+    return '<a class="tn-model" '+link+'><div class="tn-picture" data-equipment="'+image+'">'+photo+'</div>'+
       '<div class="tn-caption"><strong>'+escapeText(name)+'</strong>'+highlightList(highlights)+'</div></a>';
   }
+
+  // 独立交付时使用页内快照。完整官网按产品标识读取菜单，不改轮播顺序和布局。
+  function syncRelatedProducts() {
+    const cards = document.querySelectorAll('#product-track [data-product], #related-product-track [data-product]');
+    if (!cards.length) return;
+    const items = catalog.groups.flatMap(([, products]) => products).concat(catalog.platforms);
+    const products = new Map(items.map(item => [item.page, item]));
+    for (const node of cards) {
+      const item = products.get(node.dataset.product);
+      const link = node.closest('a');
+      if (!item || !link) continue;
+      link.href = siteRoot+'index.html?product='+encodeURIComponent(item.page);
+      const title = link.querySelector('h3');
+      if (title.textContent !== item.name.replace(/\n/g, '')) {
+        title.textContent = item.name;
+        title.style.whiteSpace = 'pre-line';
+      }
+      link.querySelector('ul').innerHTML = highlightItems(item.highlights);
+      // 平台软件的菜单没有图片，保留解决方案原配图。
+      if (item.image) {
+        const img = link.querySelector('img');
+        const {src, fit} = equipmentPhoto(item.image);
+        const localPhoto = img.src;
+        img.addEventListener('error', () => { img.src = localPhoto; }, {once:true});
+        img.src = src;
+        img.style.cssText = fit;
+      }
+    }
+  }
+  syncRelatedProducts();
+
   function productContent() {
     if (family === 1) {
       return '<div class="tn-cards tn-text-cards">'+catalog.platforms.map(platformCard).join('')+'</div>';

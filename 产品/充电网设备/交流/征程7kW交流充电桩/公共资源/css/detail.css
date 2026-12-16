@@ -173,11 +173,23 @@
 .hw-dimensions { display: inline-block; white-space: nowrap; }
 
 .scene-placeholder { width: 100%; aspect-ratio: 841 / 471; background: #eef0f3; }
-.hw-hero .hw-product, .hw-table thead img {
-  /* 原始产品图在立柱底部截断，淡出至页面底色。 */
-  -webkit-mask-image: linear-gradient(black 88%, transparent);
-  mask-image: linear-gradient(black 88%, transparent);
-}
 .hw-voltage { white-space: nowrap; }
 .hw-intro h1 { text-wrap: balance; }
 .hw-intro .hw-description { max-width: 560px; }
+
+/* 两个独立图层按各自宽高比占位，缩放时保留完整外形。 */
+.hw-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 0.344fr) minmax(0, 0.347fr);
+  grid-template-rows: minmax(0, 1fr);
+  align-items: center;
+  gap: 5%;
+}
+.hw-pair > img, .hw-table .hw-pair > img {
+  display: block; width: 100%; height: 100%; margin: 0; min-width: 0; object-fit: contain;
+}
+
+.hw-spec-pair { width: min(100%, 160px); height: 132px; margin: 0 auto 19px; gap: 8%; }
+@media (max-width: 767px) {
+  .hw-spec-pair { width: min(100%, 130px); height: 104px; margin-bottom: 12px; }
+}

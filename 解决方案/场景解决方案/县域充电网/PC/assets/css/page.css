@@ -1,7 +1,7 @@
 .county {--content-width:77%;--section-gap:clamp(64px,5.2vw,100px);--title-gap:clamp(32px,2.85vw,55px);--heading:36px;--case-edge:5.36vw;--case-gap:1.77vw;--case-width:calc((100vw - 2 * var(--case-edge) - var(--case-gap)) / 2);--caption:clamp(16px,1.25vw,24px)}
-.hero {min-height:clamp(430px,42.92vw,900px);padding-block:64px clamp(32px,2.5vw,48px)}
+.hero {min-height:clamp(430px,42.92vw,900px);padding-top:64px;overflow:clip}
 .hero h1 {font-size:clamp(38px,2.71vw,52px);line-height:1.3}
-.hero p {margin-top:24px;font-size:clamp(16px,1vw,19px);text-indent:2em}
+.hero p {max-width:63em;text-wrap:pretty;margin-top:24px;font-size:clamp(16px,1vw,19px);text-indent:2em}
 .benefits {margin-top:clamp(24px,2.35vw,45px)}
 .benefits h3 {margin-bottom:8px;font-size:clamp(18px,1.25vw,24px)}
 @media(max-width:1100px) {
@@ -18,14 +18,19 @@
 .platform-breadcrumb li {display:flex;align-items:center;gap:8px}
 .platform-breadcrumb li+li::before {content:"/" / "";color:#ffffffb3;font-size:13px}
 .platform-breadcrumb button {appearance:none;border:0;padding:0;background:transparent;font:inherit;cursor:pointer}
-.platform-breadcrumb :is(a,button) {font-size:15px;line-height:1.5;font-weight:400;color:#fff;text-shadow:0 1px 5px #0009;text-decoration:none}
+.platform-breadcrumb :is(a,button) {font-size:15px;line-height:1.5;font-weight:400;color:#fff;text-shadow:0 1px 4px #000b,0 0 12px #0006;text-decoration:none}
 .platform-breadcrumb :is(a,button):focus-visible {text-decoration:underline;text-underline-offset:.2em}
 
-.hero::after {content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,rgba(9,17,25,.75),rgba(9,17,25,.42) 40%,transparent 75%)}
-.hero-copy {text-shadow:0 1px 5px #0004}
-@media(max-width:1100px) {
-  .hero::after {background:linear-gradient(transparent 4%,#09111980 39%,#091119c4)}
+/* 渐变从标题所在行开始，随简介行数延伸至首屏底部。 */
+.hero-copy {
+  position:relative;display:grid;grid-template-rows:auto auto auto;grid-template-columns:100%;
+  padding-bottom:clamp(32px,2.5vw,48px);text-shadow:0 1px 5px #0006;
 }
+.hero-copy::before {
+  content:"";position:absolute;grid-row:2 / auto;inset:0 -50vw;z-index:-1;pointer-events:none;
+  background:linear-gradient(to bottom,transparent,rgba(9,17,25,.48) 43%,rgba(9,17,25,.75));
+}
+.hero-copy h1 {text-shadow:0 1px 6px #0008}
 .county h2 {text-wrap:balance}
 @media(max-width:900px) {
   .product-gallery {margin-inline:10px}

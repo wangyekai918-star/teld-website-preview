@@ -24,7 +24,7 @@
 .hw-table { font-size: 14px; letter-spacing: normal; }
 .hw-table th:first-child { width: 34%; }
 .hw-table thead th { padding-bottom: 20px; font-size: 15px; }
-.hw-table thead img { width: 130px; height: 104px; margin-bottom: 12px; }
+.hw-table thead img { max-width: 234px; margin-bottom: 12px; }
 .hw-table tbody tr { height: 44px; }
 .hw-table td { text-wrap: balance; }
 .hw-apps { padding-bottom: 36px; }
@@ -60,4 +60,3 @@
 .hw-spec .hw-table + .hw-table { margin-top: 44px; }
 .hw-spec .hw-table th:first-child { width: clamp(90px, 27vw, 122px); }
 .hw-spec .hw-model { font-size: min(4vw, 15px); line-height: 1.6; }
-.hw-table thead img { width: 166px; height: 100px; }

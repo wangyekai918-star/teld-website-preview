@@ -60,10 +60,6 @@
 }
 
 .hw-table th:first-child { width: 30%; }
-.hw-models .hw-model + .hw-model, .hw-size + .hw-size { margin-top: 8px; }
-.hw-models .hw-model { font-size: min(3.65vw, 15px); line-height: 1.55; }
-.hw-models .hw-model span:last-child { white-space: nowrap; }
-.hw-models .hw-model span:first-child { white-space: nowrap; }
-@media (max-width: 359px) {
-  .hw-table td, .hw-table .hw-model { font-size: 12px; }
-}
+.hw-product.hw-pair { width: min(100%, 385px); aspect-ratio: 2 / 1; }
+.hw-spec .hw-table + .hw-table { margin-top: 44px; }
+.hw-table .hw-model { font-size: min(3.7vw, 15px); }

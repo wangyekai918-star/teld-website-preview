@@ -66,3 +66,8 @@
 .hw-spec .hw-table th:first-child { width: clamp(90px, 27vw, 122px); }
 .hw-spec .hw-model { font-size: min(4vw, 15px); line-height: 1.6; }
 .hw-spec .hw-variant-name { font-size: min(4.1vw, 16px); }
+
+.hw-intro .hw-metrics { grid-template-columns: 24% 44% 32%; }
+.hw-metrics > div:nth-child(3)::before { display: block; }
+.hw-metrics dt { font-size: min(3.5vw, 13px); letter-spacing: normal; }
+.hw-metrics dd { font-size: min(4.5vw, 20px); }

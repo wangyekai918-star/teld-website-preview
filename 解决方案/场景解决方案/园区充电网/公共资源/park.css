@@ -46,10 +46,21 @@ body {margin:0;color:#606060;background:#fff;font-family:var(--site-font-sans,"P
 }
 .products::-webkit-scrollbar {display:none}
 .products article {scroll-snap-align:start;min-width:0;background:#f8f9fa;border-radius:18px;overflow:hidden}
-/* 限制图像的宽和高，按产品轮廓等比例缩放。 */
-.equipment {aspect-ratio:400/304;display:grid;grid-template-rows:minmax(0,1fr);place-items:center;padding:7% 6% 0}
-.equipment img {width:100%;height:74%;object-fit:contain;transition:transform .25s ease}
-.equipment.wide img {height:85%}
+/* 保留卡片图区，按菜单的 332:240 画幅和最大展示尺寸校准产品。 */
+.equipment {
+  aspect-ratio:400/304;display:grid;place-content:center;place-items:center;
+  grid-template:min(85.6%,244px) / min(90%,337px);
+}
+.equipment img {
+  display:block;position:relative;object-fit:contain;
+  width:var(--product-width,84%);height:var(--product-height,76%);
+  left:var(--product-x,0%);top:var(--product-y,0%);transition:transform .25s ease;
+}
+.equipment[data-product="v2g-20"] {--product-height:87%;--product-x:1%;--product-y:4.5%}
+.equipment[data-product="ac-journey"] {--product-height:80%;--product-x:4%}
+.equipment[data-product="ac-pilot"] {--product-height:80%;--product-x:-2%}
+.equipment[data-product="v2g-240"] {--product-height:78%;--product-x:-1%}
+.equipment[data-product="solar-storage"] {--product-width:82%}
 .products a {display:block;height:100%;color:inherit;text-decoration:none}
 .products a:focus-visible {outline:2px solid #5ca7f7;outline-offset:-3px;border-radius:inherit}
 .product-copy {padding:6px 6% 13%}
