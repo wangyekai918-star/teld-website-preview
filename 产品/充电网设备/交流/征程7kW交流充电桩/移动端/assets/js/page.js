@@ -7,7 +7,7 @@ function mountScenes(section, signal) {
   const carousel = new window.Swiper(track, {
     loop: true,
     loopedSlides: slideCount,
-    initialSlide: 1, // 默认展示已配图的企事业园区，保留原有场景顺序。
+    initialSlide: 0,
     slidesPerView: 1,
     spaceBetween: 45,
     // Swiper 4 的断点按最大屏幕宽度生效。

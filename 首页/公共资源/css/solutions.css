@@ -1,0 +1,136 @@
+/* 首页 · 场景解决方案。1920px 画板对应 1560px 内容区。 */
+.home-solutions {
+  --inset: clamp(14px, 1.77vw, 34px);
+  --gap: clamp(12px, 1.25vw, 24px);
+  --top: clamp(30px, 2.72vw, 52px);
+  --duration: .4s;
+  /* 1920px 画板展开后，546px + 4 × 229.5px + 4 × 24px。 */
+  --open: 2.38;
+  background: #fff;
+  padding-block: clamp(68px, 6vw, 115px);
+  scroll-margin-top: 60px;
+  font-family: 'PingFang SC', 'Microsoft YaHei', var(--site-font-sans, sans-serif);
+}
+.home-solutions h2 {
+  margin: 0 0 clamp(34px, 3vw, 57px);
+  font-size: clamp(28px, 2vw, 38px);
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: .1em;
+  text-align: center;
+  color: #333;
+}
+.home-solutions-list {
+  display: flex;
+  width: min(calc(100% - 228px + var(--gap)), calc(1560px + var(--gap)));
+  height: clamp(285px, 26.4vw, 456px);
+  margin-inline: auto;
+}
+.home-solution {
+  display: block;
+  flex: 1 1 0;
+  min-width: 0;
+  padding-inline: calc(var(--gap) / 2);
+  transition: flex-grow var(--duration) ease;
+}
+.home-solution-panel {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  height: 100%;
+  border-radius: clamp(8px, .625vw, 12px);
+  isolation: isolate;
+  background: #538fb9;
+  color: white;
+}
+.home-solution img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  object-fit: cover;
+  object-position: var(--focal) center;
+}
+.home-solution-copy {
+  position: relative;
+  z-index: 1;
+  display: block;
+  margin: var(--top) var(--inset) 0;
+  text-shadow: 0 1px 5px rgba(5,48,89,.2);
+}
+.home-solution-name {
+  display: block;
+  font-size: clamp(16px, 1.31vw, 24px);
+  line-height: 1.4;
+  letter-spacing: .1em;
+}
+.home-solution-name span { white-space: nowrap; }
+.home-solution-more {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: clamp(100px, 6.25vw, 120px);
+  height: 30px;
+  margin-top: 11px;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  font-size: clamp(14px, .84vw, 16px);
+  line-height: 1;
+  letter-spacing: .2em;
+  padding-inline-start: .2em;
+  white-space: nowrap;
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity .13s, transform .25s;
+}
+.home-solution:focus-visible { text-decoration: none; }
+.home-solution:focus-visible .home-solution-panel { outline: 3px solid #007eb8; outline-offset: 3px; }
+@media (max-width: 1199px) {
+  .home-solutions { --inset: 1.25vw; }
+  .home-solution-name { letter-spacing: .05em; }
+}
+@media (min-width: 768px) and (max-width: 959px) {
+  .home-solutions { --inset: 8px; }
+  .home-solution-name { font-size: 14px; letter-spacing: .04em; }
+}
+@media (hover: hover) and (pointer: fine) and (min-width: 768px) {
+  .home-solution:hover, .home-solutions-list:not(:hover) .home-solution:focus-visible { flex-grow: var(--open); }
+  .home-solution:hover .home-solution-more,
+  .home-solutions-list:not(:hover) .home-solution:focus-visible .home-solution-more {
+    opacity: 1;
+    transform: none;
+    transition: opacity .24s .15s, transform .3s .1s;
+  }
+}
+@media (max-width: 767px), (hover: none), (pointer: coarse) {
+  .home-solutions { --inset: 20px; --top: 26px; padding-block: 48px; scroll-margin-top: 50px; }
+  .home-solutions h2 { margin-bottom: 26px; font-size: 26px; }
+  .home-solutions-list {
+    box-sizing: border-box;
+    width: 100%;
+    height: auto;
+    gap: 12px;
+    padding: 4px max(20px, 5vw);
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: max(20px, 5vw);
+    scrollbar-width: none;
+    overscroll-behavior-inline: contain;
+  }
+  .home-solutions-list::-webkit-scrollbar { display: none; }
+  .home-solution {
+    flex: 0 0 min(84%, 350px);
+    aspect-ratio: 4 / 5;
+    padding: 0;
+    scroll-snap-align: start;
+  }
+  .home-solution:last-child { scroll-snap-align: end; }
+  .home-solution-panel { border-radius: 12px; }
+  .home-solution-name { font-size: 20px; letter-spacing: .05em; }
+  .home-solution-more { width: 108px; height: 34px; font-size: 14px; opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .home-solution, .home-solution .home-solution-more { transition: none !important; }
+}

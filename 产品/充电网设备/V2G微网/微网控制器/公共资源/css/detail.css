@@ -19,7 +19,7 @@
 }
 
 /* 背景独立铺满首屏。首屏和技术参数共用 product/www-pd-controller-front.webp。 */
-.hw-hero { background: url('../product/www-pd-controller-hero-bg.webp?v=box1') center top / 100% 100% no-repeat; }
+.hw-hero { background: url('../product/www-pd-controller-hero-bg.webp?v=92f5138e') center top / 100% 100% no-repeat; }
 .hw-hero-inner {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 38.85%;

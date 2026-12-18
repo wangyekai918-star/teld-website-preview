@@ -19,7 +19,7 @@
 }
 
 /* 背景独立铺满首屏。主图独立使用 product/www-pd-d1-3120-3840-front.webp。 */
-.hw-hero { background: url('../product/www-pd-d1-3120-3840-hero-bg.webp?v=box1') center top / 100% 100% no-repeat; }
+.hw-hero { background: url('../product/www-pd-d1-3120-3840-hero-bg.webp?v=92f5138e') center top / 100% 100% no-repeat; }
 .hw-hero-inner {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 38.85%;

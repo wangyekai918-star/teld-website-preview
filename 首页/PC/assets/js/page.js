@@ -1,5 +1,5 @@
 'use strict';
-function mountHome(preview, slidesPerView, signal, gallerySpacing = 42) {
+function mountHome(preview, signal) {
   function playHero(container) {
     container.querySelectorAll('video').forEach(video => {
       if (video.closest('.swiper-slide').classList.contains('swiper-slide-active')) {
@@ -12,26 +12,14 @@ function mountHome(preview, slidesPerView, signal, gallerySpacing = 42) {
   }
 
   const hero = preview.querySelector('.swiper-container-videos');
-  const gallery = preview.querySelector('.swiper-container-3');
-  const carousels = [
-    new Swiper(hero, {
-      autoplay: { delay: 10000, disableOnInteraction: false },
-      pagination: { el: hero.querySelector('.swiper-pagination'), clickable: true },
-      on: {
-        init: () => playHero(hero),
-        slideChangeTransitionEnd: () => playHero(hero)
-      }
-    }),
-    new Swiper(gallery, {
-      slidesPerView,
-      spaceBetween: gallerySpacing,
-      navigation: {
-        prevEl: gallery.querySelector('.swiper-button-prev'),
-        nextEl: gallery.querySelector('.swiper-button-next')
-      },
-      pagination: { el: gallery.querySelector('.swiper-pagination'), clickable: true }
-    })
-  ];
+  const heroCarousel = new Swiper(hero, {
+    autoplay: { delay: 10000, disableOnInteraction: false },
+    pagination: { el: hero.querySelector('.swiper-pagination'), clickable: true },
+    on: {
+      init: () => playHero(hero),
+      slideChangeTransitionEnd: () => playHero(hero)
+    }
+  });
 
   preview.addEventListener('click', event => {
     const play = event.target.closest('.icon-play-wrap, .icon-play-wrap-corp');
@@ -50,14 +38,14 @@ function mountHome(preview, slidesPerView, signal, gallerySpacing = 42) {
   }, {signal});
   signal.addEventListener('abort', () => {
     preview.querySelectorAll('video').forEach(video => video.pause());
-    carousels.forEach(carousel => carousel.destroy());
+    heroCarousel.destroy();
   }, {once:true});
 }
 
 
 function mountPage(signal) {
   const main = document.querySelector('.home-preview');
-  mountHome(main, 3, signal);
+  mountHome(main, signal);
 
   const button = main.querySelector('.back-to-top');
   const syncButton = () => button.toggleAttribute('data-at-top', window.scrollY <= 0);
