@@ -6,6 +6,16 @@
 
 <!-- 每次官网改版都在本文件顶部补充上线时间、页面、适用端、改动内容和版本链接，保留历史记录。 -->
 
+## 2026-12-18 14:00 · 工商业园区配图与自动充电产品更新
+
+[`d5c77d6`](https://github.com/wangyekai918-star/teld-website-preview/commit/d5c77d6275bceaffdb9bdeaa830dd5b3b07eea27) · PC、移动端
+
+| 页面 | 适用端 | 本次改动 |
+| --- | --- | --- |
+| [工商业园区充电站配图](https://wangyekai918-star.github.io/teld-website-preview/?product=g3-40#applications) | 双端 | 16 个产品恢复原光伏车棚图，提供两档 WebP 图片。3 款交流充电桩的“企事业园区充电站”配图保持不变。 |
+| [自动充电机器人](https://wangyekai918-star.github.io/teld-website-preview/?product=underbody-robot#applications) | 双端 | 厂房图改名为“立体车库”，新增使用光伏车棚图的“工商业园区充电站”。按无人物流车充电站、立体车库、工商业园区充电站的顺序循环切换。 |
+| [智动柔性充电弓](https://wangyekai918-star.github.io/teld-website-preview/?product=bow) | 双端 | 首屏改用充电弓与公交车组合图，保留原背景、技术参数配图和适用场景。 |
+
 ## 2026-12-18 10:50 · 首页场景解决方案与充电设备配图更新
 
 [`006ebb2`](https://github.com/wangyekai918-star/teld-website-preview/commit/006ebb200ac58076e8c18e312ba8594306168402) · PC、移动端 · [查看首页场景解决方案](https://wangyekai918-star.github.io/teld-website-preview/?product=home#solutions)
