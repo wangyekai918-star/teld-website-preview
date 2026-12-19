@@ -511,6 +511,11 @@ window.teldNavigationArt = {
           "merchant-storefront"
         ],
         [
+          "入驻申请",
+          "查看在线入驻申请结果",
+          "application-search"
+        ],
+        [
           "商家商城",
           "购买平台产品、运营服务与增值服务",
           "bag-shopping"
