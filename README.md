@@ -6,6 +6,14 @@
 
 <!-- 每次官网改版都在本文件顶部补充上线时间、页面、适用端、改动内容和版本链接，保留历史记录。 -->
 
+## 2026-12-19 10:58 · 合作菜单新增入驻申请
+
+[`ae151f6`](https://github.com/wangyekai918-star/teld-website-preview/commit/ae151f6195f7b6228f2abdf9c875acf92c11d6bb) · PC、移动端 · [查看合作菜单](https://wangyekai918-star.github.io/teld-website-preview/?product=home&menu=partners)
+
+| 页面 | 适用端 | 本次改动 |
+| --- | --- | --- |
+| 顶部导航 · 合作 · 商家服务 | 双端 | 在“商家入驻”和“商家商城”之间新增“入驻申请”，配以申请单和放大镜图标，副标题为“查看在线入驻申请结果”。目前仅展示，点击不跳转。 |
+
 ## 2026-12-18 14:00 · 工商业园区配图与自动充电产品更新
 
 [`d5c77d6`](https://github.com/wangyekai918-star/teld-website-preview/commit/d5c77d6275bceaffdb9bdeaa830dd5b3b07eea27) · PC、移动端
