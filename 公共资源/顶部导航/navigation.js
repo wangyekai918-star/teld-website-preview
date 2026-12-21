@@ -240,11 +240,13 @@ function mountNavigation(host, signal, mountDrawer) {
     };
   }
   function modelCard({name, image, highlights, page}) {
+    // 同时列出单枪和双枪时，规格另起一行，其余标题随卡片宽度换行。
+    const title = name.includes('单枪') && name.includes('双枪') ? name : name.replace(/\r?\n/g, ' ');
     const link = page ? 'href="'+siteRoot+'index.html?product='+encodeURIComponent(page)+'"' : 'aria-disabled="true"';
     const {src, fit} = equipmentPhoto(image);
     const photo = image ? '<img src="'+src+'" style="'+fit+'" alt="" decoding="async">' : '';
     return '<a class="tn-model" '+link+'><div class="tn-picture" data-equipment="'+image+'">'+photo+'</div>'+
-      '<div class="tn-caption"><strong>'+escapeText(name)+'</strong>'+highlightList(highlights)+'</div></a>';
+      '<div class="tn-caption"><strong>'+escapeText(title)+'</strong>'+highlightList(highlights)+'</div></a>';
   }
 
   // 独立交付时使用页内快照。完整官网按产品标识读取菜单，不改轮播顺序和布局。

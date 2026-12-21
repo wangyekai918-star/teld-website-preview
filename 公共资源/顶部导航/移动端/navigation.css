@@ -297,7 +297,7 @@ html.mobile-menu-open {overflow:hidden;overscroll-behavior:none}
 #site-nav .tn-index::-webkit-scrollbar {display:none}
 #site-nav .tn-index a {
   flex:none;position:relative;display:flex;align-items:center;min-height:44px;padding-inline:8px;
-  font-size:14px;line-height:1.4;font-weight:500;color:#60656b;white-space:nowrap;
+  font-size:14px;line-height:1.4;font-weight:400;color:#60656b;white-space:nowrap;
   transition:color .16s ease;
 }
 #site-nav .tn-index a::after {
@@ -305,7 +305,7 @@ html.mobile-menu-open {overflow:hidden;overscroll-behavior:none}
   border-radius:3px;background:var(--menu-selected);transform:translateX(-50%) scaleX(0);
   transition:transform .18s ease;
 }
-#site-nav .tn-index a[aria-current=location] {color:var(--menu-selected);font-weight:600}
+#site-nav .tn-index a[aria-current=location] {color:var(--menu-selected)}
 #site-nav .tn-index a[aria-current=location]::after {transform:translateX(-50%) scaleX(1)}
 #site-nav .tn-index a:focus-visible {outline:2px solid var(--menu-selected);outline-offset:-2px}
 #site-nav .tn-index + .tn-main {padding-block:16px 0}
