@@ -13,7 +13,7 @@ body { margin:0; font-family:var(--site-font-sans,system-ui,sans-serif); color:#
 .profile { background:#f5f9fc url('图片/www-about-profile-bg.webp') center top / cover no-repeat }
 .profile-grid { align-items:center }
 .profile-copy h2 { line-height:1.75 }
-.profile-copy > p,.credentials dd { font-weight:300; line-height:2 }
+.profile-copy > p,.credentials dd { font-weight:400; line-height:2 }
 .profile-copy > p + p { margin-top:16px }
 .credentials { color:var(--accent) }
 .credentials dt { display:flex; align-items:baseline; min-height:1.25em; font-size:36px; font-weight:700; line-height:1.25 }
@@ -54,5 +54,5 @@ body { margin:0; font-family:var(--site-font-sans,system-ui,sans-serif); color:#
 .history-controls button:disabled { opacity:.35; cursor:default }
 .history li { scroll-snap-align:start; min-width:0; background:rgba(235,239,242,.42); border-radius:17px }
 .history h3 { font:700 24px/1.25 Arial,sans-serif }
-.history p { margin-top:10px; font-size:12px; line-height:1.83; font-weight:300 }
+.history p { margin-top:10px; font-size:12px; line-height:1.83; font-weight:400 }
 .history .milestone-note { margin:0; color:var(--accent); font-weight:400 }

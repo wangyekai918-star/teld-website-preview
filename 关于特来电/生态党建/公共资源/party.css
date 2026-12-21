@@ -12,7 +12,7 @@ body { margin:0; font-family:var(--site-font-sans,system-ui,sans-serif); backgro
 .principles { background:url("图片/www-about-party-facets.png") left center / 28.65% auto no-repeat,url("图片/www-about-party-triangles-top.png") 99% 33% / 9.9% auto no-repeat }
 .principle-grid,.principle-grid article,.insights ul,.insights li { display:grid; align-items:center }
 .principle-grid h3 { line-height:1.55; letter-spacing:.09em }
-.principle-grid p,.story-copy { line-height:2; font-weight:300; color:#909090; letter-spacing:.05em }
+.principle-grid p,.story-copy { line-height:2; font-weight:400; color:#909090; letter-spacing:.05em }
 .insights { position:relative }
 .insights::after { content:""; position:absolute; pointer-events:none; right:4.7%; bottom:-1.1vw; width:20.31%; aspect-ratio:390/179; background:url("图片/www-about-party-triangles-bottom.png") center/contain no-repeat }
 .insights ul { list-style:none; position:relative; z-index:1 }

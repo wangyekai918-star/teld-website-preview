@@ -41,7 +41,7 @@
 @container related-card (max-width:385px) { .related-product-copy {--highlight-lines:4} }
 @container related-card (max-width:350px) { .related-product-copy {--highlight-lines:5} }
 @container related-card (max-width:310px) { .related-product-copy {--highlight-lines:6} }
-.related-product-copy li {display:flex;gap:4px;text-wrap:pretty;color:#909090;font-size:14px;font-weight:300;line-height:1.7}
+.related-product-copy li {display:flex;gap:4px;text-wrap:pretty;color:#909090;font-size:14px;font-weight:400;line-height:1.7}
 .related-product-copy li + li {margin-top:3px}
 .related-product-copy li::before {content:"·"}
 .related-product-controls button {

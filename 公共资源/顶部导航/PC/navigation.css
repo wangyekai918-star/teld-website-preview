@@ -288,7 +288,7 @@
 #site-nav .tn-equipment-group .tn-model[href]:is(:hover,:focus-visible) strong {color:var(--menu-selected)}
 #site-nav .tn-highlights {
   display:grid;gap:6px;margin:8px 0 0;padding:0;list-style:none;
-  font-size:12px;font-weight:300;line-height:normal;color:#909090;
+  font-size:12px;font-weight:400;line-height:normal;color:#909090;
 }
 #site-nav .tn-highlights li {display:flex;gap:.45em}
 #site-nav .tn-highlights li::before {content:"·";flex:none}
@@ -317,5 +317,5 @@
 #site-nav .tn-text-card .tn-highlights {margin:0;gap:7px}
 #site-nav .tn-text-card[href]:is(:hover,:focus-visible) strong {color:var(--menu-selected)}
 
-#site-nav .tn-text-card small {font-size:12px;font-weight:300;line-height:normal;color:#909090}
+#site-nav .tn-text-card small {font-size:12px;font-weight:400;line-height:normal;color:#909090}
 #site-nav .tn-model[aria-disabled=true] {cursor:default}

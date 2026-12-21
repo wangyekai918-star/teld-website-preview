@@ -23,7 +23,7 @@ body {margin:0;color:#606060;background:#fff;font-family:var(--site-font-sans,"P
 @media (hover:hover) and (prefers-reduced-motion:no-preference) {
   .benefits article::before {transition:transform .3s cubic-bezier(.4,0,.2,1)}
 }
-.benefits p {font-size:16px;line-height:1.75;font-weight:300;color:#909090}
+.benefits p {font-size:16px;line-height:1.75;font-weight:400;color:#909090}
 .diagram img {border-radius:12px}
 .diagram {display:block;width:100%;border:0;padding:0;background:transparent;cursor:zoom-in}
 .diagram img,.diagram-viewport img {display:block;width:100%;height:auto}
@@ -60,13 +60,14 @@ body {margin:0;color:#606060;background:#fff;font-family:var(--site-font-sans,"P
 .equipment[data-product="ac-journey"] {--product-height:80%;--product-x:4%}
 .equipment[data-product="ac-pilot"] {--product-height:80%;--product-x:-2%}
 .equipment[data-product="ac-dual"] {--product-height:80%}
+.equipment[data-product="source-grid-solution"] img {mix-blend-mode:multiply}
 .products a {display:block;height:100%;color:inherit;text-decoration:none}
 .products a:focus-visible {outline:2px solid #5ca7f7;outline-offset:-3px;border-radius:inherit}
 .product-copy {padding:6px 6% 13%}
 .product-copy h3 {min-height:3.12em;font-size:18px;line-height:1.56}
 .product-copy h3 span {display:block}
 .product-copy ul {margin-top:18px;padding:0;list-style:none}
-.product-copy li {display:flex;gap:4px;font-size:14px;font-weight:300;line-height:1.7;color:#909090}
+.product-copy li {display:flex;gap:4px;font-size:14px;font-weight:400;line-height:1.7;color:#909090}
 .product-copy li + li {margin-top:3px}
 .product-copy li::before {content:"·"}
 .cases {padding-bottom:var(--section-gap)}
