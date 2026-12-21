@@ -103,7 +103,7 @@
 #site-nav .tn-picture {height:clamp(112px,9.2vw,155px);padding:19px 14% 4px;display:flex;align-items:center;justify-content:center}
 #site-nav .tn-picture img {display:block;width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;transition:transform .32s cubic-bezier(.2,.65,.3,1)}
 #site-nav .tn-model[href]:is(:hover,:focus-visible) img {transform:translateY(-2px) scale(1.055)}
-#site-nav .tn-caption strong {font-weight:400}
+#site-nav .tn-model strong {font-weight:500;font-synthesis-weight:none}
 #site-nav .tn-caption small {font-size:13px;font-weight:400;line-height:1.5;color:#64686c;margin-top:3px}
 #site-nav .tn-caption {min-height:56px;display:grid;place-content:center;text-align:center;font-size:18px;line-height:1.35;font-weight:550;overflow-wrap:anywhere;padding:8px 12px 15px}
 #site-nav .tn-panel:has(.tn-mega) .tn-tab-label::after {content:none}
@@ -364,10 +364,7 @@ html.mobile-menu-open {overflow:hidden;overscroll-behavior:none}
   border-radius:17px;background:rgba(235,239,242,.42);text-align:left;
   font-family:"PingFang SC","Microsoft YaHei",sans-serif;line-height:normal;color:#606060;
 }
-#site-nav .tn-text-card strong {font-size:16px;font-weight:400}
-#site-nav .tn-text-card .tn-highlights {
-  display:grid;gap:6px;margin:0;padding:0;list-style:none;font-size:12px;font-weight:400;color:#909090;
-}
+#site-nav .tn-text-card strong {font-size:16px}
 #site-nav .tn-highlights li {position:relative;padding-left:9px;overflow-wrap:anywhere}
 #site-nav .tn-highlights li::before {
   content:"";position:absolute;left:0;top:.75em;top:.5lh;transform:translateY(-50%);

@@ -253,7 +253,7 @@
 #site-nav .tn-model strong {
   margin-bottom:8px;font-size:18px;
   font-family:"PingFang SC","Microsoft YaHei",var(--site-font-sans);
-  font-weight:400;font-synthesis-weight:none;
+  font-weight:500;font-synthesis-weight:none;
 }
 #site-nav .tn-caption {padding-top:10px;color:#16181a}
 #site-nav .tn-caption strong {line-height:1.35;white-space:pre-line;text-wrap:pretty}

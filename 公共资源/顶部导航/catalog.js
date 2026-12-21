@@ -376,6 +376,7 @@ window.teldCatalog = {
     {
       "name": "光储充放检一体化平台",
       "page": "solar-storage",
+      "description": "协同调度光伏、储能和充电设备，降低场站用电成本",
       "highlights": [
         "降用电成本、多元化收益",
         "光储充联运，场站收益最大化",
@@ -385,6 +386,7 @@ window.teldCatalog = {
     {
       "name": "虚拟电厂运营平台",
       "page": "vpp",
+      "description": "聚合分布式能源，参与电力交易和需求响应",
       "highlights": [
         "融合AI预测、智能决策与优化调度",
         "综合研判电价走势、用能需求和资源可调能力",
@@ -394,6 +396,7 @@ window.teldCatalog = {
     {
       "name": "充电安全平台",
       "page": "charging-safety",
+      "description": "实时监测充电过程和电池状态，及时识别安全风险",
       "highlights": [
         "电动汽车充电过程安全防护，事故降低70%",
         "充电即检测，准确评估电池状态",
@@ -403,6 +406,7 @@ window.teldCatalog = {
     {
       "name": "AI运营一体化平台",
       "page": "ai-operations",
+      "description": "AI 全天候托管充电站，提升运营效率和场站收益",
       "highlights": [
         "综合收益提升15%+",
         "运营效率提升80%+",

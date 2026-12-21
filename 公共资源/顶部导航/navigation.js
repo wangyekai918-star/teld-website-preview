@@ -201,13 +201,13 @@ function mountNavigation(host, signal, mountDrawer) {
   function highlightList(lines) {
     return '<ul class="tn-highlights">'+highlightItems(lines)+'</ul>';
   }
-  function textCard(name, content, href, {icon = '', newTab = false} = {}) {
+  function textCard(name, description, href, {icon = '', newTab = false} = {}) {
     const link = href ? 'href="'+href+'"' : 'aria-disabled="true"';
     const target = href && newTab ? ' target="_blank" rel="noopener"' : '';
-    return '<a class="tn-model tn-text-card" '+link+target+'>'+icon+'<strong>'+name+'</strong>'+content+'</a>';
+    return '<a class="tn-model tn-text-card" '+link+target+'>'+icon+'<strong>'+escapeText(name)+'</strong><small>'+escapeText(description)+'</small></a>';
   }
-  function platformCard({name, page, highlights}) {
-    return textCard(name, highlightList(highlights), siteRoot+'index.html?product='+page);
+  function platformCard({name, page, description}) {
+    return textCard(name, description, siteRoot+'index.html?product='+page);
   }
   // 每项依次为图片宽度上限、高度上限、水平和垂直偏移，均相对图片区域（%）。
   // 同排按设备顶沿对齐，线缆、底座和宽扁机型单独微调，双端保持原图比例。
@@ -308,7 +308,7 @@ function mountNavigation(host, signal, mountDrawer) {
   function solutionContent() {
     const items = family === 1 ? catalog.solutions.software : catalog.solutions.equipment;
     return '<div class="tn-cards tn-text-cards">' + items.map(([name, desc, key]) =>
-      textCard(name, '<small>'+desc+'</small>', solutionPages[key])
+      textCard(name, desc, solutionPages[key])
     ).join('') + '</div>';
   }
   function content() {
@@ -317,7 +317,7 @@ function mountNavigation(host, signal, mountDrawer) {
     if (active === 'partners') {
       return art.coop.map(({name, items}) => {
         const cards = items.map(([label, desc, iconName, path, newTab]) =>
-          textCard(label, '<small>'+desc+'</small>', path ? new URL(path, siteRoot).href : '', {icon: navIcons[iconName], newTab}));
+          textCard(label, desc, path ? new URL(path, siteRoot).href : '', {icon: navIcons[iconName], newTab}));
         return '<section class="tn-partner-group"><h3>'+name+'</h3><div class="tn-partner-cards">'+cards.join('')+'</div></section>';
       }).join('');
     }
