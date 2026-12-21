@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>特来电官网</title>
+<script>
+const pages = new Map(Object.entries({
+  "franchise": "合作/加盟合作/index.html",
+  "ai-managed-solution": "解决方案/平台软件/场站AI全托管一体化/index.html",
+  "vpp-solution": "解决方案/平台软件/虚拟电厂/index.html",
+  "source-grid-solution": "解决方案/平台软件/源网荷储一体化/index.html",
+  "dual-parking-solution": "解决方案/平台软件/双车停充管一体化/index.html",
+  "solar-storage-solution": "解决方案/平台软件/光储充放检一体化/index.html",
+  "home": "首页/index.html",
+  "g3-80": "产品/充电网设备/一体式直流/G3-80kW/index.html",
+  "ai-operations": "产品/平台软件/AI运营一体化平台/index.html",
+  "charging-safety": "产品/平台软件/充电安全平台/index.html",
+  "vpp": "产品/平台软件/虚拟电厂平台/index.html",
+  "solar-storage": "产品/平台软件/光储充放一体化平台/index.html"
+}));
+const params = new URLSearchParams(location.search);
+const target = new URL(pages.get(params.get('product')) || pages.get('home'), location.href);
+params.delete('product');
+target.search = params.toString();
+target.hash = location.hash;
+location.replace(target);
+</script>
+</head>
+<body class="body-class">
+<a href="首页/index.html">特来电首页</a>
+</body>
+</html>
