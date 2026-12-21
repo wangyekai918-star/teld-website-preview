@@ -6,6 +6,16 @@
 
 <!-- 每次官网改版都在本文件顶部补充上线时间、页面、适用端、改动内容和版本链接，保留历史记录。 -->
 
+## 2026-12-21 19:31 · 菜单间距、产品标题换行与导航收起动画
+
+[`654d67d`](https://github.com/wangyekai918-star/teld-website-preview/commit/654d67da3f8d32a5b136b41e3db5c2b1fddd23f5) · PC、移动端
+
+| 页面 | 适用端 | 本次改动 |
+| --- | --- | --- |
+| [首页导航](https://wangyekai918-star.github.io/teld-website-preview/) | PC | 收起产品、解决方案或合作菜单时，顶栏和下拉菜单的白底在 210ms 内同步淡出，Logo 同步切换。 |
+| [产品](https://wangyekai918-star.github.io/teld-website-preview/?menu=products&family=equipment) · [解决方案](https://wangyekai918-star.github.io/teld-website-preview/?menu=solutions) | PC | 左侧分类按最长名称确定列宽，调整分类和宫格之间的间距，给右侧文案留出更多空间。保留三列布局和产品图尺寸。 |
+| [充电设备](https://wangyekai918-star.github.io/teld-website-preview/?menu=products&family=equipment) | 双端 | 二级分类默认和选中字重统一为 400。功率和单项电流规格跟随产品名自然换行。直流快充终端、S1 液冷闪充终端的单枪和双枪组合规格另起一行。 |
+
 ## 2026-12-21 19:04 · 官网下拉菜单样式与交互更新
 
 [`5f3305c`](https://github.com/wangyekai918-star/teld-website-preview/commit/5f3305c2e0a93b8c5460a849d2de0a922d687ef0) · PC、移动端
