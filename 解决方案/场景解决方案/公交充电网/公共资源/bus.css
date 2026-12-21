@@ -59,6 +59,9 @@ body {margin:0;color:#606060;background:#fff;font-family:var(--site-font-sans,"P
 .equipment[data-product="hv-integrated"] {--product-width:89%;--product-x:-2%;--product-y:-1.5%}
 .equipment[data-product="d1-2000-2500-3000"] {--product-height:72%;--product-x:-0.5%}
 .equipment[data-product="g3-240-360-500"] {--product-x:-2.5%}
+.equipment[data-product="fast-terminal"] {--product-height:73%;--product-x:-5%}
+.equipment[data-product="solar-storage"] {--product-width:82%}
+.equipment[data-product="solar-storage"] img {mix-blend-mode:multiply}
 .products a {display:block;height:100%;color:inherit;text-decoration:none}
 .products a:focus-visible {outline:2px solid #5ca7f7;outline-offset:-3px;border-radius:inherit}
 .product-copy {padding:6px 6% 13%}

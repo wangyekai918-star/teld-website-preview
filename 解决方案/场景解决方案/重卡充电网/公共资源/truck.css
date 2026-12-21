@@ -61,6 +61,9 @@ body {margin:0;color:#606060;background:#fff;font-family:var(--site-font-sans,"P
 .equipment[data-product="g3-240-360-500"] {--product-x:-2.5%}
 .equipment[data-product="super-terminal"] {--product-width:86%;--product-height:72%;--product-x:2.5%}
 .equipment[data-product="s1-liquid"] {--product-height:71%;--product-x:3%;--product-y:-0.5%}
+.equipment[data-product="safety-device"] {--product-height:65%}
+.equipment[data-product="solar-storage"] {--product-width:82%}
+.equipment[data-product="solar-storage"] img {mix-blend-mode:multiply}
 .products a {display:block;height:100%;color:inherit;text-decoration:none}
 .products a:focus-visible {outline:2px solid #5ca7f7;outline-offset:-3px;border-radius:inherit}
 .product-copy {padding:6px 6% 13%}
