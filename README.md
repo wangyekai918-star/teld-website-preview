@@ -6,6 +6,15 @@
 
 <!-- 每次官网改版都在本文件顶部补充上线时间、页面、适用端、改动内容和版本链接，保留历史记录。 -->
 
+## 2026-12-21 19:40 · 平台软件菜单简介与宫格标题字重
+
+[`7670c00`](https://github.com/wangyekai918-star/teld-website-preview/commit/7670c00c5d751aaf913766b44b46bb506a0ccf61) · PC、移动端
+
+| 页面 | 适用端 | 本次改动 |
+| --- | --- | --- |
+| [平台软件](https://wangyekai918-star.github.io/teld-website-preview/?menu=products&family=software) · [充电设备](https://wangyekai918-star.github.io/teld-website-preview/?menu=products&family=equipment) | 双端 | 4 款平台软件改用一句话简介，与解决方案菜单样式一致。33 款硬件仍展示三条亮点，详情页的相关产品保持原样。 |
+| [产品](https://wangyekai918-star.github.io/teld-website-preview/?menu=products) · [解决方案](https://wangyekai918-star.github.io/teld-website-preview/?menu=solutions) · [合作](https://wangyekai918-star.github.io/teld-website-preview/?menu=partners) | 双端 | 宫格主标题统一使用 500 字重。微软雅黑缺少中等字重时回退到 400，关闭模拟加粗。二级分类、简介和亮点保持 400。 |
+
 ## 2026-12-21 19:31 · 菜单间距、产品标题换行与导航收起动画
 
 [`654d67d`](https://github.com/wangyekai918-star/teld-website-preview/commit/654d67da3f8d32a5b136b41e3db5c2b1fddd23f5) · PC、移动端
