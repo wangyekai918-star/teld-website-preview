@@ -6,6 +6,17 @@
 
 <!-- 每次官网改版都在本文件顶部补充上线时间、页面、适用端、改动内容和版本链接，保留历史记录。 -->
 
+## 2026-12-21 19:04 · 官网下拉菜单样式与交互更新
+
+[`5f3305c`](https://github.com/wangyekai918-star/teld-website-preview/commit/5f3305c2e0a93b8c5460a849d2de0a922d687ef0) · PC、移动端
+
+| 页面 | 适用端 | 本次改动 |
+| --- | --- | --- |
+| [首页导航](https://wangyekai918-star.github.io/teld-website-preview/) | PC | 首页顶部仅在展开产品、解决方案、合作时切换白底。关于特来电和账号菜单保持独立下拉，页面下滚后保留白底。 |
+| [产品](https://wangyekai918-star.github.io/teld-website-preview/?menu=products&family=equipment) · [解决方案](https://wangyekai918-star.github.io/teld-website-preview/?menu=solutions) | PC | 一级、二级分类分别使用 20px 和 18px，鼠标移入即可切换，斜向移至卡片时减少误切。保留三列布局、产品图尺寸和键盘操作。 |
+| [平台软件](https://wangyekai918-star.github.io/teld-website-preview/?menu=products&family=software) · 全部菜单宫格 | PC | 宫格标题统一为 18px 常规字重，亮点和说明统一为 14px、#676A70，标题下间距 8px。移入、移出时背景平滑变色，文字保持原色。 |
+| [合作](https://wangyekai918-star.github.io/teld-website-preview/?menu=partners) · 产品亮点 | 双端 | 7 个合作图标统一为主题色。三条亮点保留完整文案，使用 CSS 绘制浅灰圆点，单句说明不加圆点。移动端保留点按切换。 |
+
 ## 2026-12-21 17:29 · 旧版产品菜单独立预览
 
 [`02738e9`](https://github.com/wangyekai918-star/teld-website-preview/commit/02738e930bc94561b9168d9ce12dcea1d4879bc0) · PC、移动端
