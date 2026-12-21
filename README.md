@@ -6,6 +6,14 @@
 
 <!-- 每次官网改版都在本文件顶部补充上线时间、页面、适用端、改动内容和版本链接，保留历史记录。 -->
 
+## 2026-12-21 17:29 · 旧版产品菜单独立预览
+
+[`02738e9`](https://github.com/wangyekai918-star/teld-website-preview/commit/02738e930bc94561b9168d9ce12dcea1d4879bc0) · PC、移动端
+
+| 页面 | 适用端 | 本次改动 |
+| --- | --- | --- |
+| [12 月 1 日旧版产品菜单](https://wangyekai918-star.github.io/teld-website-preview/archive/ff3d77e/?menu=products) | 双端 | 单独保留 12 月 1 日 18:44 发布的 `ff3d77e`，打开后直接展开「产品」菜单，可切换充电设备和平台软件。当前官网入口和导航保持不变。 |
+
 ## 2026-12-21 17:14 · 场景解决方案配图与相关产品更新
 
 [`222c3c2`](https://github.com/wangyekai918-star/teld-website-preview/commit/222c3c26deee2fb7cd29e741e6cb2dd98d69dc50) · PC、移动端
