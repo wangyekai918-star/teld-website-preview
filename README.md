@@ -6,6 +6,18 @@
 
 <!-- 每次官网改版都在本文件顶部补充上线时间、页面、适用端、改动内容和版本链接，保留历史记录。 -->
 
+## 2026-12-21 17:14 · 场景解决方案配图与相关产品更新
+
+[`222c3c2`](https://github.com/wangyekai918-star/teld-website-preview/commit/222c3c26deee2fb7cd29e741e6cb2dd98d69dc50) · PC、移动端
+
+| 页面 | 适用端 | 本次改动 |
+| --- | --- | --- |
+| [居民小区充电网](https://wangyekai918-star.github.io/teld-website-preview/?product=residential-solution) | 双端 | 替换首屏照片，PC 和移动端分别加载约 178 KB 和 82 KB 的 WebP。更新方案架构图及放大图，分别标明 21kW 和 7kW 交流桩。 |
+| [园区充电网 · 方案架构](https://wangyekai918-star.github.io/teld-website-preview/?product=park-solution#architecture-title) | 双端 | 替换架构图和放大图，完整展示 7kW 交流桩线缆，更新液冷超充终端标注。 |
+| [重卡物流充电网 · 相关产品](https://wangyekai918-star.github.io/teld-website-preview/?product=truck-solution#products-title) | 双端 | 新增特慧看 AI 安全预警、光储充放检一体化平台，共 7 项。 |
+| [城市公共充电网 · 相关产品](https://wangyekai918-star.github.io/teld-website-preview/?product=urban-solution#products-title) | 双端 | 新增高压直挂充电箱变、直流快充终端、特慧看 AI 安全预警和光储充放检一体化平台。保留原有液冷超充终端，共 7 项。 |
+| [公交充电网 · 相关产品](https://wangyekai918-star.github.io/teld-website-preview/?product=bus-solution#products-title) | 双端 | 新增直流快充终端、光储充放检一体化平台，共 5 项。 |
+
 ## 2026-12-21 14:48 · 居民小区相关产品、全站字重与文案更新
 
 [`35454a2`](https://github.com/wangyekai918-star/teld-website-preview/commit/35454a28370f7c7a5deeadd05b1220df89bd13ca) · PC、移动端
