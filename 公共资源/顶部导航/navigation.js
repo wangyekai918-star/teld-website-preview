@@ -423,7 +423,7 @@ function mountNavigation(host, signal, mountDrawer) {
     revealItems(panel.querySelectorAll('.tn-families button,.tn-main h2,.tn-model,.tn-entry'));
 
   }
-  function selectFamily(button) {
+  function selectFamily(button, {focus = true} = {}) {
     const next=Number(button.dataset.family);
     selectedFamilies.set(active, next);
     try {
@@ -452,7 +452,7 @@ function mountNavigation(host, signal, mountDrawer) {
       gallery.scrollTop = familyOffsets[next];
       syncEquipmentIndex(true);
     } else revealSurface(panel, previousHeight, true);
-    button.focus({preventScroll:true});
+    if (focus) button.focus({preventScroll:true});
   }
   // Index positions are relative to the first section so every jump keeps the same top inset.
   function syncEquipmentIndex(align = false) {
@@ -511,16 +511,41 @@ function mountNavigation(host, signal, mountDrawer) {
       (panel.querySelector('[data-family][aria-pressed="true"]') || panel.querySelector('a[href]'))?.focus({preventScroll:true});
     }, {signal});
   });
-  const bar = host.querySelector('.tn-bar');
-  bar.addEventListener('pointerenter', e => {
-    if (e.pointerType === 'mouse') bar.classList.add('tn-mouse-inside');
-  }, {signal});
-  bar.addEventListener('pointerleave', () => bar.classList.remove('tn-mouse-inside'), {signal});
   function schedulePointerClose() {
     clearTimeout(timer);
     timer = setTimeout(() => {
       if (!panel.matches(':hover') && !panel.querySelector(':focus-visible')) closeAll();
     }, active === 'about' ? 300 : 140);
+  }
+  // 桌面端沿用点选逻辑。斜向右侧卡片移动时，略过短暂穿过的其他分类。
+  if (!drawer) {
+    let lastX, lastY, pending;
+    const cancelSwitch = () => clearTimeout(pending);
+    panel.addEventListener('pointermove', e => {
+      lastX = e.clientX;
+      lastY = e.clientY;
+    }, {signal});
+    panel.addEventListener('pointerleave', () => {
+      lastX = lastY = undefined;
+      cancelSwitch();
+    }, {signal});
+    panel.addEventListener('pointerover', e => {
+      if (e.pointerType !== 'mouse' || !mouse.matches) return;
+      const item = e.target.closest('[data-family],[data-index]');
+      if (item && item.contains(e.relatedTarget)) return;
+      cancelSwitch();
+      if (!item || item.matches('[aria-pressed=true],[aria-current=location]')) return;
+      const activate = () => {
+        if (panel.inert || !panel.contains(item) || !item.matches(':hover')) return;
+        if (item.hasAttribute('data-family')) selectFamily(item, {focus:false});
+        else jumpToEquipment(item);
+      };
+      if (e.clientX > lastX && e.clientY !== lastY) pending = setTimeout(activate, 120);
+      else activate();
+    }, {signal});
+    panel.addEventListener('pointerdown', cancelSwitch, {signal});
+    panel.addEventListener('keydown', cancelSwitch, {signal});
+    signal.addEventListener('abort', cancelSwitch, {once:true});
   }
   host.addEventListener('pointerover', e => {
     if (drawer || !mouse.matches || e.pointerType === 'touch' || e.target === scrim) return;
