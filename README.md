@@ -6,6 +6,19 @@
 
 <!-- 每次官网改版都在本文件顶部补充上线时间、页面、适用端、改动内容和版本链接，保留历史记录。 -->
 
+## 2026-12-21 14:48 · 居民小区相关产品、全站字重与文案更新
+
+[`35454a2`](https://github.com/wangyekai918-star/teld-website-preview/commit/35454a28370f7c7a5deeadd05b1220df89bd13ca) · PC、移动端
+
+| 页面 | 适用端 | 本次改动 |
+| --- | --- | --- |
+| [居民小区充电网 · 相关产品](https://wangyekai918-star.github.io/teld-website-preview/?product=residential-solution#products-title) | 双端 | 新增第 5 张卡片“综合能源运营一体化解决方案”，沿用方案首屏图，介绍设备统一管理、错峰充放电和电力交易，点击进入方案详情。 |
+| 全站及[组件预览](https://wangyekai918-star.github.io/teld-website-preview/components.html) | 双端 | 将 107 处 Light（300）文字样式统一为 Regular（400），保留其他字重。 |
+| [无人车运营来电岛生态岛链](https://wangyekai918-star.github.io/teld-website-preview/?product=autonomous-solution#architecture-title) | 双端 | 第二个重复标题改为“【中继岛】无人车规模化运营分布式节点”，同步更新大图查看提示。 |
+| [箱式变电站](https://wangyekai918-star.github.io/teld-website-preview/?product=substation) | 双端 | 取消首屏简介中的强制换行，避免个别字单独占一行。 |
+| [充电设备菜单](https://wangyekai918-star.github.io/teld-website-preview/?product=home&menu=products)及[城市公共充电网 · 相关产品](https://wangyekai918-star.github.io/teld-website-preview/?product=urban-solution#products-title) | 双端 | 液冷超充终端第二条亮点改为“枪线轻量化，减重60%，单手插拔更省力”。 |
+| [首页 · 公司介绍](https://wangyekai918-star.github.io/teld-website-preview/) | 双端 | 目标文案改为“打造政府放心、客户满意的中国最强最大数字化充电网运营商。” |
+
 ## 2026-12-19 10:58 · 合作菜单新增入驻申请
 
 [`ae151f6`](https://github.com/wangyekai918-star/teld-website-preview/commit/ae151f6195f7b6228f2abdf9c875acf92c11d6bb) · PC、移动端 · [查看合作菜单](https://wangyekai918-star.github.io/teld-website-preview/?product=home&menu=partners)
