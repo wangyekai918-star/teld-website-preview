@@ -94,7 +94,7 @@
 #site-nav .tn-families {display:grid;gap:14px}
 #site-nav .tn-families button {
   width:100%;text-align:left;white-space:nowrap;padding:3px 0;color:#333;
-  font-size:20px;line-height:1.4;font-weight:600;
+  font-size:18px;line-height:1.4;font-weight:600;
 }
 #site-nav .tn-families button:is(:hover,:focus-visible,[aria-pressed=true]) {color:var(--menu-selected)}
 #site-nav .tn-families button[aria-pressed=true] {font-weight:700}
@@ -111,7 +111,7 @@
 #site-nav .tn-entry:hover {box-shadow:0 4px 16px rgb(18 35 46 / .07)}
 #site-nav .tn-panel:has(.tn-mega) .tn-tab-label::after {content:none}
 #site-nav .tn-index {display:grid;align-content:start;justify-items:start;overflow:auto;gap:2px}
-#site-nav .tn-index a {padding:6px 0;font-size:18px;font-weight:400;white-space:nowrap;line-height:1.5;color:#333}
+#site-nav .tn-index a {padding:6px 0;font-size:16px;font-weight:400;white-space:nowrap;line-height:1.5;color:#333}
 #site-nav .tn-index a:is(:hover,:focus-visible,[aria-current=location]) {color:var(--menu-selected)}
 #site-nav .tn-dismiss,#site-nav .tn-group-select {display:none}
 #site-nav .tn-directory,#site-nav .tn-about {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
@@ -142,7 +142,7 @@
   display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;gap:clamp(16px,1.5vw,24px);
 }
 #site-nav .tn-partner-group {display:grid;gap:10px;min-width:0}
-#site-nav .tn-partner-group h3 {font-size:22px;line-height:1.4;font-weight:600}
+#site-nav .tn-partner-group h3 {font-size:18px;line-height:1.4;font-weight:600}
 #site-nav .tn-partner-cards {display:grid;grid-template-columns:minmax(0,1fr);gap:var(--card-gap)}
 
 #site-nav .tn-account-wrap {position:relative;display:flex;align-items:center;height:var(--bar)}
@@ -251,7 +251,7 @@
   display:flex;flex-direction:column;padding:16px;text-align:left;
 }
 #site-nav .tn-model strong {
-  margin-bottom:8px;font-size:18px;
+  margin-bottom:8px;font-size:16px;
   font-family:"PingFang SC","Microsoft YaHei",var(--site-font-sans);
   font-weight:500;font-synthesis-weight:none;
 }
