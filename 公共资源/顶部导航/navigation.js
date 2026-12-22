@@ -37,17 +37,8 @@ function mountNavigation(host, signal, mountDrawer) {
     "users": `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-15.872 -76.737 672.88 672.88" fill="currentColor" class="nav-icon tn-partner-icon" aria-hidden="true" focusable="false">
   <path fill="currentColor" d="M144 0a80 80 0 1 1 0 160a80 80 0 1 1 0-160m368 0a80 80 0 1 1 0 160a80 80 0 1 1 0-160M0 298.7C0 239.8 47.8 192 106.7 192h42.7c15.9 0 31 3.5 44.6 9.7c-1.3 7.2-1.9 14.7-1.9 22.3c0 38.2 16.8 72.5 43.3 96H21.3C9.6 320 0 310.4 0 298.7M405.3 320h-.7c26.6-23.5 43.3-57.8 43.3-96c0-7.6-.7-15-1.9-22.3c13.6-6.3 28.7-9.7 44.6-9.7h42.7c58.9 0 106.7 47.8 106.7 106.7c0 11.8-9.6 21.3-21.3 21.3H405.4zM224 224a96 96 0 1 1 192 0a96 96 0 1 1-192 0m-96 261.3c0-73.6 59.7-133.3 133.3-133.3h117.3c73.7 0 133.4 59.7 133.4 133.3c0 14.7-11.9 26.7-26.7 26.7H154.6c-14.7 0-26.7-11.9-26.7-26.7z" />
 </svg>`,
-    "个人中心": `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#555b63" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="nav-icon" aria-hidden="true" focusable="false">
-  <circle cx="12" cy="8" r="3.4"/><path d="M5 20v-1a7 7 0 0 1 14 0v1"/>
-</svg>`,
-    "企业中心": `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#555b63" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="nav-icon" aria-hidden="true" focusable="false">
-  <path d="M4 20h16M6 20V5.5L15 3v17m0-12h4v12M9 8h2m-2 4h2m-2 4h2"/>
-</svg>`,
     "关闭菜单": `<svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#12151a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="nav-icon" aria-hidden="true" focusable="false"><path d="m5 5 14 14M19 5 5 19"/></svg>`,
-    "账号头像": `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" class="nav-icon" aria-hidden="true" focusable="false"><circle cx="16" cy="16" r="16" fill="#e6e9ed"/><circle cx="16" cy="12.5" r="5.4" fill="#7c8793"/><path d="M4 27a12.8 12.8 0 0 1 24 0 16 16 0 0 1-24 0Z" fill="#7c8793"/></svg>`,
-    "退出登录": `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#555b63" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="nav-icon" aria-hidden="true" focusable="false">
-  <path d="M10 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4m-1-8h12m-4-4 4 4-4 4"/>
-</svg>`
+    "账号头像": `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" class="nav-icon" aria-hidden="true" focusable="false"><circle cx="16" cy="16" r="16" fill="#e6e9ed"/><circle cx="16" cy="12.5" r="5.4" fill="#7c8793"/><path d="M4 27a12.8 12.8 0 0 1 24 0 16 16 0 0 1-24 0Z" fill="#7c8793"/></svg>`
   };
   const avatar = navIcons['账号头像'];
   const accountItems = [
@@ -56,7 +47,7 @@ function mountNavigation(host, signal, mountDrawer) {
     '退出登录'
   ];
   const accountItemsHtml = accountItems.map((label, i) =>
-    '<button type="button" ' + (mountDrawer ? 'class="tn-entry" ' : '') + (i === 2 ? 'data-sign-out' : 'disabled') + '>' + (mountDrawer ? '' : navIcons[label]) + label + '</button>'
+    '<button type="button" ' + (mountDrawer ? 'class="tn-entry" ' : '') + (i === 2 ? 'data-sign-out' : 'disabled') + '><span>' + label + '</span></button>'
   ).join('');
   const categories = {
     products: ['充电设备', '平台软件'],
