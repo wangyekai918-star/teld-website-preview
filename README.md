@@ -6,6 +6,14 @@
 
 <!-- 每次官网改版都在本文件顶部补充上线时间、页面、适用端、改动内容和版本链接，保留历史记录。 -->
 
+## 2026-12-22 11:18 · 菜单卡片内边距与标题间距
+
+[`4c061b7`](https://github.com/wangyekai918-star/teld-website-preview/commit/4c061b7a3fa218d74f2958f8680483ac0c3d93bd) · PC、移动端
+
+| 页面 | 适用端 | 本次改动 |
+| --- | --- | --- |
+| [平台软件](https://wangyekai918-star.github.io/teld-website-preview/?menu=products&family=software) · [场景解决方案](https://wangyekai918-star.github.io/teld-website-preview/?menu=solutions&family=equipment) · [平台解决方案](https://wangyekai918-star.github.io/teld-website-preview/?menu=solutions&family=software) · [合作](https://wangyekai918-star.github.io/teld-website-preview/?menu=partners) | 双端 | 卡片上下内边距由 20px 增至 24px，标题与亮点间距由 8px 增至 10px。左右内边距仍为 20px，卡片间距仍为 18px。充电设备宫格保持不变。 |
+
 ## 2026-12-22 11:07 · 桌面端菜单宫格间距
 
 [`da0c230`](https://github.com/wangyekai918-star/teld-website-preview/commit/da0c2304d64a4a280e0456097202965724b18dfb) · PC
