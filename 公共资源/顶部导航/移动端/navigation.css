@@ -79,7 +79,7 @@
   left:0;width:100%;border:0;
   color:#17191c;
 }
-#site-nav :is([data-kind=partners],.tn-panel:has(.tn-mega)) {--card-bg:#f5f5f5;--card-gap:24px}
+#site-nav :is([data-kind=partners],.tn-panel:has(.tn-mega)) {--card-bg:#f5f5f5;--card-gap:12px}
 #site-nav .tn-tools {padding-left:clamp(20px,2.4vw,42px)}
 #site-nav .tn-first {font-weight:500}
 #site-nav .tn-first i {display:none}
@@ -91,25 +91,23 @@
 #site-nav .tn-mega {display:grid;grid-template-columns:minmax(160px,18%) minmax(0,1fr);max-height:var(--catalog-max-height)}
 #site-nav .tn-rail {padding:0 18px 0 0}
 #site-nav .tn-families {display:grid;gap:6px}
-#site-nav .tn-families button {width:100%;text-align:left;padding:13px 0;color:#626468;font-size:20px;line-height:1.4;font-weight:550}
-#site-nav .tn-families button:hover {color:var(--ink)}
 #site-nav .tn-main {padding:8px clamp(22px,2.25vw,40px) 14px;min-height:0;min-width:0;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#d9dbde transparent}
 #site-nav .tn-panel:has(.tn-mega) .tn-main {scrollbar-width:none}
 #site-nav .tn-panel:has(.tn-mega) .tn-main::-webkit-scrollbar {display:none}
-#site-nav .tn-main h2 {margin:0 0 17px;padding:0;color:#17191b;font-size:23px;line-height:1.4;font-weight:600}
 #site-nav .tn-cards {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--card-gap);padding-bottom:16px}
-#site-nav .tn-model {position:relative;display:flex;flex-direction:column;align-items:stretch;justify-content:center;overflow:hidden;border-radius:12px;background:var(--card-bg);color:#16181a}
+#site-nav .tn-model {position:relative;display:flex;flex-direction:column;align-items:stretch;justify-content:center;overflow:hidden;border-radius:12px;background:var(--card-bg);color:#17191c;overflow-wrap:anywhere}
 #site-nav .tn-entry:hover {box-shadow:0 4px 16px rgb(18 35 46 / .07)}
 #site-nav .tn-picture {height:clamp(112px,9.2vw,155px);padding:19px 14% 4px;display:flex;align-items:center;justify-content:center}
 #site-nav .tn-picture img {display:block;width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;transition:transform .32s cubic-bezier(.2,.65,.3,1)}
 #site-nav .tn-model[href]:is(:hover,:focus-visible) img {transform:translateY(-2px) scale(1.055)}
-#site-nav .tn-model strong {font-weight:500;font-synthesis-weight:none}
-#site-nav .tn-caption small {font-size:13px;font-weight:400;line-height:1.5;color:#64686c;margin-top:3px}
-#site-nav .tn-caption {min-height:56px;display:grid;place-content:center;text-align:center;font-size:18px;line-height:1.35;font-weight:550;overflow-wrap:anywhere;padding:8px 12px 15px}
+#site-nav .tn-model strong {
+  font-family:"PingFang SC","Microsoft YaHei",var(--site-font-sans);
+  font-size:16px;font-weight:500;font-synthesis-weight:none;
+}
+#site-nav .tn-highlights,#site-nav .tn-text-card small,#site-nav .tn-caption small {
+  font-size:14px;font-weight:400;line-height:1.5;color:#676a70;text-wrap:pretty;
+}
 #site-nav .tn-panel:has(.tn-mega) .tn-tab-label::after {content:none}
-#site-nav .tn-panel:has(.tn-mega) .tn-families button {color:#9c9c9c;font-weight:500}
-#site-nav .tn-panel:has(.tn-mega) .tn-families button:hover {color:var(--ink)}
-#site-nav .tn-panel:has(.tn-mega) .tn-families button[aria-pressed=true] {font-weight:650;color:var(--menu-selected)}
 #site-nav .tn-dismiss,#site-nav .tn-group-select {display:none}
 #site-nav .tn-directory,#site-nav .tn-about {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 #site-nav .tn-about {max-width:760px;margin-left:auto;grid-auto-flow:column;grid-template-rows:repeat(3,auto)}
@@ -140,7 +138,7 @@
   display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;gap:var(--card-gap);
 }
 #site-nav .tn-partner-group {display:grid;gap:10px;min-width:0}
-#site-nav .tn-partner-group h3 {font-size:16px;line-height:normal;font-weight:400;color:#606060}
+#site-nav .tn-partner-group h3 {font-size:18px;line-height:1.4;font-weight:600}
 #site-nav .tn-partner-cards {display:grid;grid-template-columns:minmax(0,1fr);gap:var(--card-gap)}
 
 #site-nav .tn-account-wrap {position:relative;display:flex;align-items:center;height:var(--bar)}
@@ -261,11 +259,11 @@ html.mobile-menu-open {overflow:hidden;overscroll-behavior:none}
 }
 #site-nav .tn-mobile-heading .tn-dismiss {
   display:inline-flex;align-items:center;gap:4px;min-height:44px;min-width:44px;
-  color:var(--ink);font-size:20px;font-weight:600;line-height:1.4;
+  color:var(--ink);font-size:18px;font-weight:600;line-height:1.4;
 }
 #site-nav .tn-dismiss svg:where(.nav-icon) {width:.94em;height:.94em;flex:none}
 #site-nav .tn-panel .tn-mega {display:flex;flex:1;flex-direction:column;width:100%;min-height:0;max-height:none;padding:0}
-#site-nav .tn-rail {flex:none;padding:0 var(--gutter) 12px}
+#site-nav .tn-rail {flex:none;padding:0 var(--gutter) 8px}
 #site-nav .tn-families {position:relative;isolation:isolate;display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;background:#f2f3f5;border-radius:12px}
 #site-nav .tn-families::before {
   content:"";position:absolute;inset:4px auto 4px 4px;width:calc(50% - 6px);
@@ -274,11 +272,11 @@ html.mobile-menu-open {overflow:hidden;overscroll-behavior:none}
 }
 #site-nav .tn-families:has(button[data-family="1"][aria-pressed=true])::before {transform:translateX(calc(100% + 4px))}
 #site-nav .tn-panel:has(.tn-mega) .tn-families button {
-  position:relative;z-index:1;min-height:40px;padding:6px 8px;text-align:center;border-radius:9px;color:#62656a;
+  position:relative;z-index:1;min-height:40px;padding:6px 8px;text-align:center;border-radius:9px;color:#333;
   font-size:16px;font-weight:500;line-height:1.4;
 }
 #site-nav .tn-panel:has(.tn-mega) .tn-families button[aria-pressed=true] {
-  color:var(--menu-selected);font-weight:650;
+  color:var(--menu-selected);
 }
 #site-nav .tn-main,#site-nav .tn-panel .tn-flat {
   min-height:0;width:100%;margin:0;overflow-y:auto;overscroll-behavior:contain;
@@ -288,7 +286,7 @@ html.mobile-menu-open {overflow:hidden;overscroll-behavior:none}
 /* 分类条与一级切换栏固定在滚动列表外，仅设备目录使用。 */
 #site-nav .tn-rail:has(+ .tn-index) {padding-bottom:2px}
 #site-nav .tn-index {
-  position:relative;display:flex;flex:none;align-items:center;justify-content:safe center;gap:8px;
+  position:relative;display:flex;flex:none;align-items:center;justify-content:safe center;
   padding-inline:calc(var(--gutter) - 8px);overflow-x:auto;overscroll-behavior-x:contain;
   scrollbar-width:none;border-bottom:1px solid #eef0f2;
   -webkit-mask-image:linear-gradient(to right,transparent,#000 12px,#000 calc(100% - 12px),transparent);
@@ -297,7 +295,7 @@ html.mobile-menu-open {overflow:hidden;overscroll-behavior:none}
 #site-nav .tn-index::-webkit-scrollbar {display:none}
 #site-nav .tn-index a {
   flex:none;position:relative;display:flex;align-items:center;min-height:44px;padding-inline:8px;
-  font-size:14px;line-height:1.4;font-weight:400;color:#60656b;white-space:nowrap;
+  font-size:14px;line-height:1.5;font-weight:500;color:#333;white-space:nowrap;
   transition:color .16s ease;
 }
 #site-nav .tn-index a::after {
@@ -326,7 +324,7 @@ html.mobile-menu-open {overflow:hidden;overscroll-behavior:none}
 #site-nav .tn-partner-icon {grid-row:span 2}
 #site-nav [data-kind=partners] .tn-flat {display:block}
 #site-nav .tn-partner-group {gap:10px}
-#site-nav .tn-partner-group + .tn-partner-group {margin-top:var(--card-gap)}
+#site-nav .tn-partner-group + .tn-partner-group {margin-top:24px}
 #site-nav .tn-about-links {display:grid;grid-template-columns:1fr;gap:0}
 #site-nav .tn-about-links .tn-entry {width:100%;min-height:46px;padding-inline:var(--gutter);text-align:left;font-size:15px;font-weight:500}
 @media (min-width:700px) {
@@ -342,7 +340,7 @@ html.mobile-menu-open {overflow:hidden;overscroll-behavior:none}
   #site-nav .tn-families::before {transition:none}
 }
 
-#site-nav .tn-equipment-group .tn-cards {grid-template-columns:1fr;gap:16px}
+#site-nav .tn-equipment-group .tn-cards {grid-template-columns:1fr}
 @media (min-width:600px) {
   #site-nav .tn-equipment-group .tn-cards {grid-template-columns:repeat(2,minmax(0,1fr))}
   /* 双列时微网控制器与储能电池同排，按电池顶沿校准。 */
@@ -350,21 +348,20 @@ html.mobile-menu-open {overflow:hidden;overscroll-behavior:none}
 }
 #site-nav .tn-equipment-group .tn-picture {width:min(100%,236px);height:164px;padding:0;margin-inline:auto}
 #site-nav .tn-equipment-group .tn-picture img {position:relative;object-fit:contain;mix-blend-mode:normal}
-#site-nav .tn-equipment-group .tn-caption {padding:10px 18px 18px;color:#606060}
+#site-nav .tn-equipment-group .tn-caption {padding:10px 18px 18px;color:#16181a}
 #site-nav .tn-equipment-group .tn-caption strong {white-space:pre-line;text-wrap:pretty}
 #site-nav .tn-equipment-group .tn-highlights {
-  display:grid;gap:5px;list-style:none;margin:10px 0 0;padding:0;color:#777;font-size:13px;line-height:1.5;font-weight:400;
+  display:grid;gap:5px;list-style:none;margin:8px 0 0;padding:0;
 }
 #site-nav .tn-equipment-group + .tn-equipment-group {margin-top:24px}
 #site-nav .tn-equipment-group h2 {margin:0 0 12px;font-size:18px;font-weight:600;line-height:1.4;text-align:left}
 
 #site-nav .tn-text-cards {grid-template-columns:minmax(0,1fr)}
 #site-nav .tn-text-card {
-  justify-content:flex-start;align-items:flex-start;gap:14px;padding:20px;
-  border-radius:17px;background:rgba(235,239,242,.42);text-align:left;
-  font-family:"PingFang SC","Microsoft YaHei",sans-serif;line-height:normal;color:#606060;
+  justify-content:flex-start;align-items:flex-start;gap:8px;padding:16px;
+  border-radius:17px;text-align:left;
+  font-family:"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.4;
 }
-#site-nav .tn-text-card strong {font-size:16px}
 #site-nav .tn-highlights li {position:relative;padding-left:9px;overflow-wrap:anywhere}
 #site-nav .tn-highlights li::before {
   content:"";position:absolute;left:0;top:.75em;top:.5lh;transform:translateY(-50%);
@@ -374,7 +371,6 @@ html.mobile-menu-open {overflow:hidden;overscroll-behavior:none}
   #site-nav .tn-text-cards {grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 
-#site-nav .tn-text-card small {font-size:12px;font-weight:400;line-height:normal;color:#909090}
 #site-nav .tn-model[aria-disabled=true] {cursor:default}
 @media (hover:hover) {
   #site-nav .tn-model {transition:background-color .24s ease-in-out}
