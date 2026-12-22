@@ -6,6 +6,15 @@
 
 <!-- 每次官网改版都在本文件顶部补充上线时间、页面、适用端、改动内容和版本链接，保留历史记录。 -->
 
+## 2026-12-22 09:23 · 移动端菜单字号、配色与卡片间距
+
+[`887c469`](https://github.com/wangyekai918-star/teld-website-preview/commit/887c46963d906e8d3189e363b0546b8f17405764) · 移动端
+
+| 页面 | 适用端 | 本次改动 |
+| --- | --- | --- |
+| [产品](https://wangyekai918-star.github.io/teld-website-preview/?menu=products&family=equipment) · [解决方案](https://wangyekai918-star.github.io/teld-website-preview/?menu=solutions) | 移动端 | 顶部切换栏使用 16px，充电设备的横滑分类使用 14px。两排默认和选中字重均为 500，选中时使用主题色，横滑分类保留下划线。 |
+| [充电设备](https://wangyekai918-star.github.io/teld-website-preview/?menu=products&family=equipment) · [平台软件](https://wangyekai918-star.github.io/teld-website-preview/?menu=products&family=software) · 解决方案 · [合作](https://wangyekai918-star.github.io/teld-website-preview/?menu=partners) | 移动端 | 分组标题使用 18px，卡片标题使用 16px，亮点和简介使用 14px、#676A70。卡片背景统一为 #F5F5F5，同组卡片间距改为 12px，文字卡片内边距改为 16px，标题与说明间距为 8px。 |
+
 ## 2026-12-22 09:13 · 桌面端下拉菜单字号调整
 
 [`f9e9ca1`](https://github.com/wangyekai918-star/teld-website-preview/commit/f9e9ca1a049332e8b129efed6032ba98bcb22810) · PC
