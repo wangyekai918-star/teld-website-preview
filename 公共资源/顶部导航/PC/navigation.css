@@ -93,7 +93,7 @@
 #site-nav .tn-panel:has(.tn-text-card) {
   /* 与充电设备三列宫格等宽，扣除其 4 字、5 字分类栏和两道列间距。 */
   --equipment-rails:calc(9em + 2 * var(--catalog-gap));
-  --card-gap:18px;--card-padding:20px;
+  --card-gap:18px;--card-padding:24px 20px;
 }
 #site-nav .tn-tools {padding-left:clamp(20px,2.4vw,42px)}
 #site-nav .tn-first i {display:none}
@@ -284,7 +284,7 @@
 }
 #site-nav .tn-caption {padding-top:10px;color:#16181a}
 #site-nav .tn-caption strong {line-height:1.35;white-space:pre-line;text-wrap:pretty}
-#site-nav .tn-text-card strong {line-height:1.4}
+#site-nav .tn-text-card strong {line-height:1.4;margin-bottom:10px}
 #site-nav .tn-highlights,#site-nav .tn-text-card small,#site-nav .tn-entry small {
   font-size:13px;font-weight:400;line-height:1.5;color:#676a70;text-wrap:pretty;
 }

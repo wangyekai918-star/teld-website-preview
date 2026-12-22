@@ -83,7 +83,7 @@
   --card-rgb:235 239 242;--card-bg:rgb(var(--card-rgb) / 42%);
   --card-gap:12px;--card-padding:16px;
 }
-#site-nav .tn-panel:has(.tn-text-card) {--card-gap:18px;--card-padding:20px}
+#site-nav .tn-panel:has(.tn-text-card) {--card-gap:18px;--card-padding:24px 20px}
 #site-nav .tn-tools {padding-left:clamp(20px,2.4vw,42px)}
 #site-nav .tn-first {font-weight:500}
 #site-nav .tn-first i {display:none}
@@ -325,7 +325,7 @@ html.mobile-menu-open {overflow:hidden;overscroll-behavior:none}
 #site-nav [data-kind=solutions] .tn-directory,#site-nav .tn-partner-cards {grid-template-columns:minmax(0,1fr);padding:0}
 #site-nav [data-kind=partners] {font-family:"PingFang SC","Microsoft YaHei",sans-serif}
 #site-nav .tn-partner-cards .tn-text-card {
-  display:grid;grid-template-columns:24px minmax(0,1fr);gap:8px 12px;align-items:start;
+  display:grid;grid-template-columns:24px minmax(0,1fr);column-gap:12px;align-content:start;
 }
 #site-nav .tn-partner-icon {grid-row:span 2}
 #site-nav [data-kind=partners] .tn-flat {display:block}
@@ -364,7 +364,7 @@ html.mobile-menu-open {overflow:hidden;overscroll-behavior:none}
 
 #site-nav .tn-text-cards {grid-template-columns:minmax(0,1fr)}
 #site-nav .tn-text-card {
-  justify-content:flex-start;align-items:flex-start;gap:8px;padding:var(--card-padding);
+  justify-content:flex-start;align-items:flex-start;row-gap:10px;padding:var(--card-padding);
   border-radius:17px;text-align:left;
   font-family:"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.4;
 }
