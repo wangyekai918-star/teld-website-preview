@@ -6,6 +6,14 @@
 
 <!-- 每次官网改版都在本文件顶部补充上线时间、页面、适用端、改动内容和版本链接，保留历史记录。 -->
 
+## 2026-12-22 11:07 · 桌面端菜单宫格间距
+
+[`da0c230`](https://github.com/wangyekai918-star/teld-website-preview/commit/da0c2304d64a4a280e0456097202965724b18dfb) · PC
+
+| 页面 | 适用端 | 本次改动 |
+| --- | --- | --- |
+| [平台软件](https://wangyekai918-star.github.io/teld-website-preview/?menu=products&family=software) · [场景解决方案](https://wangyekai918-star.github.io/teld-website-preview/?menu=solutions&family=equipment) · [平台解决方案](https://wangyekai918-star.github.io/teld-website-preview/?menu=solutions&family=software) · [合作](https://wangyekai918-star.github.io/teld-website-preview/?menu=partners) | PC | 菜单顶部和底部各留 26px，卡片横向和纵向间距均为 18px。充电设备宫格和移动端保持不变。 |
+
 ## 2026-12-22 11:00 · 顶部菜单宫格与下拉气泡
 
 [`aa7eefe`](https://github.com/wangyekai918-star/teld-website-preview/commit/aa7eefef0b6b2cb00ff302916bc4deeeaf7c8e76) · PC、移动端
