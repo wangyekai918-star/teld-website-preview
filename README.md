@@ -6,6 +6,17 @@
 
 <!-- 每次官网改版都在本文件顶部补充上线时间、页面、适用端、改动内容和版本链接，保留历史记录。 -->
 
+## 2026-12-22 11:00 · 顶部菜单宫格与下拉气泡
+
+[`aa7eefe`](https://github.com/wangyekai918-star/teld-website-preview/commit/aa7eefef0b6b2cb00ff302916bc4deeeaf7c8e76) · PC、移动端
+
+| 页面 | 适用端 | 本次改动 |
+| --- | --- | --- |
+| [产品](https://wangyekai918-star.github.io/teld-website-preview/?menu=products&family=equipment) · [解决方案](https://wangyekai918-star.github.io/teld-website-preview/?menu=solutions) · [合作](https://wangyekai918-star.github.io/teld-website-preview/?menu=partners) | 双端 | 一级分类与合作分组标题使用 16px 加粗，设备分类和锚点标题统一为 16px。宫格标题使用 16px 常规字重，亮点和简介改为 13px。恢复浅灰蓝底色，鼠标移入时卡片背景渐变、标题变为主题蓝。 |
+| [平台软件](https://wangyekai918-star.github.io/teld-website-preview/?menu=products&family=software) · [场景解决方案](https://wangyekai918-star.github.io/teld-website-preview/?menu=solutions&family=equipment) · [平台解决方案](https://wangyekai918-star.github.io/teld-website-preview/?menu=solutions&family=software) · 合作 | 双端 | 文字宫格内边距为 20px，卡片间距为 18px。桌面端三列总宽随充电设备宫格调整，最大 1170px。保留充电设备的图片尺寸和 12px 卡片间距。 |
+| [关于特来电](https://wangyekai918-star.github.io/teld-website-preview/?menu=about) · 个人菜单 | PC | 两个气泡均采用 8px 圆角和 16px 居中文字，左右各留 28px。移入时只有文字变为主题蓝。个人菜单去掉三项图标。 |
+| 个人菜单 | 双端 | 「退出登录」默认标红，桌面端移入时同步变为主题蓝。 |
+
 ## 2026-12-22 09:23 · 移动端菜单字号、配色与卡片间距
 
 [`887c469`](https://github.com/wangyekai918-star/teld-website-preview/commit/887c46963d906e8d3189e363b0546b8f17405764) · 移动端
