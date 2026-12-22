@@ -6,6 +6,16 @@
 
 <!-- 每次官网改版都在本文件顶部补充上线时间、页面、适用端、改动内容和版本链接，保留历史记录。 -->
 
+## 2026-12-22 09:13 · 桌面端下拉菜单字号调整
+
+[`f9e9ca1`](https://github.com/wangyekai918-star/teld-website-preview/commit/f9e9ca1a049332e8b129efed6032ba98bcb22810) · PC
+
+| 页面 | 适用端 | 本次改动 |
+| --- | --- | --- |
+| [产品](https://wangyekai918-star.github.io/teld-website-preview/?menu=products&family=equipment) · [解决方案](https://wangyekai918-star.github.io/teld-website-preview/?menu=solutions) | PC | 一级分类从 20px 调至 18px，充电设备二级分类从 18px 调至 16px。右侧锚点标题保留 18px。 |
+| [合作](https://wangyekai918-star.github.io/teld-website-preview/?menu=partners) | PC | 合作方式、商家服务、合作咨询三个分组标题从 22px 调至 18px。 |
+| 产品、解决方案、合作菜单宫格 | PC | 卡片主标题从 18px 调至 16px，字重保持 500。简介和亮点保留 14px，移动端样式不变。 |
+
 ## 2026-12-21 19:40 · 平台软件菜单简介与宫格标题字重
 
 [`7670c00`](https://github.com/wangyekai918-star/teld-website-preview/commit/7670c00c5d751aaf913766b44b46bb506a0ccf61) · PC、移动端
