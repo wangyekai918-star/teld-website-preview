@@ -6,6 +6,16 @@
 
 <!-- 每次官网改版都在本文件顶部补充上线时间、页面、适用端、改动内容和版本链接，保留历史记录。 -->
 
+## 2026-12-24 14:08 · 互联互通合作、解决方案正文与加盟按钮
+
+[`ae4ebf8`](https://github.com/wangyekai918-star/teld-website-preview/commit/ae4ebf8c9f5166b7141063be5bf6e2f9f1287758) · PC、移动端
+
+| 页面 | 适用端 | 本次改动 |
+| --- | --- | --- |
+| [合作菜单](https://wangyekai918-star.github.io/teld-website-preview/?menu=partners) · [互联互通平台](https://wangyekai918-star.github.io/teld-website-preview/流量合作/index.html) | 双端 | 「流量合作」更名为「互联互通合作」，沿用原跳转地址。互联互通首页首屏正文改为左对齐，标题保持居中。 |
+| [场景解决方案](https://wangyekai918-star.github.io/teld-website-preview/?menu=solutions&family=equipment) | 双端 | 取消 7 个场景解决方案首屏正文的两字缩进。另核对 5 个平台解决方案，正文均无首行缩进。 |
+| [加盟合作](https://wangyekai918-star.github.io/teld-website-preview/?product=franchise) | 双端 | 首屏按钮改为「提交加盟资料」和「套餐选购与签约」，按较长文案等宽并排，窄屏同步收窄。保留原有按钮状态。 |
+
 ## 2026-12-22 11:18 · 菜单卡片内边距与标题间距
 
 [`4c061b7`](https://github.com/wangyekai918-star/teld-website-preview/commit/4c061b7a3fa218d74f2958f8680483ac0c3d93bd) · PC、移动端
