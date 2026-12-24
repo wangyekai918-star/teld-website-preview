@@ -6,6 +6,15 @@
 
 <!-- 每次官网改版都在本文件顶部补充上线时间、页面、适用端、改动内容和版本链接，保留历史记录。 -->
 
+## 2026-12-24 14:30 · 互联互通对接方案横向对比
+
+[`2abb926`](https://github.com/wangyekai918-star/teld-website-preview/commit/2abb9263dee632c0403378fcfd72e187c6578f46) · PC、移动端
+
+| 页面 | 适用端 | 本次改动 |
+| --- | --- | --- |
+| [互联互通合作 · 对接方案](https://wangyekai918-star.github.io/teld-website-preview/流量合作/index.html#/solution) | 双端 | 五种方案按工作量由低到高并排展示，按对接工作量、适用场景、开发内容、支付与售后、资金流转、对接说明、方案优势和相关提示逐行对比。工作量文字放在分段条左侧，整组在单元格内居中。 |
+| 对比表浏览 | 双端 | 纵向滚动时固定方案名称。窄屏可左右滑动，左侧对比项保持可见。 |
+
 ## 2026-12-24 14:08 · 互联互通合作、解决方案正文与加盟按钮
 
 [`ae4ebf8`](https://github.com/wangyekai918-star/teld-website-preview/commit/ae4ebf8c9f5166b7141063be5bf6e2f9f1287758) · PC、移动端
