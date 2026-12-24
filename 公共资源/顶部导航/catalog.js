@@ -498,7 +498,7 @@ window.teldNavigationArt = {
           "user-tie"
         ],
         [
-          "流量合作",
+          "互联互通合作",
           "共享遍布全国的充电网络，优享精致贴心的充电服务",
           "users",
           "流量合作/index.html",

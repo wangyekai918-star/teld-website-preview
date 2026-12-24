@@ -7,8 +7,8 @@
 .fr-hero h1 {font-size:clamp(38px,calc(4.6vw - 6px),58px);line-height:1.12;font-weight:650;font-family:var(--site-heading-font, inherit);letter-spacing:normal}
 .fr-hero h1 span {display:block}
 .fr-hero .intro {margin:20px 0 26px;max-width:30em;color:#fff;font-size:18px;line-height:1.7}
-.fr-hero-actions {display:flex;flex-wrap:wrap;gap:12px}
-.fr-hero-actions .platform-primary {min-width:112px}
+.fr-hero-actions {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:max-content;max-width:100%;gap:12px}
+.fr-hero-actions .platform-primary {white-space:nowrap}
 .fr-hero-actions .platform-primary:disabled {cursor:default;opacity:1;background:var(--blue);color:white}
 .fr-hero-actions .fr-mall:disabled {border:1px solid rgb(255 255 255 / 75%);background:rgb(0 0 0 / 22%)}
 .fr-resource .fr-count {color:var(--blue)}
@@ -215,8 +215,8 @@
     margin:12px 0 0;max-width:29em;font-size:16px;line-height:1.65;
     color:#fff;text-wrap:wrap;
   }
-  .fr-hero-actions {margin-top:auto;padding-top:clamp(95px,23vw,148px);justify-content:center;gap:12px}
-  .fr-hero-actions .platform-primary {min-width:116px}
+  .fr-hero-actions {margin-top:auto;padding-top:clamp(95px,23vw,148px)}
+  .fr-hero-actions .platform-primary {padding-inline:clamp(8px,25vw - 69px,22px)}
   .fr-hero-actions .fr-mall:disabled {background:rgb(10 22 38 / 54%)}
 }
 @media(max-width:700px) {
