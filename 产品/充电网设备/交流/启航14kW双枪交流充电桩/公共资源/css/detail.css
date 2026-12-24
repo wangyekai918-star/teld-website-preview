@@ -18,7 +18,7 @@
   text-align: center;
 }
 
-/* 背景独立铺满首屏。首屏和技术参数共用壁挂式与立柱式两张等比例切图。 */
+/* 首屏背景独立，产品主图使用一张透明图片。 */
 .hw-hero { background: url('../product/www-pd-ac-dual-hero-bg.webp?v=92f5138e') center top / 100% 100% no-repeat; }
 .hw-hero-inner {
   display: grid;
@@ -175,7 +175,7 @@
 .scene-placeholder { width: 100%; aspect-ratio: 841 / 471; background: #eef0f3; }
 /* 两张图等框裁切，保留原图中的机身比例、间隔与顶部对齐。 */
 .hw-pair { display: flex; }
-.hw-pair > img, .hw-table .hw-pair > img {
+.hw-table .hw-pair > img {
   width: 50%; height: 100%; min-width: 0; margin: 0; object-fit: contain;
 }
 .hw-pair > img:first-child { object-position: right center; }

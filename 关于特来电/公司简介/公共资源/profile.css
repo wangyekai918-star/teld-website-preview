@@ -5,8 +5,8 @@ body { margin:0; font-family:var(--site-font-sans,system-ui,sans-serif); color:#
 .company h1,.company h2,.company dt { font-weight:400 }
 .company .wrap { width:min(calc(100% - 2 * var(--pad)),var(--wrap)); margin-inline:auto }
 .company span { display:block }
-.principles dd,.profile-copy > p,.credentials dd { color:#909090 }
-.principles dl,.credentials,.history ol,.profile-grid { display:grid }
+.profile-copy > p,.credentials dd { color:#909090 }
+.credentials,.history ol,.profile-grid { display:grid }
 .mission { position:relative; isolation:isolate; display:grid; align-items:center; color:white }
 .mission img { position:absolute; inset:0; z-index:-1; width:100%; height:100%; object-fit:cover }
 .mission h1 { line-height:1.75 }

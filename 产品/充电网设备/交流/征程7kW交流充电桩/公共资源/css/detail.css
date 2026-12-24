@@ -18,7 +18,7 @@
   text-align: center;
 }
 
-/* 背景独立铺满首屏。首屏和技术参数共用 product/www-pd-ac-journey-front.webp。 */
+/* 首屏背景独立，产品主图使用一张透明图片。 */
 .hw-hero { background: url('../product/www-pd-ac-journey-hero-bg.webp?v=92f5138e') center top / 100% 100% no-repeat; }
 .hw-hero-inner {
   display: grid;
@@ -177,7 +177,7 @@
 .hw-intro h1 { text-wrap: balance; }
 .hw-intro .hw-description { max-width: 560px; }
 
-/* 两个独立图层按各自宽高比占位，缩放时保留完整外形。 */
+/* 技术参数区的壁挂式与立柱式产品图。 */
 .hw-pair {
   display: grid;
   grid-template-columns: minmax(0, 0.344fr) minmax(0, 0.347fr);
@@ -185,7 +185,7 @@
   align-items: center;
   gap: 5%;
 }
-.hw-pair > img, .hw-table .hw-pair > img {
+.hw-table .hw-pair > img {
   display: block; width: 100%; height: 100%; margin: 0; min-width: 0; object-fit: contain;
 }
 

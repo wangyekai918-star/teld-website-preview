@@ -1,9 +1,4 @@
 .company { --pad:clamp(20px,5vw,36px) }
-.principles { padding-block:28px }
-.principles dl { gap:18px }
-.principles dl > div { display:grid; grid-template-columns:3em minmax(0,1fr); gap:12px }
-.principles dt { font-size:16px; line-height:1.65 }
-.principles dd { font-size:14px; line-height:1.75; color:#707070 }
 .mission { min-height:clamp(250px,55vw,360px); align-items:end; padding-block:22px }
 .mission img { z-index:-2; object-position:62% center }
 .mission::before { content:""; position:absolute; inset:40% 0 0; z-index:-1; background:linear-gradient(transparent,rgba(0,0,0,.45)) }
