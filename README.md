@@ -6,6 +6,14 @@
 
 <!-- 每次官网改版都在本文件顶部补充上线时间、页面、适用端、改动内容和版本链接，保留历史记录。 -->
 
+## 2026-12-24 17:12 · 加盟合作案例图片更新
+
+[`070bfb2`](https://github.com/wangyekai918-star/teld-website-preview/commit/070bfb28d91f6b200215bf0b0fe90dfe521ba699) · PC、移动端
+
+| 页面 | 适用端 | 本次改动 |
+| --- | --- | --- |
+| [加盟合作 · 合作案例](https://wangyekai918-star.github.io/teld-website-preview/?product=franchise#cases) | 双端 | 依次替换为夜间超充站、光伏车棚充电站和室内充电区三张照片。第一张遮盖指定的三处灯牌标识，第二张遮盖可见车牌。轮播和放大预览共用处理后的 WebP 图片，案例文案和数据保持不变。 |
+
 ## 2026-12-24 16:34 · 互联互通对接方案资金流转文案
 
 [`1ad9189`](https://github.com/wangyekai918-star/teld-website-preview/commit/1ad9189cb9578b48877b651368949d1b17221604) · PC、移动端
