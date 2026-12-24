@@ -6,6 +6,15 @@
 
 <!-- 每次官网改版都在本文件顶部补充上线时间、页面、适用端、改动内容和版本链接，保留历史记录。 -->
 
+## 2026-12-24 15:40 · 硬件产品首屏与公司简介
+
+[`a657ceb`](https://github.com/wangyekai918-star/teld-website-preview/commit/a657ceb9a7bccc369f1a793f8398a5fdd838a52b) · PC、移动端
+
+| 页面 | 适用端 | 本次改动 |
+| --- | --- | --- |
+| [硬件产品详情 · 以 S1 为例](https://wangyekai918-star.github.io/teld-website-preview/?product=s1-liquid) | 双端 | S1 液冷闪充终端、20kW V2G 一体式直流充电机、G3 40kW、启航 14kW、征程 7kW、领航 7/21kW 和智动柔性充电机器人改用单张透明 WebP 展示两款设备。主图在图片区内居中，双端共用同一张图，保留独立背景和原有技术参数区。 |
+| [公司简介](https://wangyekai918-star.github.io/teld-website-preview/?product=company-profile) | 双端 | 移除顶部「使命、目标、价值观」三栏及其留白，导航下方直接展示森林公路头图，保留图上的使命文案。 |
+
 ## 2026-12-24 14:30 · 互联互通对接方案横向对比
 
 [`2abb926`](https://github.com/wangyekai918-star/teld-website-preview/commit/2abb9263dee632c0403378fcfd72e187c6578f46) · PC、移动端
