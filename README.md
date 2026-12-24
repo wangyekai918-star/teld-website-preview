@@ -6,6 +6,14 @@
 
 <!-- 每次官网改版都在本文件顶部补充上线时间、页面、适用端、改动内容和版本链接，保留历史记录。 -->
 
+## 2026-12-24 16:34 · 互联互通对接方案资金流转文案
+
+[`1ad9189`](https://github.com/wangyekai918-star/teld-website-preview/commit/1ad9189cb9578b48877b651368949d1b17221604) · PC、移动端
+
+| 页面 | 适用端 | 本次改动 |
+| --- | --- | --- |
+| [互联互通合作 · 对接方案](https://wangyekai918-star.github.io/teld-website-preview/流量合作/index.html#/solution) | 双端 | 五种方案的「资金流转」改用 Word「方案总览」表中「资金流向」的原文，保留定制方案的「【待确认】」标注。方案名称、简介、适用场景、工作量和技术实现也已与总览表核对。 |
+
 ## 2026-12-24 16:31 · 互联互通对接方案文案与列表样式
 
 [`9796072`](https://github.com/wangyekai918-star/teld-website-preview/commit/979607293f86435ebb4a75c8f2c679edc20556f1) · PC、移动端
